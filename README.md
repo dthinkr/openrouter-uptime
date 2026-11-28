@@ -85,19 +85,18 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-28T22:03:16+00:00 UTC)
+## Current status (2026-11-28T22:16:07+00:00 UTC)
 
-476 models polled, 1433 inference endpoints:
-up 1005, degraded 21, down 4, idle 403.
+476 models polled, 1434 inference endpoints:
+up 1009, degraded 24, down 3, idle 398.
 
-Currently down (4):
+Currently down (3):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `fireworks` | Fireworks | 80% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/priority` | DeepInfra | 37% | 40% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `openai/gpt-oss-120b` | `together` | Together | 46% | 40% |
+| `openai/gpt-oss-120b` | `together` | Together | 30% | 40% |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 50% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

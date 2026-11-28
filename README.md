@@ -85,18 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-28T22:16:07+00:00 UTC)
+## Current status (2026-11-28T22:31:41+00:00 UTC)
 
 476 models polled, 1434 inference endpoints:
-up 1009, degraded 24, down 3, idle 398.
+up 1001, degraded 29, down 5, idle 399.
 
-Currently down (3):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `openai/gpt-oss-120b` | `together` | Together | 30% | 40% |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 50% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/priority` | DeepInfra | 47% | 20% |
+| `openai/gpt-oss-120b` | `together` | Together | 42% | n/a |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 20% | n/a |
+| `z-ai/glm-5.3-flash` | `sail-research/us` | Sail Research | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

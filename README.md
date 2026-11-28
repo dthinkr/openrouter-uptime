@@ -85,26 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-28T21:31:33+00:00 UTC)
+## Current status (2026-11-28T21:45:38+00:00 UTC)
 
 476 models polled, 1433 inference endpoints:
-up 1008, degraded 24, down 11, idle 390.
+up 1014, degraded 22, down 7, idle 390.
 
-Currently down (11):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `deepseek/deepseek-v4-flash` | `fireworks` | Fireworks | 40% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/priority` | DeepInfra | 27% | 60% |
+| `deepseek/deepseek-v4-flash` | `fireworks` | Fireworks | 13% | 80% |
+| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/priority` | DeepInfra | 17% | 0% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
 | `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `liquid/lfm-2.5-24b-a2b` | `liquid` | Liquid | 25% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
-| `openai/gpt-oss-120b` | `together` | Together | 33% | 100% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 40% | 0% |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 60% | 100% |
+| `liquid/lfm-2.5-24b-a2b` | `liquid` | Liquid | 33% | n/a |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 25% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

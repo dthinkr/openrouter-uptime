@@ -85,31 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-28T16:01:44+00:00 UTC)
+## Current status (2026-11-28T16:15:37+00:00 UTC)
 
 476 models polled, 1433 inference endpoints:
-up 983, degraded 50, down 16, idle 384.
+up 1008, degraded 42, down 13, idle 370.
 
-Currently down (16):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/priority` | DeepInfra | 43% | 100% |
 | `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `together/fast` | Together | 80% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 25% | 100% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 67% | n/a |
-| `moonshotai/kimi-k3` | `fireworks/us` | Fireworks | 62% | n/a |
-| `moonshotai/kimi-k3` | `fireworks/fast` | Fireworks | 80% | n/a |
-| `openai/gpt-oss-120b` | `amazon-bedrock` | Amazon Bedrock | 83% | n/a |
-| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 37% | 100% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 40% | n/a |
-| `z-ai/glm-4.7` | `venice/fp4` | Venice | 0% | 0% |
-| `z-ai/glm-4.7` | `novita/fp8` | Novita | 47% | 0% |
-| `z-ai/glm-4.7` | `mancer/fp4` | Mancer 2 | 73% | 0% |
-| `z-ai/glm-5.3` | `fireworks/flex` | Fireworks | 67% | 60% |
-| plus 1 more | | | | |
+| `deepseek/deepseek-v4.1-flash-1017` | `together/fast` | Together | 67% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 58% | 67% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | 33% |
+| `moonshotai/kimi-k3` | `fireworks/us` | Fireworks | 0% | n/a |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 12% | n/a |
+| `qwen/qwen3.5-9b` | `together` | Together | 33% | n/a |
+| `z-ai/glm-4.7` | `venice/fp4` | Venice | 14% | n/a |
+| `z-ai/glm-4.7` | `novita/fp8` | Novita | 24% | 100% |
+| `z-ai/glm-4.7` | `mancer/fp4` | Mancer 2 | 57% | n/a |
+| `z-ai/glm-5.3` | `decart/fp4` | Decart | 84% | 67% |
+| `z-ai/glm-5.3` | `fireworks/flex` | Fireworks | 50% | n/a |
+| `z-ai/glm-5.3` | `sambanova` | SambaNova | 88% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

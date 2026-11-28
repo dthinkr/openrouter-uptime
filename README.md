@@ -85,28 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-28T16:30:34+00:00 UTC)
+## Current status (2026-11-28T16:46:44+00:00 UTC)
 
 476 models polled, 1433 inference endpoints:
-up 1000, degraded 35, down 13, idle 385.
+up 999, degraded 37, down 11, idle 386.
 
-Currently down (13):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/priority` | DeepInfra | 56% | 0% |
+| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8` | DeepInfra | 33% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | 0% |
 | `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 96% | 100% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 71% | 0% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 44% | 100% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | n/a |
-| `openai/gpt-oss-120b` | `fireworks` | Fireworks | 0% | n/a |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 17% | 50% |
-| `qwen/qwen3.5-397b-a17b` | `streamlake` | StreamLake | 86% | 60% |
-| `z-ai/glm-4.7` | `novita/fp8` | Novita | 69% | 100% |
-| `z-ai/glm-5.3` | `fireworks/flex` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3` | `decart/fp4` | Decart | 75% | n/a |
-| `z-ai/glm-5.3` | `sambanova` | SambaNova | 80% | n/a |
+| `openai/gpt-oss-120b` | `fireworks` | Fireworks | 0% | 0% |
+| `openai/gpt-oss-120b` | `amazon-bedrock/eu-west-1` | Amazon Bedrock | 87% | 20% |
+| `openai/gpt-oss-120b` | `amazon-bedrock` | Amazon Bedrock | 61% | 0% |
+| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 37% | 0% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 25% | 0% |
+| `qwen/qwen3.5-397b-a17b` | `streamlake` | StreamLake | 77% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

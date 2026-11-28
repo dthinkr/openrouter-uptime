@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-28T15:32:25+00:00 UTC)
+## Current status (2026-11-28T15:45:54+00:00 UTC)
 
 476 models polled, 1433 inference endpoints:
-up 983, degraded 37, down 18, idle 395.
+up 979, degraded 47, down 17, idle 390.
 
-Currently down (18):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8` | DeepInfra | 17% | n/a |
-| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/priority` | DeepInfra | 33% | 0% |
-| `deepseek/deepseek-v4-pro-0813` | `deepinfra/fp8/priority` | DeepInfra | 43% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/priority` | DeepInfra | 63% | 40% |
+| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/priority` | DeepInfra | 59% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/priority` | DeepInfra | 30% | 80% |
 | `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | 0% |
-| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 23% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | 0% |
-| `nvidia/nemotron-3.5-super-vl` | `primalabs/nvfp4` | PrimaLabs | 75% | n/a |
+| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 67% | 100% |
+| `moonshotai/kimi-k3` | `fireworks/us` | Fireworks | 86% | 75% |
+| `moonshotai/kimi-k3` | `fireworks/fast` | Fireworks | 88% | 80% |
+| `nvidia/nemotron-3.5-super-vl` | `primalabs/nvfp4` | PrimaLabs | 50% | n/a |
 | `openai/gpt-oss-120b` | `fireworks` | Fireworks | n/a | n/a |
-| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 47% | 20% |
-| `qwen/qwen3-coder` | `venice/fp8` | Venice | 57% | 60% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 22% | 0% |
-| `z-ai/glm-4.7` | `venice/fp4` | Venice | 30% | n/a |
-| `z-ai/glm-4.7` | `novita/fp8` | Novita | 77% | 80% |
-| plus 3 more | | | | |
+| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 37% | 20% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 20% | n/a |
+| `z-ai/glm-4.7` | `venice/fp4` | Venice | 14% | n/a |
+| `z-ai/glm-4.7` | `novita/fp8` | Novita | 77% | 100% |
+| `z-ai/glm-4.7` | `mancer/fp4` | Mancer 2 | 70% | 100% |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

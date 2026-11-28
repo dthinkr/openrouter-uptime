@@ -85,20 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-28T22:45:47+00:00 UTC)
+## Current status (2026-11-28T23:02:42+00:00 UTC)
 
 476 models polled, 1434 inference endpoints:
-up 986, degraded 27, down 5, idle 416.
+up 983, degraded 33, down 7, idle 411.
 
-Currently down (5):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 70% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/priority` | DeepInfra | 57% | 80% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 40% | n/a |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | n/a |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 0% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 50% | 0% |
+| `z-ai/glm-5.3` | `coreweave/nvfp4` | CoreWeave | 36% | n/a |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 37% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

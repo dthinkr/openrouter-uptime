@@ -85,19 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-28T19:31:47+00:00 UTC)
+## Current status (2026-11-28T19:48:16+00:00 UTC)
 
 476 models polled, 1433 inference endpoints:
-up 990, degraded 47, down 4, idle 392.
+up 1006, degraded 40, down 5, idle 382.
 
-Currently down (4):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/priority` | DeepInfra | 67% | 80% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
-| `openai/gpt-oss-120b` | `fireworks` | Fireworks | 0% | n/a |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 67% | n/a |
+| `deepseek/deepseek-v4-pro` | `novita/fp8` | Novita | 88% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 75% | 0% |
+| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 80% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | 0% |
+| `qwen/qwen3-coder` | `deepinfra/turbo` | DeepInfra | 46% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

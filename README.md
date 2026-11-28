@@ -85,23 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-28T13:18:29+00:00 UTC)
+## Current status (2026-11-28T13:33:11+00:00 UTC)
 
 476 models polled, 1432 inference endpoints:
-up 1007, degraded 33, down 8, idle 384.
+up 993, degraded 34, down 9, idle 396.
 
-Currently down (8):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/priority` | DeepInfra | 17% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 10% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/priority` | DeepInfra | 83% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 25% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `qwen/qwen3.6-27b` | `chutes/fp8` | Chutes | 38% | 67% |
-| `qwen/qwen3.6-27b` | `deepinfra/fp8` | DeepInfra | 62% | 75% |
-| `qwen/qwen3.6-27b` | `deepinfra/fp8/priority` | DeepInfra | 0% | 0% |
-| `z-ai/glm-5.3` | `sambanova` | SambaNova | 78% | 60% |
+| `qwen/qwen3.6-27b` | `chutes/fp8` | Chutes | 48% | n/a |
+| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 100% | 100% |
+| `qwen/qwen3.6-27b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
+| `z-ai/glm-5.3` | `fireworks/flex` | Fireworks | 86% | n/a |
+| `z-ai/glm-5.3` | `sambanova` | SambaNova | 80% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

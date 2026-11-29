@@ -85,31 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T01:47:53+00:00 UTC)
+## Current status (2026-11-29T02:02:51+00:00 UTC)
 
 476 models polled, 1434 inference endpoints:
-up 994, degraded 29, down 16, idle 395.
+up 1015, degraded 18, down 7, idle 394.
 
-Currently down (16):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.1-terminus` | `siliconflow/fp8` | SiliconFlow | 90% | 100% |
-| `deepseek/deepseek-v4-flash-0731` | `novita/fp8` | Novita | 50% | 100% |
-| `deepseek/deepseek-v4-pro` | `novita/fp8` | Novita | 57% | 100% |
-| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `novita/fp8` | Novita | 53% | 100% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
-| `nvidia/nemotron-3.5-super-vl` | `primalabs/nvfp4` | PrimaLabs | n/a | n/a |
-| `openai/gpt-5.6-sol` | `amazon-bedrock/global` | Amazon Bedrock | 0% | 0% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `ambient/fp8` | Ambient | 62% | n/a |
-| `thedrummer/cydonia-24b-v4.1` | `parasail/bf16` | Parasail | 87% | 100% |
-| `z-ai/glm-4.7` | `novita/fp8` | Novita | 25% | 100% |
-| `z-ai/glm-5.2` | `deepinfra/fp4` | DeepInfra | 33% | n/a |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 47% | 100% |
-| `z-ai/glm-5.3-flash` | `sail-research/us` | Sail Research | 0% | n/a |
-| plus 1 more | | | | |
+| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 0% | n/a |
+| `nvidia/nemotron-3.5-super-vl` | `primalabs/nvfp4` | PrimaLabs | 100% | 100% |
+| `openai/gpt-5.6-sol` | `amazon-bedrock/global` | Amazon Bedrock | 0% | n/a |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen3.6-27b` | `chutes/fp8` | Chutes | 100% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `sail-research/us` | Sail Research | n/a | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

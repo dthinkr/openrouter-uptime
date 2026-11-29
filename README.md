@@ -85,24 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T14:32:07+00:00 UTC)
+## Current status (2026-11-29T14:47:28+00:00 UTC)
 
 475 models polled, 1435 inference endpoints:
-up 998, degraded 37, down 9, idle 391.
+up 992, degraded 35, down 7, idle 401.
 
-Currently down (9):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 70% | 100% |
-| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8` | DeepInfra | 70% | 100% |
-| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/priority` | DeepInfra | 64% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 63% | 100% |
-| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 7% | 20% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | 0% |
-| `z-ai/glm-4.7-flash` | `cloudflare` | Cloudflare | 31% | 50% |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 32% | 20% |
+| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 60% | 80% |
+| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/priority` | DeepInfra | 62% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 57% | n/a |
+| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 10% | 20% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 33% | 100% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 35% | 50% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

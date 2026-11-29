@@ -85,23 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T19:45:50+00:00 UTC)
+## Current status (2026-11-29T20:02:16+00:00 UTC)
 
 475 models polled, 1433 inference endpoints:
-up 993, degraded 28, down 8, idle 404.
+up 996, degraded 27, down 11, idle 399.
 
-Currently down (8):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `deepseek/deepseek-v4-pro` | `venice` | Venice | 29% | 100% |
-| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/priority` | DeepInfra | 27% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `chutes/fp8` | Chutes | n/a | n/a |
+| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/flex` | DeepInfra | 33% | 100% |
+| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/priority` | DeepInfra | 22% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
 | `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 100% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `z-ai/glm-5.3` | `novita/fp8` | Novita | 52% | 60% |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 55% | 0% |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 62% | 0% |
+| `nvidia/nemotron-3-super-120b-a12b` | `deepinfra/bf16` | DeepInfra | 0% | 0% |
+| `z-ai/glm-5.3` | `novita/fp8` | Novita | 57% | 75% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 54% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

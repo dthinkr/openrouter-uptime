@@ -85,24 +85,19 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T11:31:00+00:00 UTC)
+## Current status (2026-11-29T11:48:31+00:00 UTC)
 
 475 models polled, 1434 inference endpoints:
-up 1004, degraded 28, down 9, idle 393.
+up 990, degraded 27, down 4, idle 413.
 
-Currently down (9):
+Currently down (4):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2-exp` | `siliconflow/fp8` | SiliconFlow | 23% | 40% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `mancer/fp8` | Mancer 2 | 67% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 27% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 50% | n/a |
-| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 17% | 0% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 57% | 100% |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 22% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
+| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 10% | 0% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 4% | 20% |
+| `z-ai/glm-5.3-flash` | `friendli` | Friendli | 54% | 25% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

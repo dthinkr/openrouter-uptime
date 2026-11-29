@@ -85,25 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T14:02:13+00:00 UTC)
+## Current status (2026-11-29T14:18:21+00:00 UTC)
 
 475 models polled, 1435 inference endpoints:
-up 990, degraded 29, down 10, idle 406.
+up 988, degraded 40, down 7, idle 400.
 
-Currently down (10):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2-exp` | `siliconflow/fp8` | SiliconFlow | 37% | 40% |
+| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/priority` | DeepInfra | 87% | 20% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 43% | 0% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `meta-llama/llama-3.3-70b-instruct` | `deepinfra/turbo` | DeepInfra | 50% | 100% |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 73% | 100% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 65% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `makora` | Makora | 78% | 100% |
-| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 3% | 0% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | 0% |
-| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 55% | n/a |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 39% | 0% |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 77% | 0% |
+| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 0% | 0% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 20% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

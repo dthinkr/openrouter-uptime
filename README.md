@@ -85,19 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T23:03:10+00:00 UTC)
+## Current status (2026-11-29T23:16:14+00:00 UTC)
 
 475 models polled, 1433 inference endpoints:
-up 990, degraded 29, down 4, idle 410.
+up 1005, degraded 26, down 5, idle 397.
 
-Currently down (4):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 62% | n/a |
-| `nvidia/nemotron-3.5-content-safety` | `deepinfra/bf16` | DeepInfra | 50% | 33% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 10% | n/a |
-| `z-ai/glm-5.3` | `novita/fp8` | Novita | 8% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 24% | 0% |
+| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 50% | n/a |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 77% | 20% |
+| `nvidia/nemotron-3.5-content-safety` | `deepinfra/bf16` | DeepInfra | 67% | n/a |
+| `z-ai/glm-5.3` | `novita/fp8` | Novita | 4% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

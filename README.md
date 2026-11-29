@@ -85,24 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T08:16:57+00:00 UTC)
+## Current status (2026-11-29T08:33:15+00:00 UTC)
 
 475 models polled, 1434 inference endpoints:
-up 977, degraded 31, down 9, idle 417.
+up 981, degraded 36, down 10, idle 407.
 
-Currently down (9):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 64% | n/a |
-| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 43% | 0% |
-| `stepfun/step-5-preview` | `featherless/fp8` | Featherless | 0% | n/a |
-| `thedrummer/cydonia-24b-v4.1` | `parasail/bf16` | Parasail | 83% | 40% |
-| `x-ai/grok-4.7` | `amazon-bedrock/global` | Amazon Bedrock | 33% | n/a |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 47% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 62% | 0% |
+| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 27% | 80% |
+| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
+| `thedrummer/cydonia-24b-v4.1` | `parasail/bf16` | Parasail | 47% | 100% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `x-ai/grok-4.7` | `amazon-bedrock/global` | Amazon Bedrock | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 40% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

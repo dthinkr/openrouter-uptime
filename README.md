@@ -85,22 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T14:18:21+00:00 UTC)
+## Current status (2026-11-29T14:32:07+00:00 UTC)
 
 475 models polled, 1435 inference endpoints:
-up 988, degraded 40, down 7, idle 400.
+up 998, degraded 37, down 9, idle 391.
 
-Currently down (7):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/priority` | DeepInfra | 87% | 20% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 43% | 0% |
+| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 70% | 100% |
+| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8` | DeepInfra | 70% | 100% |
+| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/priority` | DeepInfra | 64% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 77% | 0% |
-| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 0% | 0% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 20% | 20% |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 63% | 100% |
+| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 7% | 20% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | 0% |
+| `z-ai/glm-4.7-flash` | `cloudflare` | Cloudflare | 31% | 50% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 32% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

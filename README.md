@@ -85,28 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T10:03:06+00:00 UTC)
+## Current status (2026-11-29T10:17:20+00:00 UTC)
 
 475 models polled, 1434 inference endpoints:
-up 999, degraded 36, down 13, idle 386.
+up 1005, degraded 27, down 14, idle 388.
 
-Currently down (13):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 73% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 42% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 4% | 0% |
 | `google/gemma-3-4b-it` | `deepinfra/bf16` | DeepInfra | 0% | n/a |
 | `google/gemma-3-4b-it` | `deepinfra/bf16/priority` | DeepInfra | 0% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 79% | 100% |
-| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 13% | 0% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 33% | n/a |
-| `qwen/qwen3.5-397b-a17b` | `streamlake` | StreamLake | 80% | 100% |
-| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 13% | n/a |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 24% | 20% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 14% | n/a |
+| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 33% | 40% |
+| `qwen/qwen3-next-80b-a3b-instruct` | `deepinfra/fp8` | DeepInfra | 70% | n/a |
+| `qwen/qwen3-next-80b-a3b-instruct` | `deepinfra/fp8/priority` | DeepInfra | 81% | 100% |
+| `qwen/qwen3.5-397b-a17b` | `streamlake` | StreamLake | 77% | 60% |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 79% | n/a |
+| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 55% | n/a |
+| `z-ai/glm-5.2` | `deepinfra/fp4/priority` | DeepInfra | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 40% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

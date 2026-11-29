@@ -85,26 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T12:32:25+00:00 UTC)
+## Current status (2026-11-29T12:45:36+00:00 UTC)
 
 475 models polled, 1434 inference endpoints:
-up 987, degraded 44, down 11, idle 392.
+up 994, degraded 35, down 10, idle 395.
 
-Currently down (11):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 38% | 40% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 44% | n/a |
 | `google/gemini-4-carbon` | `google-vertex/global/priority` | Google | 0% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 69% | n/a |
-| `mistralai/voxtral-small-24b-2507` | `mistral/eu` | Mistral | 0% | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 20% | n/a |
 | `openai/gpt-6.2-astra` | `amazon-bedrock/global` | Amazon Bedrock | 0% | n/a |
-| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 0% | 0% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 100% | 100% |
-| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 12% | 0% |
+| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 37% | 80% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 100% | n/a |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 28% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

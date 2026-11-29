@@ -85,26 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T18:17:06+00:00 UTC)
+## Current status (2026-11-29T18:33:04+00:00 UTC)
 
 475 models polled, 1434 inference endpoints:
-up 1019, degraded 28, down 11, idle 376.
+up 995, degraded 29, down 13, idle 397.
 
-Currently down (11):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `deepseek/deepseek-v4-pro-0813` | `pearl-research/fp8` | Pearl Research | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 100% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `minimax/minimax-m3` | `coreweave/fp4` | CoreWeave | 40% | 0% |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 63% | 0% |
-| `openai/gpt-oss-120b` | `amazon-bedrock/eu-west-1` | Amazon Bedrock | 83% | 100% |
-| `openai/gpt-oss-120b` | `amazon-bedrock` | Amazon Bedrock | 65% | n/a |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 40% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 11% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 73% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 57% | 100% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 67% | 60% |
+| `openai/gpt-oss-120b` | `amazon-bedrock/eu-west-1` | Amazon Bedrock | 80% | 100% |
+| `openai/gpt-oss-120b` | `amazon-bedrock` | Amazon Bedrock | 25% | n/a |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | n/a | n/a |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 20% | 80% |
+| `z-ai/glm-5.3-flash` | `streamlake/fp8` | StreamLake | 53% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

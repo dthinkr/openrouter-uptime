@@ -85,23 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T09:15:35+00:00 UTC)
+## Current status (2026-11-29T09:31:38+00:00 UTC)
 
 475 models polled, 1434 inference endpoints:
-up 1006, degraded 42, down 8, idle 378.
+up 995, degraded 45, down 9, idle 385.
 
-Currently down (8):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `openai/gpt-6.2-astra` | `amazon-bedrock/global` | Amazon Bedrock | 14% | n/a |
-| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 13% | 60% |
-| `qwen/qwen3.5-397b-a17b` | `streamlake` | StreamLake | 40% | 0% |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 57% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 14% | n/a |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 73% | 100% |
+| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 17% | 0% |
+| `qwen/qwen3.5-397b-a17b` | `streamlake` | StreamLake | 0% | 0% |
+| `qwen/qwen3.5-397b-a17b` | `venice` | Venice | 83% | n/a |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 20% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

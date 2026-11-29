@@ -85,25 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T15:18:05+00:00 UTC)
+## Current status (2026-11-29T15:31:24+00:00 UTC)
 
-475 models polled, 1435 inference endpoints:
-up 991, degraded 38, down 10, idle 396.
+475 models polled, 1434 inference endpoints:
+up 982, degraded 42, down 9, idle 401.
 
-Currently down (10):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 56% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 14% | 0% |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 57% | 60% |
-| `qwen/qwen3-coder` | `deepinfra/turbo` | DeepInfra | 57% | n/a |
-| `qwen/qwen3-coder` | `venice/fp8` | Venice | 28% | 100% |
+| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/priority` | DeepInfra | 79% | 40% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 81% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 17% | n/a |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 63% | 100% |
 | `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 33% | n/a |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 36% | 0% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 28% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

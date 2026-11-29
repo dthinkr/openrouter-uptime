@@ -85,20 +85,18 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T13:01:34+00:00 UTC)
+## Current status (2026-11-29T13:16:30+00:00 UTC)
 
 475 models polled, 1435 inference endpoints:
-up 1021, degraded 34, down 5, idle 375.
+up 1022, degraded 29, down 3, idle 381.
 
-Currently down (5):
+Currently down (3):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 20% | n/a |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 43% | 0% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 70% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | 0% |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 36% | 100% |
+| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 23% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,25 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T22:32:44+00:00 UTC)
+## Current status (2026-11-29T22:48:17+00:00 UTC)
 
 475 models polled, 1433 inference endpoints:
-up 988, degraded 38, down 10, idle 397.
+up 972, degraded 31, down 11, idle 419.
 
-Currently down (10):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `fireworks/ember-1` | `fireworks` | Fireworks | 38% | 100% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-4-carbon` | `google-vertex/global/priority` | Google | 0% | n/a |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 33% | 0% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 63% | 0% |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 82% | n/a |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 53% | 100% |
+| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 33% | n/a |
 | `openai/gpt-oss-120b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 0% | 0% |
-| `qwen/qwen3.8-27b` | `mancer/fp8` | Mancer 2 | 33% | 100% |
-| `z-ai/glm-5.3` | `novita/fp8` | Novita | 7% | 0% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 4% | n/a |
+| `qwen/qwen3.8-27b` | `mancer/fp8` | Mancer 2 | 33% | n/a |
+| `qwen/qwen3.8-27b` | `coreweave/fp8` | CoreWeave | 33% | n/a |
+| `z-ai/glm-5.3` | `novita/fp8` | Novita | 11% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

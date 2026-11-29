@@ -85,22 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T21:18:15+00:00 UTC)
+## Current status (2026-11-29T21:30:56+00:00 UTC)
 
 475 models polled, 1433 inference endpoints:
-up 996, degraded 30, down 7, idle 400.
+up 986, degraded 31, down 5, idle 411.
 
-Currently down (7):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 63% | 100% |
-| `minimax/minimax-m3.1-flash` | `inference-net/fp4/us` | InferenceNet | 33% | 33% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 21% | 0% |
-| `qwen/qwen3.6-27b` | `alibaba` | Alibaba | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 58% | n/a |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

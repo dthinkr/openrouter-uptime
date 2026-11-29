@@ -85,19 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T16:33:06+00:00 UTC)
+## Current status (2026-11-29T16:46:09+00:00 UTC)
 
 475 models polled, 1434 inference endpoints:
-up 996, degraded 36, down 4, idle 398.
+up 999, degraded 31, down 5, idle 399.
 
-Currently down (4):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 75% | 100% |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 60% | 0% |
-| `z-ai/glm-4.6` | `z-ai/fp4` | Z.AI | 50% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | 100% |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 40% | 80% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 82% | n/a |
+| `z-ai/glm-5.2` | `alibaba/fp8/us-east-1` | Alibaba | n/a | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,28 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T03:47:22+00:00 UTC)
+## Current status (2026-11-29T04:02:08+00:00 UTC)
 
 475 models polled, 1433 inference endpoints:
-up 999, degraded 26, down 13, idle 395.
+up 1015, degraded 28, down 12, idle 378.
 
-Currently down (13):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.1-terminus` | `siliconflow/fp8` | SiliconFlow | 83% | 0% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-chat-v3.1` | `siliconflow/fp8` | SiliconFlow | n/a | n/a |
+| `deepseek/deepseek-v3.1-terminus` | `siliconflow/fp8` | SiliconFlow | 63% | 100% |
+| `deepseek/deepseek-v4-flash` | `azure/us` | Azure | 93% | 60% |
 | `deepseek/deepseek-v4-flash-0731` | `chutes/fp8` | Chutes | 0% | n/a |
-| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 0% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 77% | 100% |
+| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 0% | n/a |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `openai/gpt-oss-120b` | `together` | Together | 55% | 100% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 14% | n/a |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 14% | n/a |
-| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 40% | n/a |
-| `z-ai/glm-5.2` | `novita/fp8` | Novita | 67% | 50% |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 53% | 100% |
-| `z-ai/glm-5.3-flash` | `sail-research/us` | Sail Research | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `openai/gpt-oss-120b` | `together` | Together | 60% | 100% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 33% | n/a |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | n/a |
+| `z-ai/glm-5.2` | `novita/fp8` | Novita | 58% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,21 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T23:31:21+00:00 UTC)
+## Current status (2026-11-29T23:46:47+00:00 UTC)
 
 475 models polled, 1433 inference endpoints:
-up 997, degraded 25, down 6, idle 405.
+up 990, degraded 24, down 9, idle 410.
 
-Currently down (6):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-fable-5.1` | `google-vertex/global` | Google | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 24% | 0% |
+| `anthropic/claude-fable-5.1` | `google-vertex/global` | Google | 33% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 0% | 0% |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 77% | 100% |
-| `nvidia/nemotron-3.5-content-safety` | `deepinfra/bf16` | DeepInfra | 50% | n/a |
-| `z-ai/glm-5.3` | `novita/fp8` | Novita | 14% | 60% |
+| `google/gemini-3.6-flash` | `google-ai-studio/flex` | Google AI Studio | 0% | 0% |
+| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 67% | n/a |
+| `openai/gpt-oss-120b` | `primeintellect/fp4` | PrimeIntellect | 0% | n/a |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 0% | 0% |
+| `qwen/qwen3.6-27b` | `chutes/fp8` | Chutes | 0% | n/a |
+| `z-ai/glm-5.3` | `novita/fp8` | Novita | 33% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

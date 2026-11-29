@@ -85,20 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T21:01:58+00:00 UTC)
+## Current status (2026-11-29T21:18:15+00:00 UTC)
 
 475 models polled, 1433 inference endpoints:
-up 1011, degraded 26, down 5, idle 391.
+up 996, degraded 30, down 7, idle 400.
 
-Currently down (5):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 56% | 0% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 78% | 67% |
-| `qwen/qwen3.6-27b` | `alibaba` | Alibaba | 0% | 0% |
-| `z-ai/glm-5.3` | `novita/fp8` | Novita | 42% | 80% |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 21% | 100% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 63% | 100% |
+| `minimax/minimax-m3.1-flash` | `inference-net/fp4/us` | InferenceNet | 33% | 33% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 21% | 0% |
+| `qwen/qwen3.6-27b` | `alibaba` | Alibaba | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

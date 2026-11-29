@@ -85,26 +85,19 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T22:48:17+00:00 UTC)
+## Current status (2026-11-29T23:03:10+00:00 UTC)
 
 475 models polled, 1433 inference endpoints:
-up 972, degraded 31, down 11, idle 419.
+up 990, degraded 29, down 4, idle 410.
 
-Currently down (11):
+Currently down (4):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `fireworks/ember-1` | `fireworks` | Fireworks | 38% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 33% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 53% | 100% |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 33% | n/a |
-| `openai/gpt-oss-120b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 4% | n/a |
-| `qwen/qwen3.8-27b` | `mancer/fp8` | Mancer 2 | 33% | n/a |
-| `qwen/qwen3.8-27b` | `coreweave/fp8` | CoreWeave | 33% | n/a |
-| `z-ai/glm-5.3` | `novita/fp8` | Novita | 11% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 62% | n/a |
+| `nvidia/nemotron-3.5-content-safety` | `deepinfra/bf16` | DeepInfra | 50% | 33% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 10% | n/a |
+| `z-ai/glm-5.3` | `novita/fp8` | Novita | 8% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

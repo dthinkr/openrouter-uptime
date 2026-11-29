@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T01:18:03+00:00 UTC)
+## Current status (2026-11-29T01:31:18+00:00 UTC)
 
 476 models polled, 1434 inference endpoints:
-up 973, degraded 41, down 20, idle 400.
+up 987, degraded 37, down 19, idle 391.
 
-Currently down (20):
+Currently down (19):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `novita/fp8` | Novita | 38% | 0% |
-| `deepseek/deepseek-v4-pro` | `novita/fp8` | Novita | 55% | 20% |
-| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash` | `novita/fp8` | Novita | 47% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `novita/fp8` | Novita | 15% | 33% |
+| `deepseek/deepseek-v4-pro` | `novita/fp8` | Novita | 24% | 20% |
+| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash` | `novita/fp8` | Novita | 17% | 20% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 38% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
+| `moonshotai/kimi-k2-0905` | `novita/fp8` | Novita | 62% | 75% |
 | `qwen/qwen3-32b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 14% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/flex` | PrimeIntellect | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/fp8` | PrimeIntellect | 9% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/fast` | PrimeIntellect | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
-| `z-ai/glm-4.7` | `novita/fp8` | Novita | 52% | 0% |
-| plus 5 more | | | | |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | n/a |
+| `thedrummer/cydonia-24b-v4.1` | `parasail/bf16` | Parasail | 78% | 100% |
+| `z-ai/glm-4.7` | `novita/fp8` | Novita | 22% | 0% |
+| `z-ai/glm-5.3` | `novita/fp8` | Novita | 17% | 20% |
+| `z-ai/glm-5.3` | `coreweave/nvfp4` | CoreWeave | n/a | n/a |
+| plus 4 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

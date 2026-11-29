@@ -85,20 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T16:46:09+00:00 UTC)
+## Current status (2026-11-29T17:01:44+00:00 UTC)
 
 475 models polled, 1434 inference endpoints:
-up 999, degraded 31, down 5, idle 399.
+up 1008, degraded 27, down 6, idle 393.
 
-Currently down (5):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/priority` | DeepInfra | 88% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | 100% |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 40% | 80% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 82% | n/a |
-| `z-ai/glm-5.2` | `alibaba/fp8/us-east-1` | Alibaba | n/a | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 100% | n/a |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 58% | 100% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 43% | n/a |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 67% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

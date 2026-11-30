@@ -85,29 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-30T06:47:38+00:00 UTC)
+## Current status (2026-11-30T07:02:32+00:00 UTC)
 
 474 models polled, 1433 inference endpoints:
-up 999, degraded 37, down 14, idle 383.
+up 1011, degraded 36, down 12, idle 374.
 
-Currently down (14):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | 0% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 0% | 0% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 67% | 80% |
-| `google/gemini-4-hydrogen` | `google-ai-studio` | Google AI Studio | 40% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 50% | n/a |
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 60% | 20% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 45% | n/a |
 | `moonshotai/kimi-k3` | `fireworks` | Fireworks | 33% | n/a |
-| `openai/gpt-6.2-astra` | `amazon-bedrock/global` | Amazon Bedrock | 17% | n/a |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 17% | n/a |
+| `openai/gpt-6.2-astra` | `amazon-bedrock/global` | Amazon Bedrock | 25% | n/a |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | n/a |
 | `xiaomi/mimo-v2.6-flash-mopd` | `featherless/fp8` | Featherless | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 62% | 100% |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 90% | 80% |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 93% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

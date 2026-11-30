@@ -85,24 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-30T18:47:38+00:00 UTC)
+## Current status (2026-11-30T19:00:47+00:00 UTC)
 
 469 models polled, 1418 inference endpoints:
-up 973, degraded 79, down 9, idle 357.
+up 979, degraded 72, down 10, idle 357.
 
-Currently down (9):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `google/gemini-4-carbon` | `google-ai-studio/priority` | Google AI Studio | 0% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | n/a | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 20% | n/a |
-| `openai/gpt-6.2-sol` | `azure` | Azure | 33% | 0% |
-| `openai/gpt-6.2-sol-pro` | `azure` | Azure | 60% | n/a |
-| `qwen/qwen3.8-27b` | `modelrun/fp4` | ModelRun | 30% | 20% |
-| `z-ai/glm-5.2` | `deepinfra/fp4/flex` | DeepInfra | 0% | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
+| `openai/gpt-6.2-sol` | `azure` | Azure | 3% | 0% |
+| `openai/gpt-6.2-sol-pro` | `azure` | Azure | 0% | 0% |
+| `qwen/qwen3.8-27b` | `modelrun/fp4` | ModelRun | 19% | n/a |
+| `tencent/hy4-flash` | `deepinfra/fp4` | DeepInfra | 73% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

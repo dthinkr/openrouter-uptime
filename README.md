@@ -85,21 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-30T04:47:55+00:00 UTC)
+## Current status (2026-11-30T05:01:00+00:00 UTC)
 
 474 models polled, 1432 inference endpoints:
-up 1016, degraded 25, down 6, idle 385.
+up 1010, degraded 30, down 6, idle 386.
 
 Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 67% | 100% |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 48% | 80% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
-| `openai/gpt-6.2-astra` | `amazon-bedrock/global` | Amazon Bedrock | 14% | 33% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 37% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 75% | n/a |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 48% | 100% |
+| `openai/gpt-6.2-astra` | `amazon-bedrock/global` | Amazon Bedrock | 33% | 20% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 62% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,26 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-30T01:02:14+00:00 UTC)
+## Current status (2026-11-30T01:17:20+00:00 UTC)
 
 475 models polled, 1433 inference endpoints:
-up 1006, degraded 24, down 11, idle 392.
+up 990, degraded 37, down 8, idle 398.
 
-Currently down (11):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
-| `deepseek/deepseek-v4-flash` | `fireworks` | Fireworks | 77% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 0% | 0% |
-| `fireworks/ember-1` | `fireworks` | Fireworks | 0% | n/a |
-| `google/gemini-3.6-flash` | `google-ai-studio/flex` | Google AI Studio | 50% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 38% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 64% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 53% | 40% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
 | `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
-| `z-ai/glm-5.3` | `novita/fp8` | Novita | 40% | 80% |
+| `ricursiveai/ripple-65b-preview` | `primeintellect/bf16` | PrimeIntellect | 0% | n/a |
+| `thedrummer/skyfall-36b-v2` | `parasail/fp8` | Parasail | 69% | 100% |
+| `z-ai/glm-5.3` | `novita/fp8` | Novita | 53% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

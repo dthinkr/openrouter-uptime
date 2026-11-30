@@ -85,29 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-30T09:15:34+00:00 UTC)
+## Current status (2026-11-30T09:31:06+00:00 UTC)
 
 472 models polled, 1425 inference endpoints:
-up 1034, degraded 44, down 14, idle 333.
+up 1046, degraded 42, down 12, idle 325.
 
-Currently down (14):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 11% | 33% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 59% | 20% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 23% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 25% | 0% |
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 56% | 0% |
-| `qwen/qwen3-vl-235b-a22b-instruct` | `venice/fp8` | Venice | 57% | 20% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 58% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 52% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 22% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `meta/muse-spark-open` | `modal` | Modal | 29% | 0% |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 0% | n/a |
+| `qwen/qwen3-vl-235b-a22b-instruct` | `venice/fp8` | Venice | 20% | 0% |
 | `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 100% | n/a |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | 0% |
-| `upstage/solar-mini-4-5` | `upstage/zdr` | Upstage | 30% | 40% |
-| `z-ai/glm-5.3` | `featherless` | Featherless | 0% | 0% |
+| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 54% | 0% |
+| `upstage/solar-mini-4-5` | `upstage/zdr` | Upstage | 37% | 100% |
+| `z-ai/glm-5.3` | `featherless` | Featherless | 50% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

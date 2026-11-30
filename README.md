@@ -85,28 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-30T00:31:06+00:00 UTC)
+## Current status (2026-11-30T00:47:42+00:00 UTC)
 
 475 models polled, 1433 inference endpoints:
-up 991, degraded 41, down 13, idle 388.
+up 1002, degraded 31, down 12, idle 388.
 
-Currently down (13):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | 0% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-v4-flash` | `fireworks` | Fireworks | 77% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 0% | 0% |
-| `google/gemini-3.6-flash` | `google-ai-studio/flex` | Google AI Studio | 4% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 46% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 47% | 20% |
+| `fireworks/ember-1` | `fireworks` | Fireworks | 0% | n/a |
+| `google/gemini-3.6-flash` | `google-ai-studio/flex` | Google AI Studio | 21% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 28% | 60% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 20% | n/a |
-| `nvidia/nemotron-3-super-120b-a12b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 58% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b` | `deepinfra/fp4/priority` | DeepInfra | 14% | n/a |
-| `openai/gpt-oss-120b` | `together` | Together | 86% | 50% |
-| `openai/gpt-oss-120b` | `primeintellect/fp4` | PrimeIntellect | 0% | n/a |
-| `z-ai/glm-5.3` | `novita/fp8` | Novita | 63% | 60% |
+| `openai/gpt-oss-120b` | `together` | Together | 82% | 100% |
+| `z-ai/glm-5.3` | `novita/fp8` | Novita | 43% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

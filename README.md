@@ -85,23 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-30T04:32:56+00:00 UTC)
+## Current status (2026-11-30T04:47:55+00:00 UTC)
 
-474 models polled, 1431 inference endpoints:
-up 1022, degraded 30, down 8, idle 371.
+474 models polled, 1432 inference endpoints:
+up 1016, degraded 25, down 6, idle 385.
 
-Currently down (8):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 12% | 0% |
-| `nvidia/nemotron-3.5-lightning` | `venice/fp4` | Venice | 0% | n/a |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 14% | 20% |
-| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 50% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 67% | 100% |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 48% | 80% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
+| `openai/gpt-6.2-astra` | `amazon-bedrock/global` | Amazon Bedrock | 14% | 33% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 37% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

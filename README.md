@@ -85,26 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-30T18:16:32+00:00 UTC)
+## Current status (2026-11-30T18:33:28+00:00 UTC)
 
-469 models polled, 1419 inference endpoints:
-up 981, degraded 76, down 11, idle 351.
+469 models polled, 1418 inference endpoints:
+up 976, degraded 82, down 8, idle 352.
 
-Currently down (11):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 22% | 0% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | 0% |
-| `google/gemma-3-4b-it` | `deepinfra/bf16/priority` | DeepInfra | 0% | n/a |
-| `google/gemma-4-31b-it` | `primeintellect/fp8` | PrimeIntellect | 11% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `openai/gpt-6.2-sol` | `azure` | Azure | 3% | 0% |
-| `openai/gpt-6.2-sol-pro` | `azure` | Azure | 8% | 0% |
-| `openai/gpt-oss-120b` | `venice/int4` | Venice | 90% | 100% |
-| `qwen/qwen3.5-397b-a17b` | `streamlake` | StreamLake | 17% | n/a |
+| `google/gemini-4-carbon` | `google-ai-studio/priority` | Google AI Studio | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 50% | n/a |
+| `openai/gpt-6.2-sol` | `azure` | Azure | 37% | 0% |
+| `openai/gpt-6.2-sol-pro` | `azure` | Azure | 25% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

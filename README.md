@@ -85,28 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-30T08:46:56+00:00 UTC)
+## Current status (2026-11-30T09:03:15+00:00 UTC)
 
 472 models polled, 1426 inference endpoints:
-up 1002, degraded 35, down 13, idle 376.
+up 1015, degraded 42, down 12, idle 357.
 
-Currently down (13):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `fireworks` | Fireworks | 43% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 0% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 100% | n/a |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 56% | 60% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 64% | 100% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 41% | 100% |
-| `google/gemini-4-carbon` | `google-vertex/global` | Google | 60% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | 50% |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
-| `qwen/qwen3-14b` | `deepinfra/fp8/priority` | DeepInfra | 67% | 33% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 43% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 43% | 0% |
+| `google/gemini-4-carbon` | `google-vertex/global` | Google | 60% | 100% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 6% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8/priority` | DeepInfra | 25% | n/a |
 | `qwen/qwen3.5-27b` | `alibaba` | Alibaba | n/a | n/a |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 40% | 50% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 33% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 37% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

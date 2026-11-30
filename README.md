@@ -85,25 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-30T03:48:27+00:00 UTC)
+## Current status (2026-11-30T04:02:17+00:00 UTC)
 
 474 models polled, 1431 inference endpoints:
-up 984, degraded 33, down 10, idle 404.
+up 986, degraded 34, down 9, idle 402.
 
-Currently down (10):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `azure/us` | Azure | 80% | 60% |
-| `deepseek/deepseek-v4-flash-0731` | `novita/fp8` | Novita | 63% | 20% |
+| `deepseek/deepseek-v4-flash` | `azure/us` | Azure | 80% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 62% | 100% |
 | `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 0% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 71% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | 0% |
-| `openai/gpt-6.2-astra` | `amazon-bedrock/global` | Amazon Bedrock | 0% | n/a |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 79% | 60% |
-| `z-ai/glm-5.1` | `streamlake/fp8` | StreamLake | n/a | n/a |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 77% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 77% | 80% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8` | DeepInfra | 86% | 100% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 59% | 0% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 72% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,27 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-30T10:03:09+00:00 UTC)
+## Current status (2026-11-30T10:15:45+00:00 UTC)
 
 472 models polled, 1426 inference endpoints:
-up 1022, degraded 36, down 13, idle 355.
+up 1017, degraded 36, down 12, idle 361.
 
-Currently down (13):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 63% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 64% | 100% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 53% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 25% | 0% |
-| `meta/muse-spark-open` | `modal` | Modal | 62% | 100% |
-| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 68% | 100% |
-| `moonshotai/kimi-k3` | `makora/fp4` | Makora | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 3% | 0% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 45% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 77% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 23% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `alibaba/prime` | Alibaba | 40% | n/a |
+| `openai/gpt-6.2-astra` | `google-vertex/global` | Google | 25% | 25% |
 | `qwen/qwen3-vl-235b-a22b-instruct` | `venice/fp8` | Venice | 0% | 0% |
 | `qwen/qwen3.5-27b` | `alibaba` | Alibaba | n/a | n/a |
-| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 18% | 25% |
+| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 9% | 0% |
 | `z-ai/glm-5.2` | `novita/fp8` | Novita | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

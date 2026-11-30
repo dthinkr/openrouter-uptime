@@ -85,25 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-30T12:46:08+00:00 UTC)
+## Current status (2026-11-30T13:03:02+00:00 UTC)
 
 472 models polled, 1426 inference endpoints:
-up 1018, degraded 34, down 10, idle 364.
+up 1025, degraded 39, down 9, idle 353.
 
-Currently down (10):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 62% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 48% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 60% | 67% |
-| `mistralai/mistral-large-2407` | `mistral` | Mistral | 33% | n/a |
-| `mistralai/mistral-large-2407` | `mistral/eu` | Mistral | 33% | n/a |
-| `nex-agi/nex-n2.5-mini` | `nex-agi/bf16` | Nex AGI | 3% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 18% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 64% | 33% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 85% | 50% |
+| `nex-agi/nex-n2.5-mini` | `nex-agi/bf16` | Nex AGI | 0% | 0% |
 | `nex-agi/nex-n2.5-pro` | `nex-agi/fp8` | Nex AGI | 0% | n/a |
-| `nex-agi/nex-n2.6` | `nex-agi/fp8` | Nex AGI | 15% | 0% |
+| `nex-agi/nex-n2.6` | `nex-agi/fp8` | Nex AGI | 0% | n/a |
 | `qwen/qwen3-vl-235b-a22b-instruct` | `venice/fp8` | Venice | 0% | 0% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 17% | 50% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 27% | 50% |
+| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

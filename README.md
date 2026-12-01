@@ -85,28 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-01T19:31:56+00:00 UTC)
+## Current status (2026-12-01T19:47:02+00:00 UTC)
 
 470 models polled, 1391 inference endpoints:
-up 1001, degraded 36, down 13, idle 341.
+up 1009, degraded 34, down 10, idle 338.
 
-Currently down (13):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 13% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 7% | 0% |
 | `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash-1017` | `together/us` | Together | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 50% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 7% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 71% | n/a |
-| `moonshotai/kimi-k2.6` | `deepinfra/fp4` | DeepInfra | 67% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 0% | n/a |
-| `x-ai/grok-4.20-multi-agent` | `xai/zdr` | xAI | 0% | n/a |
-| `z-ai/glm-5.3` | `nebius/fp4` | Nebius | 0% | n/a |
-| `z-ai/glm-5.3` | `modelrun/fp4` | ModelRun | 67% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 10% | 20% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 25% | n/a |
+| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 41% | 75% |
+| `x-ai/grok-4.20-multi-agent` | `xai/zdr` | xAI | 0% | 0% |
+| `z-ai/glm-5.3` | `akashml/fp4` | AkashML | 75% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

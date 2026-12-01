@@ -85,30 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-01T17:31:20+00:00 UTC)
+## Current status (2026-12-01T17:48:31+00:00 UTC)
 
 469 models polled, 1401 inference endpoints:
-up 1025, degraded 47, down 15, idle 314.
+up 1026, degraded 50, down 16, idle 309.
 
-Currently down (15):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
 | `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 40% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `featherless/fp8` | Featherless | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 13% | 0% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 50% | 20% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 100% | n/a |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 37% | 60% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `moonshotai/kimi-k3` | `chutes/mxfp4` | Chutes | 50% | n/a |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 43% | 100% |
-| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 42% | 100% |
-| `openai/gpt-oss-120b` | `together` | Together | 3% | 0% |
-| `z-ai/glm-5.3` | `coreweave/nvfp4` | CoreWeave | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 0% | 0% |
+| `gryphe/mythomax-l2-13b` | `mancer/fp8` | Mancer 2 | 59% | 0% |
+| `openai/gpt-oss-120b` | `together` | Together | 30% | 60% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 35% | 0% |
+| `z-ai/glm-5.3` | `coreweave/nvfp4` | CoreWeave | n/a | n/a |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

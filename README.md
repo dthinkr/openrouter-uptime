@@ -85,24 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-01T22:18:00+00:00 UTC)
+## Current status (2026-12-01T22:30:40+00:00 UTC)
 
 469 models polled, 1391 inference endpoints:
-up 999, degraded 38, down 9, idle 345.
+up 988, degraded 39, down 10, idle 354.
 
-Currently down (9):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 33% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 30% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 57% | 0% |
-| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 48% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 50% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 67% | 100% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 17% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 20% | n/a |
+| `moonshotai/kimi-k2.6` | `parasail/int4` | Parasail | 0% | n/a |
+| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 18% | n/a |
 | `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 83% | 20% |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 40% | 100% |
+| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 37% | 0% |
+| `z-ai/glm-5.3-flash` | `streamlake/fp8` | StreamLake | 52% | 25% |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 63% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

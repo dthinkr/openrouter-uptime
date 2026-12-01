@@ -85,26 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-01T01:16:01+00:00 UTC)
+## Current status (2026-12-01T01:32:50+00:00 UTC)
 
 472 models polled, 1419 inference endpoints:
-up 1026, degraded 40, down 11, idle 342.
+up 1023, degraded 40, down 15, idle 341.
 
-Currently down (11):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | n/a | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `novita/fp8` | Novita | 63% | 100% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `minimax/minimax-m3.1-flash` | `inferact-vllm/nvfp4` | Inferact vLLM | 27% | 60% |
-| `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | 71% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 29% | 0% |
+| `minimax/minimax-m3.1-flash` | `inferact-vllm/nvfp4` | Inferact vLLM | 60% | 100% |
+| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 55% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | 56% | n/a |
 | `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
-| `qwen/qwen3-coder` | `venice/fp8` | Venice | 43% | 80% |
-| `qwen/qwen3-vl-235b-a22b-instruct` | `venice/fp8` | Venice | 0% | 0% |
+| `qwen/qwen3-32b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `qwen/qwen3-coder` | `venice/fp8` | Venice | 36% | 40% |
+| `qwen/qwen3-vl-235b-a22b-instruct` | `venice/fp8` | Venice | 21% | 50% |
 | `qwen/qwen3.5-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `ricursiveai/ripple-65b-preview` | `primeintellect/bf16` | PrimeIntellect | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `primeintellect/flex` | PrimeIntellect | 0% | n/a |
+| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 29% | 20% |
+| `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 93% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,31 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-01T17:03:03+00:00 UTC)
+## Current status (2026-12-01T17:15:37+00:00 UTC)
 
 469 models polled, 1401 inference endpoints:
-up 994, degraded 48, down 17, idle 342.
+up 1005, degraded 48, down 13, idle 335.
 
-Currently down (17):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
 | `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 20% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `together/us` | Together | 48% | 50% |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 25% | n/a |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 33% | 80% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 0% | 0% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 23% | 20% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
 | `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 50% | n/a |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 17% | 80% |
-| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 90% | 40% |
-| `openai/gpt-oss-120b` | `together` | Together | 14% | 0% |
-| `qwen/qwen3-coder` | `venice/fp8` | Venice | 47% | 100% |
-| `z-ai/glm-5.2` | `novita/fp8` | Novita | 67% | 100% |
-| plus 2 more | | | | |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 20% | 100% |
+| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 70% | 0% |
+| `openai/gpt-oss-120b` | `together` | Together | 10% | 0% |
+| `z-ai/glm-5.2` | `novita/fp8` | Novita | 62% | 100% |
+| `z-ai/glm-5.3` | `coreweave/nvfp4` | CoreWeave | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

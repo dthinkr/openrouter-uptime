@@ -85,30 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-01T01:32:50+00:00 UTC)
+## Current status (2026-12-01T01:45:59+00:00 UTC)
 
 472 models polled, 1419 inference endpoints:
-up 1023, degraded 40, down 15, idle 341.
+up 1014, degraded 35, down 14, idle 356.
 
-Currently down (15):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | n/a | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `novita/fp8` | Novita | 63% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `novita/fp8` | Novita | 62% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 76% | 100% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 29% | 0% |
-| `minimax/minimax-m3.1-flash` | `inferact-vllm/nvfp4` | Inferact vLLM | 60% | 100% |
-| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 55% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | 56% | n/a |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
-| `qwen/qwen3-32b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `qwen/qwen3-coder` | `venice/fp8` | Venice | 36% | 40% |
-| `qwen/qwen3-vl-235b-a22b-instruct` | `venice/fp8` | Venice | 21% | 50% |
-| `qwen/qwen3.5-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 29% | 20% |
-| `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 93% | 60% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 56% | n/a |
+| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | 81% | 20% |
+| `qwen/qwen3-coder` | `deepinfra/turbo` | DeepInfra | 33% | 0% |
+| `qwen/qwen3-coder` | `venice/fp8` | Venice | 48% | 100% |
+| `qwen/qwen3-vl-235b-a22b-instruct` | `venice/fp8` | Venice | 23% | 0% |
+| `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 0% | n/a |
+| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 33% | 60% |
+| `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 77% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

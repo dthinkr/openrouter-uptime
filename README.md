@@ -85,30 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-01T21:03:20+00:00 UTC)
+## Current status (2026-12-01T21:17:58+00:00 UTC)
 
-469 models polled, 1390 inference endpoints:
-up 994, degraded 33, down 15, idle 348.
+469 models polled, 1389 inference endpoints:
+up 999, degraded 30, down 11, idle 349.
 
-Currently down (15):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | 0% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `together/us` | Together | 25% | 33% |
+| `deepseek/deepseek-v4.1-flash-1017` | `together/us` | Together | 14% | n/a |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemma-3-27b-it` | `deepinfra/fp8/priority` | DeepInfra | 74% | n/a |
-| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 78% | 100% |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 3% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 20% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 64% | n/a |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 30% | 100% |
-| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
-| `x-ai/grok-4.20-multi-agent` | `xai/zdr` | xAI | 44% | n/a |
-| `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 44% | n/a |
+| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 76% | n/a |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 3% | 20% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 27% | 80% |
+| `x-ai/grok-4.20-multi-agent` | `xai/zdr` | xAI | 11% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

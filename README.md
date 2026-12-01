@@ -85,30 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-01T10:46:49+00:00 UTC)
+## Current status (2026-12-01T11:00:52+00:00 UTC)
 
 472 models polled, 1413 inference endpoints:
-up 1005, degraded 41, down 15, idle 352.
+up 1004, degraded 39, down 14, idle 356.
 
-Currently down (15):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | n/a | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 50% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 26% | 0% |
-| `google/gemma-4-31b-it` | `crusoe` | Crusoe | 54% | 80% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 47% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 50% | 0% |
-| `openai/gpt-6-sol` | `amazon-bedrock/global` | Amazon Bedrock | 93% | 100% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 93% | 100% |
-| `openai/gpt-6.2-sol` | `azure` | Azure | 7% | 0% |
-| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 73% | n/a |
-| `qwen/qwen3.5-35b-a3b` | `deepinfra/fp8` | DeepInfra | 63% | 100% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 23% | 20% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 33% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 25% | 0% |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 77% | 100% |
+| `moonshotai/kimi-k2.6` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 38% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 23% | 100% |
+| `openai/gpt-6.2-sol` | `azure` | Azure | 0% | 0% |
+| `qwen/qwen3-coder` | `venice/fp8` | Venice | 62% | 0% |
+| `qwen/qwen3.5-35b-a3b` | `deepinfra/fp8` | DeepInfra | 63% | n/a |
+| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 0% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 43% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

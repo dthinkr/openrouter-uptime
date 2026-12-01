@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-01T09:18:04+00:00 UTC)
+## Current status (2026-12-01T09:33:01+00:00 UTC)
 
-472 models polled, 1412 inference endpoints:
-up 975, degraded 61, down 23, idle 353.
+472 models polled, 1413 inference endpoints:
+up 986, degraded 52, down 20, idle 355.
 
-Currently down (23):
+Currently down (20):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `deepseek/deepseek-v3.1-terminus` | `siliconflow/fp8` | SiliconFlow | 68% | 50% |
+| `deepseek/deepseek-chat-v3.1` | `siliconflow/fp8` | SiliconFlow | 68% | 100% |
+| `deepseek/deepseek-v3.1-terminus` | `siliconflow/fp8` | SiliconFlow | 63% | 100% |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | n/a | n/a |
-| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8` | DeepInfra | 56% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 67% | 40% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 80% | 100% |
-| `google/gemma-3-27b-it` | `nebius/fp8` | Nebius | 63% | 100% |
-| `google/gemma-3-27b-it` | `deepinfra/fp8/priority` | DeepInfra | 19% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
-| `ibm-granite/granite-4.2-8b` | `coreweave/bf16` | CoreWeave | 15% | n/a |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 77% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 39% | 100% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 55% | 0% |
+| `google/gemma-3-27b-it` | `nebius/fp8` | Nebius | 87% | 100% |
+| `google/gemma-3-27b-it` | `deepinfra/fp8/priority` | DeepInfra | 33% | n/a |
+| `ibm-granite/granite-4.2-8b` | `coreweave/bf16` | CoreWeave | 18% | n/a |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 75% | 100% |
 | `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 50% | n/a |
-| plus 8 more | | | | |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 62% | n/a |
+| plus 5 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

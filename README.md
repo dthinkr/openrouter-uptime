@@ -85,31 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-01T10:18:09+00:00 UTC)
+## Current status (2026-12-01T10:30:42+00:00 UTC)
 
 472 models polled, 1414 inference endpoints:
-up 1011, degraded 35, down 17, idle 351.
+up 1001, degraded 42, down 14, idle 357.
 
-Currently down (17):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | n/a | n/a |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 59% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 20% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 67% | n/a |
-| `moonshotai/kimi-k2.6` | `deepinfra/fp4` | DeepInfra | 75% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 20% | 100% |
-| `openai/gpt-6-sol` | `amazon-bedrock/global` | Amazon Bedrock | 85% | 60% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 70% | 60% |
-| `qwen/qwen3.6-27b` | `chutes/fp8` | Chutes | 38% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 46% | 0% |
+| `google/gemma-4-31b-it` | `crusoe` | Crusoe | 53% | 60% |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 61% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 30% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 53% | 100% |
+| `openai/gpt-6-sol` | `amazon-bedrock/global` | Amazon Bedrock | 85% | 100% |
+| `openai/gpt-6-sol` | `openai` | OpenAI | 70% | 100% |
+| `openai/gpt-6.2-sol` | `azure` | Azure | 47% | 0% |
 | `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `thinkingmachines/inkling-2-mini` | `darkbloom/nvfp4` | Darkbloom | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 29% | 0% |
-| plus 2 more | | | | |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 19% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 40% | 40% |
+| `xiaomi/mimo-v2.6-flash` | `featherless/fp8` | Featherless | 40% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

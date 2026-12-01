@@ -85,29 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-01T01:45:59+00:00 UTC)
+## Current status (2026-12-01T02:02:20+00:00 UTC)
 
-472 models polled, 1419 inference endpoints:
-up 1014, degraded 35, down 14, idle 356.
+472 models polled, 1418 inference endpoints:
+up 993, degraded 39, down 12, idle 374.
 
-Currently down (14):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | n/a | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `novita/fp8` | Novita | 62% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 76% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 56% | n/a |
-| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | 81% | 20% |
-| `qwen/qwen3-coder` | `deepinfra/turbo` | DeepInfra | 33% | 0% |
-| `qwen/qwen3-coder` | `venice/fp8` | Venice | 48% | 100% |
-| `qwen/qwen3-vl-235b-a22b-instruct` | `venice/fp8` | Venice | 23% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 62% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 75% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 57% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | 71% | n/a |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
+| `qwen/qwen3-coder` | `deepinfra/turbo` | DeepInfra | 67% | n/a |
+| `qwen/qwen3-vl-235b-a22b-instruct` | `venice/fp8` | Venice | 22% | 0% |
 | `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 0% | n/a |
-| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 33% | 60% |
+| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 33% | 40% |
 | `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 77% | 40% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 50% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

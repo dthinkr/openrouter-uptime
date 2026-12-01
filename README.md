@@ -85,22 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-01T21:45:45+00:00 UTC)
+## Current status (2026-12-01T22:01:02+00:00 UTC)
 
-469 models polled, 1390 inference endpoints:
-up 976, degraded 42, down 7, idle 365.
+469 models polled, 1389 inference endpoints:
+up 971, degraded 53, down 6, idle 359.
 
-Currently down (7):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 100% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 27% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | 100% |
-| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 46% | 100% |
-| `openai/gpt-6.2-astra` | `google-vertex/global` | Google | 33% | 0% |
-| `openai/gpt-oss-120b` | `nebius/fp4` | Nebius | 73% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 50% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 33% | 40% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 64% | 100% |
+| `openai/gpt-6.2-astra` | `google-vertex/global` | Google | 33% | 100% |
+| `qwen/qwen3.6-27b` | `chutes/fp8` | Chutes | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

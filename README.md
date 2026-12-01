@@ -85,28 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-01T04:47:37+00:00 UTC)
+## Current status (2026-12-01T05:01:58+00:00 UTC)
 
 472 models polled, 1411 inference endpoints:
-up 1001, degraded 31, down 13, idle 366.
+up 1000, degraded 30, down 10, idle 371.
 
-Currently down (13):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `novita/fp8` | Novita | 63% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
+| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 30% | 0% |
 | `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `google/gemma-3-12b-it` | `deepinfra/bf16` | DeepInfra | 19% | 0% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `kt/midm-k-3.0-pro` | `kt` | KT | 0% | n/a |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 48% | 100% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 60% | 50% |
-| `openai/gpt-oss-120b` | `coreweave/fp4` | CoreWeave | 50% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 71% | n/a |
+| `openai/gpt-oss-120b` | `coreweave/fp4` | CoreWeave | 47% | 100% |
 | `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
 | `qwen/qwen3-vl-235b-a22b-instruct` | `venice/fp8` | Venice | 9% | 0% |
+| `thinkingmachines/inkling-2-mini` | `io-net/nvfp4` | Io Net | 86% | 67% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

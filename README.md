@@ -85,28 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-01T19:17:13+00:00 UTC)
+## Current status (2026-12-01T19:31:56+00:00 UTC)
 
-470 models polled, 1403 inference endpoints:
-up 1014, degraded 40, down 13, idle 336.
+470 models polled, 1391 inference endpoints:
+up 1001, degraded 36, down 13, idle 341.
 
 Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 17% | 40% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 13% | 0% |
 | `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `together/us` | Together | 0% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 60% | 100% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 33% | 100% |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 13% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `together/us` | Together | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 50% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 7% | 0% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 75% | 67% |
-| `moonshotai/kimi-k2.6` | `deepinfra/fp4` | DeepInfra | 50% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 0% | n/a |
-| `x-ai/grok-4.20-multi-agent` | `xai/zdr` | xAI | 33% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 71% | n/a |
+| `moonshotai/kimi-k2.6` | `deepinfra/fp4` | DeepInfra | 67% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 0% | n/a |
+| `x-ai/grok-4.20-multi-agent` | `xai/zdr` | xAI | 0% | n/a |
+| `z-ai/glm-5.3` | `nebius/fp4` | Nebius | 0% | n/a |
+| `z-ai/glm-5.3` | `modelrun/fp4` | ModelRun | 67% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

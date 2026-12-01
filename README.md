@@ -85,29 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-01T13:46:08+00:00 UTC)
+## Current status (2026-12-01T14:02:35+00:00 UTC)
 
 468 models polled, 1401 inference endpoints:
-up 1000, degraded 44, down 14, idle 343.
+up 997, degraded 49, down 16, idle 339.
 
-Currently down (14):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `doubleword/fp8` | Doubleword | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 70% | 100% |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 53% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | 20% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 20% | 100% |
-| `moonshotai/kimi-k2.6` | `deepinfra/fp4` | DeepInfra | 50% | n/a |
-| `nvidia/nemotron-3.5-super-vl` | `primeintellect/nvfp4` | PrimeIntellect | 80% | 20% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 25% | n/a |
-| `x-ai/grok-4.3` | `xai/zdr` | xAI | 73% | 80% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 27% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 33% | 60% |
+| `deepseek/deepseek-v4.1-flash-1017` | `relace/fp4` | Relace | 60% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 12% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 77% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 59% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 37% | 80% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 33% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 67% | n/a |
+| `openai/gpt-oss-120b` | `amazon-bedrock` | Amazon Bedrock | 97% | 80% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | 0% |
+| `x-ai/grok-4.3` | `xai` | xAI | 43% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 14% | n/a |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

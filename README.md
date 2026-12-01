@@ -85,26 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-01T07:48:01+00:00 UTC)
+## Current status (2026-12-01T08:02:16+00:00 UTC)
 
 472 models polled, 1411 inference endpoints:
-up 996, degraded 34, down 11, idle 370.
+up 999, degraded 39, down 13, idle 360.
 
-Currently down (11):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | n/a | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 82% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 48% | 40% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `morph/fp8` | Morph | 63% | 20% |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 50% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 40% | 80% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 88% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 12% | 50% |
+| `moonshotai/kimi-k3.1-pro` | `morph/fp8` | Morph | 13% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `alibaba` | Alibaba | 40% | n/a |
+| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 96% | 100% |
+| `thedrummer/unslopnemo-12b` | `parasail/bf16` | Parasail | 70% | 0% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 90% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

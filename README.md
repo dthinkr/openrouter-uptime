@@ -85,26 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-30T23:46:47+00:00 UTC)
+## Current status (2026-12-01T00:02:22+00:00 UTC)
 
 472 models polled, 1419 inference endpoints:
-up 1017, degraded 24, down 11, idle 367.
+up 1006, degraded 25, down 12, idle 376.
 
-Currently down (11):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | n/a | n/a |
-| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 10% | 60% |
+| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 33% | 60% |
 | `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | n/a |
 | `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `minimax/minimax-m3` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
 | `openai/gpt-6.2-astra-pro` | `openai` | OpenAI | 0% | n/a |
 | `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `openai/gpt-oss-20b` | `deepinfra/bf16` | DeepInfra | 67% | 100% |
-| `qwen/qwen3-vl-235b-a22b-instruct` | `venice/fp8` | Venice | 67% | 80% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.8-27b` | `streamlake` | StreamLake | 0% | 0% |
-| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 36% | 0% |
+| `openai/gpt-oss-20b` | `deepinfra/bf16` | DeepInfra | 75% | n/a |
+| `qwen/qwen3-vl-235b-a22b-instruct` | `venice/fp8` | Venice | 67% | 40% |
+| `qwen/qwen3.8-27b` | `streamlake` | StreamLake | 17% | 100% |
+| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 53% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,22 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T22:31:51+00:00 UTC)
+## Current status (2026-12-02T22:46:03+00:00 UTC)
 
 466 models polled, 1390 inference endpoints:
-up 1000, degraded 30, down 7, idle 353.
+up 998, degraded 28, down 8, idle 356.
 
-Currently down (7):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 38% | n/a |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `mistralai/mistral-large-2407` | `mistral/zdr` | Mistral | 0% | n/a |
-| `mistralai/mistral-large-2407` | `mistral` | Mistral | 0% | n/a |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 10% | 0% |
+| `qwen/qwen3-32b` | `siliconflow/fp8` | SiliconFlow | 38% | 0% |
+| `qwen/qwen3.5-397b-a17b` | `streamlake` | StreamLake | 76% | 20% |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 75% | 40% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 10% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

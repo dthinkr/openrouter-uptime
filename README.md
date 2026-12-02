@@ -85,29 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T15:47:19+00:00 UTC)
+## Current status (2026-12-02T16:00:43+00:00 UTC)
 
 465 models polled, 1397 inference endpoints:
-up 1011, degraded 34, down 14, idle 338.
+up 1017, degraded 39, down 15, idle 326.
 
-Currently down (14):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 44% | n/a |
-| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 67% | 33% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 60% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 78% | 100% |
 | `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 0% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
 | `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 38% | 0% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 50% | n/a |
-| `qwen/qwen3-14b` | `deepinfra/fp8` | DeepInfra | 44% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/priority` | DeepInfra | 80% | 100% |
-| `qwen/qwen3-coder` | `deepinfra/turbo` | DeepInfra | 40% | 0% |
-| `qwen/qwen3-coder` | `venice/fp8` | Venice | 93% | 100% |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 68% | 100% |
+| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 14% | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8` | DeepInfra | 20% | 100% |
+| `qwen/qwen3-coder` | `deepinfra/turbo` | DeepInfra | 8% | n/a |
+| `qwen/qwen3-coder` | `venice/fp8` | Venice | 78% | n/a |
+| `recursive/flint-v1.0:free` | `recursive/bf16` | Recursive | 7% | 0% |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 44% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

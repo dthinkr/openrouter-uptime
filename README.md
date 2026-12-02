@@ -85,24 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T12:02:39+00:00 UTC)
+## Current status (2026-12-02T12:17:15+00:00 UTC)
 
 465 models polled, 1397 inference endpoints:
-up 987, degraded 40, down 9, idle 361.
+up 991, degraded 44, down 13, idle 349.
 
-Currently down (9):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 50% | 100% |
-| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 0% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 19% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `sail-research/fp4` | Sail Research | 0% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 43% | 0% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | 50% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | 0% |
 | `moonshotai/kimi-k2.6` | `venice/int4` | Venice | 0% | n/a |
-| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 0% | 0% |
-| `z-ai/glm-4.7-flash` | `cloudflare` | Cloudflare | 31% | 100% |
-| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 37% | 40% |
+| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 10% | 60% |
+| `x-ai/grok-4.7` | `amazon-bedrock/global` | Amazon Bedrock | 0% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `featherless/fp8` | Featherless | n/a | n/a |
+| `z-ai/glm-5` | `amazon-bedrock` | Amazon Bedrock | 75% | 80% |
+| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 27% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

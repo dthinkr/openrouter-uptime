@@ -85,28 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T12:33:17+00:00 UTC)
+## Current status (2026-12-02T12:48:15+00:00 UTC)
 
 465 models polled, 1397 inference endpoints:
-up 996, degraded 36, down 13, idle 352.
+up 984, degraded 35, down 10, idle 368.
 
-Currently down (13):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 0% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `sail-research/fp4` | Sail Research | 73% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 43% | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 33% | 0% |
+| `deepseek/deepseek-v3.2` | `featherless/fp8` | Featherless | 57% | 80% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 47% | 40% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 30% | n/a |
-| `moonshotai/kimi-k2.6` | `venice/int4` | Venice | 0% | n/a |
-| `openai/gpt-oss-120b` | `together` | Together | 68% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8` | DeepInfra | 46% | 100% |
-| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `x-ai/grok-4.7` | `amazon-bedrock/global` | Amazon Bedrock | 0% | n/a |
-| `z-ai/glm-5` | `amazon-bedrock` | Amazon Bedrock | 50% | 80% |
-| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 20% | 60% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `openai/gpt-oss-120b` | `together` | Together | 29% | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8` | DeepInfra | 53% | n/a |
+| `z-ai/glm-5` | `amazon-bedrock` | Amazon Bedrock | 67% | 100% |
+| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 53% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

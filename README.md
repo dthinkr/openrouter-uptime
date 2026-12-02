@@ -85,25 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T04:15:36+00:00 UTC)
+## Current status (2026-12-02T04:30:38+00:00 UTC)
 
-468 models polled, 1391 inference endpoints:
-up 944, degraded 48, down 10, idle 389.
+468 models polled, 1392 inference endpoints:
+up 973, degraded 49, down 14, idle 356.
 
-Currently down (10):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | 0% |
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 29% | 0% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 5% | n/a |
+| `deepseek/deepseek-r1-0528` | `streamlake` | StreamLake | 55% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 0% | 0% |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 40% | 0% |
-| `google/lyria-3-clip-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `tenstorrent/fp8` | Tenstorrent | 85% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 37% | 0% |
+| `google/lyria-3-clip-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-lightning` | `venice/fp4` | Venice | 0% | n/a |
+| `openai/gpt-6.2-astra` | `google-vertex/global` | Google | 0% | n/a |
 | `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `streamlake/fp8` | StreamLake | 38% | 0% |
+| `z-ai/glm-5` | `streamlake/fp8` | StreamLake | 71% | 100% |
+| `z-ai/glm-5.3-flash` | `streamlake/fp8` | StreamLake | 43% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

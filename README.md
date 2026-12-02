@@ -85,27 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T13:18:35+00:00 UTC)
+## Current status (2026-12-02T13:33:23+00:00 UTC)
 
 465 models polled, 1397 inference endpoints:
-up 1000, degraded 35, down 12, idle 350.
+up 1008, degraded 36, down 10, idle 343.
 
-Currently down (12):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-4.8` | `amazon-bedrock` | Amazon Bedrock | 81% | 80% |
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 44% | 0% |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 45% | 50% |
 | `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 0% | n/a |
-| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 83% | 80% |
-| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 60% | 80% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 64% | 40% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
+| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 87% | 100% |
+| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 60% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 62% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 77% | 80% |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 40% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 54% | 33% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 73% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 22% | 67% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

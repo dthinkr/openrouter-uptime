@@ -85,27 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T14:32:03+00:00 UTC)
+## Current status (2026-12-02T14:46:17+00:00 UTC)
 
 465 models polled, 1397 inference endpoints:
-up 1001, degraded 41, down 12, idle 343.
+up 997, degraded 41, down 14, idle 345.
 
-Currently down (12):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 28% | 100% |
-| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 75% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 27% | 20% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 33% | 50% |
+| `amazon/ergo-1.0` | `inference-net/mxfp4` | InferenceNet | n/a | n/a |
+| `amazon/ergo-1.0` | `amazon-bedrock/global` | Amazon Bedrock | 20% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 78% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 40% | 40% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `primeintellect/fp8` | PrimeIntellect | 62% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 30% | 33% |
-| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 50% | 20% |
-| `qwen/qwen3-14b` | `deepinfra/fp8` | DeepInfra | 32% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 57% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 40% | 60% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 67% | n/a |
+| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 53% | 60% |
+| `openai/gpt-oss-120b` | `together` | Together | 60% | 40% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 43% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 50% | 0% |
+| `z-ai/glm-4.7-flash` | `cloudflare` | Cloudflare | 44% | 50% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

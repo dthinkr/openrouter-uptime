@@ -85,26 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T11:02:23+00:00 UTC)
+## Current status (2026-12-02T11:17:03+00:00 UTC)
 
 465 models polled, 1398 inference endpoints:
-up 979, degraded 50, down 11, idle 358.
+up 993, degraded 43, down 17, idle 345.
 
-Currently down (11):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `featherless/mxfp4` | Featherless | 27% | 20% |
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 17% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 79% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-4-argon` | `google-vertex/global` | Google | 43% | 0% |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 38% | 0% |
+| `amazon/ergo-1.0` | `featherless/mxfp4` | Featherless | 45% | 100% |
+| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 50% | 0% |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 13% | 20% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-4-argon` | `google-vertex/global` | Google | 37% | 100% |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 50% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 29% | n/a |
-| `moonshotai/kimi-k2.6` | `venice/int4` | Venice | 33% | n/a |
-| `thinkingmachines/inkling-2-small` | `cloudflare` | Cloudflare | 60% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 10% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 67% | 0% |
+| `moonshotai/kimi-k2.6` | `venice/int4` | Venice | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `cloudflare` | Cloudflare | 82% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 62% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 30% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `featherless/fp8` | Featherless | 40% | 0% |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

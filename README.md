@@ -85,30 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T15:01:32+00:00 UTC)
+## Current status (2026-12-02T15:18:00+00:00 UTC)
 
 465 models polled, 1397 inference endpoints:
-up 998, degraded 37, down 15, idle 347.
+up 1006, degraded 38, down 9, idle 344.
 
-Currently down (15):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/ergo-1.0` | `inference-net/mxfp4` | InferenceNet | 0% | n/a |
-| `amazon/ergo-1.0` | `amazon-bedrock/global` | Amazon Bedrock | 37% | 100% |
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 0% | n/a |
-| `deepseek/deepseek-v4-pro` | `baidu/fp8` | Baidu | 37% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 40% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 64% | 50% |
+| `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 30% | 0% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 53% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 33% | 100% |
-| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 55% | 25% |
-| `openai/gpt-oss-120b` | `together` | Together | 68% | n/a |
-| `qwen/qwen3-14b` | `deepinfra/fp8` | DeepInfra | 25% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 80% | 100% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 60% | 100% |
-| `z-ai/glm-4.7-flash` | `cloudflare` | Cloudflare | 4% | 33% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
+| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 50% | 20% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 44% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

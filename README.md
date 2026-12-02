@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T05:16:18+00:00 UTC)
+## Current status (2026-12-02T05:32:40+00:00 UTC)
 
-468 models polled, 1391 inference endpoints:
-up 939, degraded 40, down 31, idle 381.
+469 models polled, 1395 inference endpoints:
+up 945, degraded 47, down 19, idle 384.
 
-Currently down (31):
+Currently down (19):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat` | `streamlake` | StreamLake | 0% | 0% |
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 18% | 20% |
-| `deepseek/deepseek-v4-flash` | `streamlake/fp8` | StreamLake | 0% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `streamlake/fp8` | StreamLake | 0% | 0% |
-| `deepseek/deepseek-v4-pro` | `streamlake/fp8` | StreamLake | 0% | 0% |
-| `deepseek/deepseek-v4-pro-0813` | `deepinfra/fp8/priority` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 17% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 43% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017` | `streamlake/fp8` | StreamLake | 0% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 27% | 40% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `deepseek/deepseek-chat` | `streamlake` | StreamLake | 33% | 100% |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 9% | 0% |
+| `deepseek/deepseek-v4-flash` | `streamlake/fp8` | StreamLake | 23% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 100% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `streamlake/fp8` | StreamLake | 23% | 100% |
+| `deepseek/deepseek-v4-pro` | `streamlake/fp8` | StreamLake | 20% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 9% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `streamlake/fp8` | StreamLake | 23% | 100% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 47% | 40% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
-| `qwen/qwen3.8-27b` | `streamlake` | StreamLake | 0% | 0% |
-| plus 16 more | | | | |
+| `qwen/qwen3.8-27b` | `streamlake` | StreamLake | 37% | 100% |
+| `z-ai/glm-4.5` | `z-ai/fp8` | Z.AI | 0% | n/a |
+| `z-ai/glm-4.5-air` | `z-ai/fp8` | Z.AI | 67% | n/a |
+| `z-ai/glm-5` | `streamlake/fp8` | StreamLake | 0% | n/a |
+| plus 4 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

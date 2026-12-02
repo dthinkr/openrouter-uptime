@@ -85,30 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T01:32:48+00:00 UTC)
+## Current status (2026-12-02T01:48:09+00:00 UTC)
 
-469 models polled, 1392 inference endpoints:
-up 943, degraded 54, down 15, idle 380.
+469 models polled, 1391 inference endpoints:
+up 963, degraded 32, down 17, idle 379.
 
-Currently down (15):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 43% | 50% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 44% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | 47% | 100% |
 | `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 0% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global` | Google | 7% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 10% | 40% |
-| `google/gemini-4-hydrogen` | `google-vertex/global` | Google | 47% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 28% | 50% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 67% | 100% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | n/a |
-| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 44% | 50% |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 53% | 0% |
-| `nvidia/nemotron-3.5-super-vl` | `io-net/nvfp4` | Io Net | 0% | 0% |
-| `openai/gpt-oss-120b` | `venice/int4` | Venice | 87% | 100% |
-| `perplexity/sonar-reasoning-pro` | `perplexity` | Perplexity | 17% | n/a |
-| `qwen/qwen3-32b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 30% | 40% |
-| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 27% | 0% |
+| `moonshotai/kimi-k2.6` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
+| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 22% | n/a |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 53% | 100% |
+| `nvidia/nemotron-3.5-super-vl` | `io-net/nvfp4` | Io Net | 0% | n/a |
+| `perplexity/sonar-reasoning-pro` | `perplexity` | Perplexity | 20% | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8` | DeepInfra | 42% | n/a |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T06:33:24+00:00 UTC)
+## Current status (2026-12-02T06:46:42+00:00 UTC)
 
-469 models polled, 1397 inference endpoints:
-up 961, degraded 44, down 31, idle 361.
+469 models polled, 1398 inference endpoints:
+up 962, degraded 50, down 25, idle 361.
 
-Currently down (31):
+Currently down (25):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 16% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 100% | 100% |
-| `deepseek/deepseek-v4-flash-0731` | `mancer/fp8` | Mancer 2 | 50% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `chutes/fp8` | Chutes | n/a | n/a |
-| `deepseek/deepseek-v4-pro` | `siliconflow/fp8` | SiliconFlow | 73% | 100% |
-| `deepseek/deepseek-v4-pro-0813` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 20% | 40% |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 33% | 0% |
+| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 0% | 0% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | n/a | n/a |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 50% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 17% | 100% |
-| `openai/gpt-6.2-sol` | `azure` | Azure | 50% | 0% |
-| `openai/gpt-6.2-sol-pro` | `azure` | Azure | 50% | 0% |
-| plus 16 more | | | | |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 30% | 100% |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 70% | 100% |
+| `openai/gpt-6.2-sol` | `azure` | Azure | 0% | 0% |
+| `openai/gpt-6.2-sol-pro` | `azure` | Azure | 10% | 0% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 43% | 100% |
+| `z-ai/glm-4.5` | `z-ai/fp8` | Z.AI | 0% | 0% |
+| `z-ai/glm-4.5-air` | `z-ai/fp8` | Z.AI | n/a | n/a |
+| `z-ai/glm-4.6v` | `z-ai/fp8` | Z.AI | 0% | 0% |
+| `z-ai/glm-4.7` | `z-ai/fp4` | Z.AI | 0% | n/a |
+| plus 10 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T10:01:56+00:00 UTC)
+## Current status (2026-12-02T10:16:23+00:00 UTC)
 
-465 models polled, 1397 inference endpoints:
-up 998, degraded 42, down 17, idle 340.
+465 models polled, 1398 inference endpoints:
+up 996, degraded 38, down 20, idle 344.
 
-Currently down (17):
+Currently down (20):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 33% | n/a |
-| `deepseek/deepseek-chat-v3.1` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 53% | 0% |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 18% | 20% |
+| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 0% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 25% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 31% | 0% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `liquid/lfm-3-1.7b:free` | `liquid` | Liquid | 0% | 0% |
-| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 43% | 100% |
-| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 13% | 20% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 5% | n/a |
-| `nvidia/nemotron-3.5-super-vl` | `io-net/nvfp4` | Io Net | 46% | 40% |
-| `openai/gpt-5.4-mini` | `openai` | OpenAI | 63% | 100% |
-| `z-ai/glm-5.3-flash` | `relace/fp4` | Relace | 40% | 80% |
-| plus 2 more | | | | |
+| `liquid/lfm-3-1.7b:free` | `liquid` | Liquid | 43% | 100% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 67% | 0% |
+| `moonshotai/kimi-k2.6` | `venice/int4` | Venice | 0% | n/a |
+| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 25% | n/a |
+| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 37% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 54% | n/a |
+| `nvidia/nemotron-3.5-super-vl` | `io-net/nvfp4` | Io Net | 39% | 60% |
+| `openai/gpt-6.2-astra` | `amazon-bedrock/global` | Amazon Bedrock | 56% | 100% |
+| plus 5 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

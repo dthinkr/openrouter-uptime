@@ -85,28 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T18:01:49+00:00 UTC)
+## Current status (2026-12-02T18:16:06+00:00 UTC)
 
 465 models polled, 1394 inference endpoints:
-up 1029, degraded 45, down 13, idle 307.
+up 1051, degraded 43, down 11, idle 289.
 
-Currently down (13):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 42% | 67% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 72% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 0% | n/a |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 25% | 40% |
+| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 50% | 0% |
+| `deepseek/deepseek-v3.2` | `featherless/fp8` | Featherless | 63% | 20% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/priority` | Google | 33% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 76% | 80% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | n/a |
-| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 50% | n/a |
-| `openai/gpt-oss-120b` | `together` | Together | 47% | 100% |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 42% | 67% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 27% | 20% |
-| `z-ai/glm-5.3-flash` | `fireworks` | Fireworks | 0% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 76% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 10% | 0% |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 35% | 100% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 23% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

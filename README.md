@@ -85,31 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T16:17:52+00:00 UTC)
+## Current status (2026-12-02T16:33:29+00:00 UTC)
 
 465 models polled, 1398 inference endpoints:
-up 1028, degraded 36, down 16, idle 318.
+up 1010, degraded 39, down 15, idle 334.
 
-Currently down (16):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 21% | 20% |
-| `deepseek/deepseek-v4-flash-0731` | `sail-research/us` | Sail Research | 41% | 80% |
-| `deepseek/deepseek-v4-pro-0813` | `pearl-research/fp8` | Pearl Research | 100% | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 12% | 0% |
+| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 0% | n/a |
+| `deepseek/deepseek-v3.1-terminus` | `siliconflow/fp8` | SiliconFlow | 93% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 74% | 80% |
 | `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 0% | 0% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 60% | 80% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 26% | 100% |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 40% | 0% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 78% | 0% |
-| `openai/gpt-oss-20b` | `amazon-bedrock` | Amazon Bedrock | 52% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8` | DeepInfra | 50% | 100% |
-| `qwen/qwen3-coder` | `venice/fp8` | Venice | 33% | 100% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 14% | n/a |
+| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
+| `openai/gpt-oss-20b` | `amazon-bedrock` | Amazon Bedrock | 18% | n/a |
 | `recursive/flint-v1.0:free` | `recursive/bf16` | Recursive | 0% | 0% |
-| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T08:03:01+00:00 UTC)
+## Current status (2026-12-02T08:16:04+00:00 UTC)
 
-468 models polled, 1399 inference endpoints:
-up 994, degraded 31, down 25, idle 349.
+465 models polled, 1396 inference endpoints:
+up 999, degraded 46, down 31, idle 320.
 
-Currently down (25):
+Currently down (31):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 42% | 75% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
+| `amazon/ergo-1.0` | `inference-net/mxfp4` | InferenceNet | 0% | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 26% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 77% | 80% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
 | `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 67% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/lyria-3-clip-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `google/lyria-3-clip-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `liquid/lfm-3-1.7b:free` | `liquid` | Liquid | 3% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 50% | n/a |
+| `liquid/lfm-3-1.7b:free` | `liquid` | Liquid | 0% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
+| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 50% | 60% |
 | `nvidia/nemotron-3.5-super-vl` | `io-net/nvfp4` | Io Net | 0% | 0% |
-| `openai/gpt-6.2-sol` | `azure` | Azure | 17% | 0% |
-| `openai/gpt-6.2-sol-pro` | `azure` | Azure | 17% | 0% |
-| `z-ai/glm-4.5` | `z-ai/fp8` | Z.AI | 33% | n/a |
-| `z-ai/glm-4.6v` | `z-ai/fp8` | Z.AI | 54% | 0% |
-| `z-ai/glm-4.7` | `z-ai/fp4` | Z.AI | 45% | 0% |
-| plus 10 more | | | | |
+| `openai/gpt-6.2-sol` | `azure` | Azure | 0% | 0% |
+| plus 16 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -118,7 +118,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-11-15 13:16** — **3 models removed from the catalog in one poll**: `qwen/qwen3-vl-30b-a3b-thinking`, `stepfun/step-3.5-flash`, `tencent/hunyuan-a13b-instruct`.
 - **2026-11-17 18:15** — **3 models added to the catalog in one poll**: `openai/gpt-6.2-astra-pro`, `openai/gpt-6.2-sol`, `openai/gpt-6.2-sol-pro`.
 - **2026-11-17 21:16** — provider `pearl-research` changed its status page.
 - **2026-11-17 22:46** — **4 models added to the catalog in one poll**: `openai/gpt-6.2-astra-pro:batch`, `openai/gpt-6.2-astra:batch`, `openai/gpt-6.2-sol-pro:batch`, `openai/gpt-6.2-sol:batch`.
@@ -130,6 +129,7 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-11-25 20:45** — **4 models added to the catalog in one poll**: `mistralai/codestral-2508:batch`, `mistralai/ministral-8b-2512:batch`, `mistralai/mistral-large-2512:batch`, `mistralai/mistral-small-2603:batch`.
 - **2026-11-30 15:17** — **3 models removed from the catalog in one poll**: `nex-agi/nex-n2.5-mini`, `nex-agi/nex-n2.5-pro`, `nex-agi/nex-n2.6`.
 - **2026-12-01 13:16** — **4 models removed from the catalog in one poll**: `google/gemini-2.5-flash`, `google/gemini-2.5-pro`, `openai/gpt-5-image-mini`, `sao10k/l3.1-euryale-70b`.
+- **2026-12-02 08:16** — **3 models removed from the catalog in one poll**: `openai/gpt-4-turbo:batch`, `openai/gpt-4.1-nano:batch`, `openai/o4-mini:batch`.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 

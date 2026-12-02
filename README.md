@@ -85,23 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T22:46:03+00:00 UTC)
+## Current status (2026-12-02T23:01:52+00:00 UTC)
 
 466 models polled, 1390 inference endpoints:
-up 998, degraded 28, down 8, idle 356.
+up 985, degraded 32, down 11, idle 362.
 
-Currently down (8):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 43% | 100% |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `qwen/qwen3-32b` | `siliconflow/fp8` | SiliconFlow | 38% | 0% |
-| `qwen/qwen3.5-397b-a17b` | `streamlake` | StreamLake | 76% | 20% |
-| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 75% | 40% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 10% | 40% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `qwen/qwen3-32b` | `siliconflow/fp8` | SiliconFlow | 61% | 100% |
+| `qwen/qwen3.5-397b-a17b` | `streamlake` | StreamLake | 56% | 60% |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 68% | 75% |
+| `qwen/qwen3.5-397b-a17b` | `venice` | Venice | 52% | 20% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 10% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

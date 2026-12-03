@@ -85,24 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T23:16:54+00:00 UTC)
+## Current status (2026-12-03T23:32:06+00:00 UTC)
 
-468 models polled, 1391 inference endpoints:
-up 985, degraded 33, down 9, idle 364.
+468 models polled, 1390 inference endpoints:
+up 989, degraded 31, down 12, idle 358.
 
-Currently down (9):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | n/a | n/a |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `google/gemini-4-carbon` | `google-vertex/global` | Google | 20% | 0% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 60% | n/a |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `makora` | Makora | 58% | n/a |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `makora` | Makora | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 82% | 100% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 37% | 80% |
+| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 73% | n/a |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 23% | 40% |
+| `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 0% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 33% | 0% |
+| `z-ai/glm-5.3` | `mistral/zdr` | Mistral | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

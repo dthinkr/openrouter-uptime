@@ -85,27 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T23:32:06+00:00 UTC)
+## Current status (2026-12-03T23:47:03+00:00 UTC)
 
 468 models polled, 1390 inference endpoints:
-up 989, degraded 31, down 12, idle 358.
+up 978, degraded 30, down 16, idle 366.
 
-Currently down (12):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | n/a | n/a |
-| `google/gemini-4-carbon` | `google-vertex/global` | Google | 20% | 0% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
+| `anthropic/claude-sonnet-4.6` | `azure/global` | Azure | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `google/gemini-4-carbon` | `google-vertex/global` | Google | 7% | 40% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `makora` | Makora | 0% | n/a |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 73% | n/a |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 23% | 40% |
-| `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 0% | 0% |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 37% | 100% |
+| `openai/gpt-6.2-astra` | `azure` | Azure | 43% | 0% |
+| `openai/gpt-6.2-astra-pro` | `azure` | Azure | 47% | 0% |
+| `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 33% | 0% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 40% | 60% |
+| `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 0% | n/a |
 | `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 33% | 0% |
 | `z-ai/glm-5.3` | `mistral/zdr` | Mistral | 0% | n/a |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

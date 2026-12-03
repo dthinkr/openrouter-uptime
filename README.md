@@ -85,29 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T22:48:22+00:00 UTC)
+## Current status (2026-12-03T23:02:37+00:00 UTC)
 
-468 models polled, 1390 inference endpoints:
-up 982, degraded 27, down 14, idle 367.
+468 models polled, 1391 inference endpoints:
+up 977, degraded 30, down 10, idle 374.
 
-Currently down (14):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 100% | n/a |
-| `deepseek/deepseek-v4-pro` | `venice` | Venice | 75% | n/a |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | n/a | n/a |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | n/a | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 38% | n/a |
-| `qwen/qwen3-coder` | `venice/fp8` | Venice | 53% | 100% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `qwen/qwen3.6-27b` | `chutes/fp8` | Chutes | 29% | 0% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 40% | 40% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 25% | n/a |
-| `z-ai/glm-5.3-flash` | `river` | River | 40% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `makora` | Makora | 73% | 0% |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 37% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 50% | n/a |
+| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 71% | n/a |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 37% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

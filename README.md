@@ -85,22 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T04:33:11+00:00 UTC)
+## Current status (2026-12-03T04:48:09+00:00 UTC)
 
 469 models polled, 1394 inference endpoints:
-up 995, degraded 31, down 7, idle 361.
+up 995, degraded 24, down 8, idle 367.
 
-Currently down (7):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 31% | 100% |
-| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 0% | n/a |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 50% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 46% | 20% |
+| `google/gemini-4-carbon` | `google-vertex/global` | Google | 37% | 20% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 25% | n/a |
-| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 47% | 0% |
-| `z-ai/glm-5.2` | `alibaba/fp8` | Alibaba | 0% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 44% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 27% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,28 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T10:31:11+00:00 UTC)
+## Current status (2026-12-03T10:46:45+00:00 UTC)
 
 468 models polled, 1392 inference endpoints:
-up 1007, degraded 35, down 13, idle 337.
+up 1000, degraded 31, down 18, idle 343.
 
-Currently down (13):
+Currently down (18):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 0% | 0% |
-| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 0% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 38% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 57% | 0% |
-| `google/gemini-4-carbon` | `google-vertex/global` | Google | 13% | 0% |
-| `google/gemini-4-neon` | `google-ai-studio/priority` | Google AI Studio | 67% | n/a |
+| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 100% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 35% | 67% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 100% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 48% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 43% | 40% |
+| `google/gemini-4-carbon` | `google-vertex/global` | Google | 30% | 100% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 44% | 0% |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 50% | 0% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 25% | n/a |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 | `ibm-granite/granite-4.2-8b` | `deepinfra/bf16` | DeepInfra | 0% | 0% |
-| `tencent/hy4-flash` | `pearl-research/fp8` | Pearl Research | 47% | 0% |
-| `z-ai/glm-4.6v` | `z-ai/fp8` | Z.AI | 20% | 67% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 80% | n/a |
+| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 47% | 0% |
+| plus 3 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

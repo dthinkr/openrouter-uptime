@@ -85,27 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T10:02:37+00:00 UTC)
+## Current status (2026-12-03T10:16:59+00:00 UTC)
 
 468 models polled, 1392 inference endpoints:
-up 999, degraded 57, down 12, idle 324.
+up 1000, degraded 48, down 12, idle 332.
 
 Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 0% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 62% | 50% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 55% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 46% | 33% |
+| `google/gemini-4-neon` | `google-ai-studio/priority` | Google AI Studio | 67% | 100% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
-| `ibm-granite/granite-4.2-8b` | `deepinfra/bf16` | DeepInfra | 0% | 0% |
-| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 24% | 50% |
-| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 40% | 100% |
-| `z-ai/glm-4.6v` | `z-ai/fp8` | Z.AI | 0% | 0% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 76% | 0% |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
+| `ibm-granite/granite-4.2-8b` | `deepinfra/bf16` | DeepInfra | 0% | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 33% | n/a |
+| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 48% | 100% |
+| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 83% | n/a |
+| `z-ai/glm-4.6v` | `z-ai/fp8` | Z.AI | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

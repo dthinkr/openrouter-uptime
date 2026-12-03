@@ -85,31 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T10:46:45+00:00 UTC)
+## Current status (2026-12-03T11:03:10+00:00 UTC)
 
 468 models polled, 1392 inference endpoints:
-up 1000, degraded 31, down 18, idle 343.
+up 998, degraded 40, down 11, idle 343.
 
-Currently down (18):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 0% | 0% |
-| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 100% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 35% | 67% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 100% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 48% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 43% | 40% |
-| `google/gemini-4-carbon` | `google-vertex/global` | Google | 30% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 29% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 18% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 37% | 80% |
+| `google/gemini-4-carbon` | `google-vertex/global/priority` | Google | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 25% | n/a |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 10% | 0% |
 | `ibm-granite/granite-4.2-8b` | `deepinfra/bf16` | DeepInfra | 0% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 80% | n/a |
-| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 47% | 0% |
-| plus 3 more | | | | |
+| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 37% | 80% |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 7% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 83% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T17:47:39+00:00 UTC)
+## Current status (2026-12-03T18:01:58+00:00 UTC)
 
-468 models polled, 1388 inference endpoints:
-up 1001, degraded 37, down 22, idle 328.
+468 models polled, 1389 inference endpoints:
+up 1003, degraded 30, down 18, idle 338.
 
-Currently down (22):
+Currently down (18):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 15% | 67% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 52% | 50% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 67% | 0% |
-| `google/gemini-4-carbon` | `google-vertex/global/priority` | Google | 43% | 0% |
-| `google/gemini-4-neon` | `google-ai-studio/flex` | Google AI Studio | 0% | 0% |
-| `google/gemini-4-neon` | `google-ai-studio` | Google AI Studio | 13% | 80% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 52% | 100% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
+| `google/gemini-4-carbon` | `google-vertex/global` | Google | 37% | 20% |
+| `google/gemini-4-carbon` | `google-vertex/global/priority` | Google | 50% | n/a |
+| `google/gemini-4-neon` | `google-ai-studio/flex` | Google AI Studio | 47% | 100% |
 | `google/gemini-4-neon` | `google-ai-studio/priority` | Google AI Studio | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 79% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 25% | 100% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 88% | 25% |
-| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 77% | 0% |
-| `moonshotai/kimi-k2.6` | `digitalocean` | DigitalOcean | 0% | n/a |
-| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 77% | 40% |
-| plus 7 more | | | | |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 6% | 0% |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 81% | n/a |
+| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 44% | n/a |
+| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 57% | 100% |
+| `moonshotai/kimi-k2.6` | `venice/int4` | Venice | 17% | n/a |
+| plus 3 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,25 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T21:00:50+00:00 UTC)
+## Current status (2026-12-03T21:16:47+00:00 UTC)
 
 468 models polled, 1388 inference endpoints:
-up 993, degraded 37, down 10, idle 348.
+up 995, degraded 34, down 10, idle 349.
 
 Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 60% | 100% |
-| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 100% | 100% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 75% | n/a |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 54% | 67% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 67% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 62% | 25% |
-| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 40% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 50% | 100% |
-| `z-ai/glm-5.3-flash` | `river` | River | 3% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 63% | 100% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 70% | n/a |
+| `qwen/qwen3-coder` | `deepinfra/turbo` | DeepInfra | 50% | 100% |
+| `z-ai/glm-5.3-flash` | `river` | River | 20% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

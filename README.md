@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T14:46:14+00:00 UTC)
+## Current status (2026-12-03T15:01:43+00:00 UTC)
 
 468 models polled, 1391 inference endpoints:
-up 1010, degraded 48, down 22, idle 311.
+up 1012, degraded 40, down 18, idle 321.
 
-Currently down (22):
+Currently down (18):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
-| `anthropic/claude-opus-4.8` | `amazon-bedrock` | Amazon Bedrock | 11% | 50% |
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 67% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 5% | n/a |
-| `google/gemini-4-argon` | `google-vertex/global` | Google | 43% | 20% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 53% | 0% |
+| `anthropic/claude-opus-4.8` | `amazon-bedrock` | Amazon Bedrock | 47% | 80% |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 79% | 75% |
+| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/flex` | DeepInfra | 67% | 100% |
+| `deepseek/deepseek-v4-pro` | `venice` | Venice | 60% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 11% | n/a |
+| `google/gemini-4-argon` | `google-vertex/global` | Google | 23% | 0% |
+| `google/gemini-4-carbon` | `google-vertex/global` | Google | 40% | 60% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 25% | 0% |
-| `moonshotai/kimi-k2.6` | `digitalocean` | DigitalOcean | 46% | 100% |
-| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 30% | 0% |
-| `moonshotai/kimi-k2.6` | `venice/int4` | Venice | 55% | 0% |
-| plus 7 more | | | | |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 26% | 0% |
+| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 23% | 0% |
+| `moonshotai/kimi-k2.6` | `venice/int4` | Venice | 31% | 60% |
+| plus 3 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

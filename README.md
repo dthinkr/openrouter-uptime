@@ -85,27 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T20:47:53+00:00 UTC)
+## Current status (2026-12-03T21:00:50+00:00 UTC)
 
 468 models polled, 1388 inference endpoints:
-up 990, degraded 32, down 12, idle 354.
+up 993, degraded 37, down 10, idle 348.
 
-Currently down (12):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `digitalocean` | DigitalOcean | 53% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 20% | n/a |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 60% | 100% |
+| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 100% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 50% | n/a |
-| `moonshotai/kimi-k3` | `chutes/mxfp4` | Chutes | 20% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `z-ai/glm-5.3` | `wafer/fp4` | Wafer | 29% | 50% |
-| `z-ai/glm-5.3-flash` | `river` | River | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 87% | 20% |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 62% | 25% |
+| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 40% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 50% | 100% |
+| `z-ai/glm-5.3-flash` | `river` | River | 3% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 63% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

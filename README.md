@@ -85,25 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T20:00:49+00:00 UTC)
+## Current status (2026-12-03T20:15:52+00:00 UTC)
 
 468 models polled, 1388 inference endpoints:
-up 989, degraded 25, down 11, idle 363.
+up 989, degraded 31, down 9, idle 359.
 
-Currently down (11):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 23% | 50% |
-| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 33% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 33% | n/a |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 50% | 50% |
+| `deepseek/deepseek-v4-flash-0731` | `digitalocean` | DigitalOcean | 27% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 67% | n/a |
 | `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 100% | 100% |
-| `qwen/qwen3.8-max-prime` | `alibaba` | Alibaba | 40% | n/a |
-| `thinkingmachines/inkling-2-mini` | `io-net/nvfp4` | Io Net | 70% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 69% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8` | DeepInfra | 55% | 25% |
 | `z-ai/glm-5.3-flash` | `river` | River | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

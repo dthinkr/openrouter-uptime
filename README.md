@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T12:32:17+00:00 UTC)
+## Current status (2026-12-03T12:46:34+00:00 UTC)
 
 468 models polled, 1392 inference endpoints:
-up 1010, degraded 40, down 22, idle 320.
+up 998, degraded 46, down 18, idle 330.
 
-Currently down (22):
+Currently down (18):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 61% | 100% |
-| `deepseek/deepseek-v4-flash-0731` | `sail-research/fp4` | Sail Research | 71% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 48% | 25% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 7% | 0% |
-| `google/gemini-4-carbon` | `google-vertex/global/priority` | Google | 0% | n/a |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 61% | 75% |
+| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 4% | 50% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 86% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 67% | 0% |
 | `ibm-granite/granite-4.2-8b` | `deepinfra/bf16` | DeepInfra | 0% | 0% |
-| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 29% | 0% |
-| `moonshotai/kimi-k2.6` | `digitalocean` | DigitalOcean | 54% | 100% |
-| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 57% | 0% |
-| plus 7 more | | | | |
+| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 24% | 20% |
+| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 21% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 0% | 0% |
+| `qwen/qwen3-next-80b-a3b-instruct` | `deepinfra/fp8/flex` | DeepInfra | 6% | n/a |
+| `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 0% | n/a |
+| plus 3 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

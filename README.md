@@ -85,23 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T06:17:55+00:00 UTC)
+## Current status (2026-12-03T06:31:37+00:00 UTC)
 
-468 models polled, 1392 inference endpoints:
-up 977, degraded 53, down 8, idle 354.
+468 models polled, 1391 inference endpoints:
+up 981, degraded 46, down 9, idle 355.
 
-Currently down (8):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-4-carbon` | `google-vertex/global` | Google | 20% | 0% |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 17% | 75% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-4-carbon` | `google-vertex/global` | Google | 13% | 0% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8` | DeepInfra | 73% | 100% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 16% | 0% |
+| `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 14% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

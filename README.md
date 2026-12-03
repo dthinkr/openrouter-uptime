@@ -85,30 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T07:16:09+00:00 UTC)
+## Current status (2026-12-03T07:30:53+00:00 UTC)
 
 468 models polled, 1391 inference endpoints:
-up 970, degraded 38, down 15, idle 368.
+up 976, degraded 31, down 18, idle 366.
 
-Currently down (15):
+Currently down (18):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 0% | 0% |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 7% | 0% |
 | `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 0% | n/a |
-| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 77% | 60% |
-| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 0% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 53% | 40% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 8% | 100% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 32% | 20% |
+| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 77% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 50% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 55% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 39% | 50% |
 | `google/gemini-4-carbon` | `google-vertex/global` | Google | 0% | 0% |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
-| `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 0% | 0% |
-| `z-ai/glm-4.7-flash` | `cloudflare` | Cloudflare | 33% | 40% |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 0% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 75% | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8` | DeepInfra | 32% | n/a |
+| plus 3 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

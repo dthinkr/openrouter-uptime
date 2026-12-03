@@ -85,26 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T19:31:50+00:00 UTC)
+## Current status (2026-12-03T19:45:46+00:00 UTC)
 
 468 models polled, 1388 inference endpoints:
-up 981, degraded 39, down 11, idle 357.
+up 975, degraded 37, down 13, idle 363.
 
-Currently down (11):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-4.8` | `amazon-bedrock` | Amazon Bedrock | 32% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 33% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 44% | 50% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
+| `anthropic/claude-opus-4.8` | `amazon-bedrock` | Amazon Bedrock | 18% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 33% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 14% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 64% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `qwen/qwen3.8-27b` | `streamlake` | StreamLake | 67% | n/a |
-| `qwen/qwen3.8-max-prime` | `alibaba` | Alibaba | 20% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 33% | 0% |
-| `z-ai/glm-5.3-flash` | `river` | River | 20% | 0% |
+| `qwen/qwen3.8-27b` | `streamlake` | StreamLake | 80% | 100% |
+| `qwen/qwen3.8-max-prime` | `alibaba` | Alibaba | 5% | 100% |
+| `thinkingmachines/inkling-2-mini` | `io-net/nvfp4` | Io Net | 83% | 0% |
+| `z-ai/glm-5.3-flash` | `river` | River | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

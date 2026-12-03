@@ -85,30 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T08:16:09+00:00 UTC)
+## Current status (2026-12-03T08:31:59+00:00 UTC)
 
-468 models polled, 1390 inference endpoints:
-up 988, degraded 39, down 15, idle 348.
+468 models polled, 1371 inference endpoints:
+up 965, degraded 42, down 12, idle 352.
 
-Currently down (15):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 15% | 0% |
-| `deepseek/deepseek-v4-pro` | `siliconflow/fp8` | SiliconFlow | 70% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 78% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 67% | 67% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 30% | 20% |
-| `google/gemini-4-carbon` | `google-vertex/global` | Google | 40% | 100% |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 85% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 50% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 8% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 45% | 75% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 25% | 0% |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 13% | 0% |
-| `moonshotai/kimi-k2.6` | `venice/int4` | Venice | 44% | 60% |
-| `moonshotai/kimi-k3` | `fireworks/fast` | Fireworks | 60% | n/a |
-| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 0% | 0% |
+| `moonshotai/kimi-k2.6` | `venice/int4` | Venice | 55% | n/a |
 | `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 0% | 0% |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 0% | 0% |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,31 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T01:32:13+00:00 UTC)
+## Current status (2026-12-03T01:47:18+00:00 UTC)
 
 469 models polled, 1393 inference endpoints:
-up 963, degraded 46, down 17, idle 367.
+up 978, degraded 35, down 11, idle 369.
 
-Currently down (17):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `amazon-bedrock` | Amazon Bedrock | 43% | 100% |
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 25% | n/a |
-| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 0% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 14% | 25% |
+| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 0% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 62% | 33% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 14% | 50% |
 | `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 38% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `nvidia/nemotron-3-super-120b-a12b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
-| `qwen/qwen3-32b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `qwen/qwen3.5-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `qwen/qwen3.6-27b` | `chutes/fp8` | Chutes | 57% | 60% |
-| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 25% | n/a |
-| `qwen/qwen3.6-27b` | `venice/fp8` | Venice | 71% | n/a |
-| `qwen/qwen3.8-27b` | `darkbloom/fp4` | Darkbloom | 28% | 50% |
-| plus 2 more | | | | |
+| `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 32% | 40% |
+| `qwen/qwen3.6-27b` | `venice/fp8` | Venice | 17% | n/a |
+| `qwen/qwen3.8-27b` | `darkbloom/fp4` | Darkbloom | 27% | 50% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 27% | 100% |
+| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

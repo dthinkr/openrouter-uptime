@@ -85,29 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T02:18:13+00:00 UTC)
+## Current status (2026-12-04T02:31:33+00:00 UTC)
 
 468 models polled, 1383 inference endpoints:
-up 972, degraded 34, down 14, idle 363.
+up 981, degraded 35, down 11, idle 356.
 
-Currently down (14):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 58% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 42% | 40% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 31% | 0% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `primeintellect/fp8` | PrimeIntellect | 60% | 50% |
+| `google/gemma-4-31b-it` | `primeintellect/fp8` | PrimeIntellect | 57% | 100% |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `inclusionai/ling-3.1-flash` | `antdigital/fp8` | Ant Digital | 32% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 67% | 0% |
 | `nvidia/nemotron-3-super-120b-a12b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
 | `nvidia/nemotron-3.5-super-vl` | `primeintellect/nvfp4` | PrimeIntellect | 0% | n/a |
-| `openai/gpt-5-image` | `openai` | OpenAI | n/a | n/a |
 | `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 40% | 60% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 75% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 100% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | n/a | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

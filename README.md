@@ -85,23 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T21:46:19+00:00 UTC)
+## Current status (2026-12-04T22:01:37+00:00 UTC)
 
 474 models polled, 1391 inference endpoints:
-up 995, degraded 32, down 8, idle 356.
+up 984, degraded 30, down 17, idle 360.
 
-Currently down (8):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 20% | 67% |
+| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 43% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 7% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `together/us` | Together | 27% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
 | `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 | `openai/gpt-oss-120b` | `together` | Together | 73% | 100% |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 23% | 0% |
+| `qwen/qwen3.8-27b` | `mancer/fp8` | Mancer 2 | 29% | 0% |
+| `x-ai/grok-4.5` | `xai/zdr` | xAI | 53% | 0% |
+| `x-ai/grok-4.5` | `xai` | xAI | 53% | 0% |
+| `x-ai/grok-4.6` | `xai/zdr` | xAI | 53% | 0% |
+| `x-ai/grok-4.6` | `xai` | xAI | 50% | 0% |
+| `x-ai/grok-4.7` | `xai/zdr` | xAI | 53% | 0% |
+| `x-ai/grok-4.7` | `xai` | xAI | 53% | 0% |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

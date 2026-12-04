@@ -85,29 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T19:47:57+00:00 UTC)
+## Current status (2026-12-04T20:01:22+00:00 UTC)
 
-472 models polled, 1395 inference endpoints:
-up 996, degraded 34, down 14, idle 351.
+474 models polled, 1393 inference endpoints:
+up 991, degraded 25, down 9, idle 368.
 
-Currently down (14):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `azure/us` | Azure | 50% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-flash-lite-image` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
 | `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 67% | n/a |
+| `google/gemini-4-carbon` | `google-vertex/global` | Google | 47% | 60% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
 | `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | 0% |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 0% | n/a |
-| `moonshotai/kimi-k2.6` | `siliconflow/fp8` | SiliconFlow | 57% | 80% |
-| `qwen/qwen4-35b-a3b` | `featherless/bf16` | Featherless | 30% | 100% |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 20% | 0% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8` | DeepInfra | 43% | 67% |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 17% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -116,7 +111,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-11-17 22:46** — **4 models added to the catalog in one poll**: `openai/gpt-6.2-astra-pro:batch`, `openai/gpt-6.2-astra:batch`, `openai/gpt-6.2-sol-pro:batch`, `openai/gpt-6.2-sol:batch`.
 - **2026-11-23 20:31** — provider `relace` changed its terms of service url.
 - **2026-11-23 20:31** — provider `relace` changed its privacy policy url.
 - **2026-11-23 20:31** — provider `relace` changed its status page.
@@ -128,6 +122,7 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-12-02 08:16** — **3 models removed from the catalog in one poll**: `openai/gpt-4-turbo:batch`, `openai/gpt-4.1-nano:batch`, `openai/o4-mini:batch`.
 - **2026-12-03 00:45** — **3 models added to the catalog in one poll**: `~deepseek/deepseek-flash-latest:tee`, `~recursive/flint-latest:free`, `~z-ai/glm-flash-latest:tee`.
 - **2026-12-03 23:16** — provider `celeris` changed its status page.
+- **2026-12-04 20:01** — provider `cohere` changed its terms of service url.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 

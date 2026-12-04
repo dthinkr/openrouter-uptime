@@ -85,26 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T11:31:51+00:00 UTC)
+## Current status (2026-12-04T11:47:20+00:00 UTC)
 
 468 models polled, 1382 inference endpoints:
-up 1007, degraded 28, down 11, idle 336.
+up 998, degraded 31, down 9, idle 344.
 
-Currently down (11):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 67% | 80% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 53% | 100% |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
-| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 50% | 33% |
-| `openai/gpt-6.2-astra` | `google-vertex/global` | Google | 50% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 33% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 63% | 40% |
-| `xiaomi/mimo-v2.6-flash` | `featherless/fp8` | Featherless | 20% | n/a |
-| `z-ai/glm-5.3-flash` | `mistral` | Mistral | 53% | 20% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 70% | 100% |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 59% | 20% |
+| `openai/gpt-6.2-astra` | `google-vertex/global` | Google | 20% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 40% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 50% | 60% |
+| `z-ai/glm-5.3-flash` | `mistral` | Mistral | 44% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

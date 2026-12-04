@@ -85,29 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T16:48:14+00:00 UTC)
+## Current status (2026-12-04T17:03:11+00:00 UTC)
 
 470 models polled, 1391 inference endpoints:
-up 997, degraded 33, down 14, idle 347.
+up 1000, degraded 29, down 13, idle 349.
 
-Currently down (14):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 52% | 100% |
+| `deepseek/deepseek-v4-flash` | `azure/us` | Azure | 28% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
 | `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
-| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 30% | 0% |
-| `nvidia/nemotron-3.5-lightning` | `coreweave/bf16` | CoreWeave | 53% | 100% |
-| `nvidia/nemotron-3.5-lightning` | `venice/fp4` | Venice | 41% | 100% |
-| `openai/gpt-6-luna` | `amazon-bedrock/global` | Amazon Bedrock | 37% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 25% | 50% |
+| `moonshotai/kimi-k2.6` | `siliconflow/fp8` | SiliconFlow | 57% | 50% |
+| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 11% | n/a |
+| `openai/gpt-6-luna` | `amazon-bedrock/global` | Amazon Bedrock | 40% | 100% |
 | `qwen/qwen3.8-27b` | `coreweave/fp8` | CoreWeave | 0% | 0% |
-| `z-ai/glm-5.3` | `doubleword/nvfp4` | Doubleword | 0% | n/a |
+| `z-ai/glm-5.3` | `doubleword/nvfp4` | Doubleword | n/a | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

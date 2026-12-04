@@ -85,26 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T20:31:45+00:00 UTC)
+## Current status (2026-12-04T20:47:48+00:00 UTC)
 
 474 models polled, 1392 inference endpoints:
-up 990, degraded 39, down 11, idle 352.
+up 982, degraded 32, down 8, idle 370.
 
-Currently down (11):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 62% | 100% |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 7% | 40% |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `moonshotai/kimi-k2.6` | `siliconflow/fp8` | SiliconFlow | 57% | 40% |
-| `nvidia/nemotron-3.5-super-vl` | `crusoe/bf16` | Crusoe | 57% | 100% |
-| `openai/gpt-oss-120b` | `amazon-bedrock` | Amazon Bedrock | 50% | n/a |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 47% | 100% |
+| `mistralai/mistral-saba` | `mistral/zdr` | Mistral | 0% | 0% |
+| `moonshotai/kimi-k2.6` | `siliconflow/fp8` | SiliconFlow | 57% | 60% |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 90% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

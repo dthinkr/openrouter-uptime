@@ -85,30 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T06:00:56+00:00 UTC)
+## Current status (2026-12-04T06:16:36+00:00 UTC)
 
 468 models polled, 1382 inference endpoints:
-up 979, degraded 24, down 15, idle 364.
+up 979, degraded 34, down 12, idle 357.
 
-Currently down (15):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 100% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `digitalocean` | DigitalOcean | 20% | 20% |
-| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | n/a | n/a |
-| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 80% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 64% | 100% |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `digitalocean` | DigitalOcean | 27% | 80% |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 0% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 88% | 100% |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | 0% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 11% | 0% |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 0% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 8% | 100% |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
+| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 33% | n/a |
 | `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 0% | 0% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 60% | 80% |
-| `z-ai/glm-5.3-flash` | `relace/fp4` | Relace | 67% | 100% |
+| `z-ai/glm-5.3-flash` | `relace/fp4` | Relace | 47% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

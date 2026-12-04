@@ -85,30 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T23:02:12+00:00 UTC)
+## Current status (2026-12-04T23:15:34+00:00 UTC)
 
-474 models polled, 1391 inference endpoints:
-up 982, degraded 20, down 15, idle 374.
+474 models polled, 1392 inference endpoints:
+up 978, degraded 22, down 7, idle 385.
 
-Currently down (15):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 48% | 0% |
-| `deepseek/deepseek-v4-flash` | `azure/us` | Azure | 88% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 64% | n/a |
+| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 50% | 100% |
+| `deepseek/deepseek-v4-flash` | `azure/us` | Azure | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 44% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 8% | 50% |
 | `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 14% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `primeintellect/fp8` | PrimeIntellect | 40% | n/a |
 | `qwen/qwen3.6-35b-a3b` | `primeintellect/fast` | PrimeIntellect | 0% | n/a |
-| `qwen/qwen3.8-27b` | `mancer/fp8` | Mancer 2 | n/a | n/a |
-| `x-ai/grok-4.5` | `xai` | xAI | 67% | 100% |
-| `x-ai/grok-4.6` | `xai/zdr` | xAI | 72% | n/a |
-| `x-ai/grok-4.6` | `xai` | xAI | 62% | 100% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 50% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

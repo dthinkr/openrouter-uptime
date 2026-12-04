@@ -85,29 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T19:17:07+00:00 UTC)
+## Current status (2026-12-04T19:33:11+00:00 UTC)
 
-470 models polled, 1393 inference endpoints:
-up 1006, degraded 29, down 14, idle 344.
+471 models polled, 1394 inference endpoints:
+up 1008, degraded 33, down 17, idle 336.
 
-Currently down (14):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `azure/us` | Azure | 40% | 0% |
+| `deepseek/deepseek-v4-flash` | `azure/us` | Azure | 25% | 33% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 38% | 0% |
-| `google/gemini-4-argon` | `google-vertex/global` | Google | 27% | 100% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `moonshotai/kimi-k2.6` | `siliconflow/fp8` | SiliconFlow | 3% | 0% |
-| `nvidia/nemotron-3.5-lightning` | `venice/fp4` | Venice | 0% | 0% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 63% | 60% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
+| `google/gemini-3.1-flash-lite-image` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 67% | n/a |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 33% | 100% |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 80% | 100% |
+| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 0% | n/a |
+| `moonshotai/kimi-k2.6` | `siliconflow/fp8` | SiliconFlow | 10% | 0% |
+| `qwen/qwen4-35b-a3b` | `featherless/bf16` | Featherless | 48% | 50% |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

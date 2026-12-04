@@ -85,27 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T03:47:37+00:00 UTC)
+## Current status (2026-12-04T04:01:25+00:00 UTC)
 
 468 models polled, 1381 inference endpoints:
-up 973, degraded 30, down 12, idle 366.
+up 972, degraded 26, down 15, idle 368.
 
-Currently down (12):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-pro` | `venice` | Venice | 70% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 47% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 13% | n/a |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `digitalocean` | DigitalOcean | 47% | 20% |
+| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/flex` | DeepInfra | n/a | n/a |
+| `deepseek/deepseek-v4-pro` | `venice` | Venice | 65% | 100% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 38% | n/a |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 10% | 0% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `primeintellect/fp8` | PrimeIntellect | 38% | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 76% | 100% |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 50% | n/a |
-| `qwen/qwen3-coder` | `venice/fp8` | Venice | 38% | n/a |
+| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 0% | n/a |
+| `qwen/qwen3-coder` | `venice/fp8` | Venice | 29% | n/a |
 | `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | n/a |
 | `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 0% | 0% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 47% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

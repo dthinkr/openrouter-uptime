@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T18:03:20+00:00 UTC)
+## Current status (2026-12-04T18:16:15+00:00 UTC)
 
 470 models polled, 1393 inference endpoints:
-up 989, degraded 37, down 17, idle 350.
+up 991, degraded 41, down 16, idle 345.
 
-Currently down (17):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
-| `deepseek/deepseek-v4-flash` | `azure/us` | Azure | 67% | n/a |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `anthropic/claude-opus-5.5` | `amazon-bedrock` | Amazon Bedrock | 63% | 100% |
+| `deepseek/deepseek-v4-flash` | `azure/us` | Azure | 33% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 68% | 100% |
 | `deepseek/deepseek-v4-flash-0731` | `chutes/fp8` | Chutes | n/a | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `siliconflow/fp8` | SiliconFlow | 58% | 100% |
-| `deepseek/deepseek-v4.1-flash` | `venice/fp8` | Venice | 97% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 67% | 100% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 87% | 40% |
+| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 63% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 60% | 40% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 60% | n/a |
-| `moonshotai/kimi-k2.6` | `siliconflow/fp8` | SiliconFlow | 56% | 0% |
-| `openai/gpt-6.2-sol-pro` | `azure` | Azure | 0% | 0% |
-| plus 2 more | | | | |
+| `moonshotai/kimi-k2.5` | `siliconflow/int4` | SiliconFlow | 30% | 0% |
+| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 47% | 40% |
+| `moonshotai/kimi-k2.6` | `siliconflow/fp8` | SiliconFlow | 17% | 0% |
+| `openai/gpt-6.2-sol-pro` | `azure` | Azure | 0% | n/a |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

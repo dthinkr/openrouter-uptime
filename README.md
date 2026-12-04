@@ -85,23 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T07:03:01+00:00 UTC)
+## Current status (2026-12-04T07:16:51+00:00 UTC)
 
 468 models polled, 1381 inference endpoints:
-up 994, degraded 29, down 8, idle 350.
+up 981, degraded 34, down 9, idle 357.
 
-Currently down (8):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/priority` | DeepInfra | 89% | 100% |
-| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 45% | 50% |
+| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 79% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 61% | 100% |
 | `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 0% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 0% | n/a |
+| `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 33% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | n/a | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

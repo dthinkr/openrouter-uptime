@@ -85,24 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T02:02:55+00:00 UTC)
+## Current status (2026-12-04T02:18:13+00:00 UTC)
 
 468 models polled, 1383 inference endpoints:
-up 955, degraded 34, down 9, idle 385.
+up 972, degraded 34, down 14, idle 363.
 
-Currently down (9):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-4.7` | `amazon-bedrock/global` | Amazon Bedrock | 60% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 66% | 25% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 58% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 42% | 40% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `inclusionai/ling-3.1-flash` | `antdigital/fp8` | Ant Digital | 60% | 40% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | n/a |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 33% | 60% |
+| `google/gemma-4-31b-it` | `primeintellect/fp8` | PrimeIntellect | 60% | 50% |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `inclusionai/ling-3.1-flash` | `antdigital/fp8` | Ant Digital | 32% | 100% |
+| `nvidia/nemotron-3-super-120b-a12b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
+| `nvidia/nemotron-3.5-super-vl` | `primeintellect/nvfp4` | PrimeIntellect | 0% | n/a |
+| `openai/gpt-5-image` | `openai` | OpenAI | n/a | n/a |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 40% | 60% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 75% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

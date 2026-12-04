@@ -85,27 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T19:00:50+00:00 UTC)
+## Current status (2026-12-04T19:17:07+00:00 UTC)
 
 470 models polled, 1393 inference endpoints:
-up 1009, degraded 30, down 12, idle 342.
+up 1006, degraded 29, down 14, idle 344.
 
-Currently down (12):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
-| `deepseek/deepseek-v4-flash` | `azure/us` | Azure | 11% | 100% |
+| `deepseek/deepseek-v4-flash` | `azure/us` | Azure | 40% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 14% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 56% | 75% |
-| `google/gemini-4-argon` | `google-vertex/global` | Google | 0% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 50% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 38% | 0% |
+| `google/gemini-4-argon` | `google-vertex/global` | Google | 27% | 100% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `moonshotai/kimi-k2.6` | `siliconflow/fp8` | SiliconFlow | 17% | 0% |
-| `qwen/qwen3.8-27b` | `coreweave/fp8` | CoreWeave | 50% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `moonshotai/kimi-k2.6` | `siliconflow/fp8` | SiliconFlow | 3% | 0% |
+| `nvidia/nemotron-3.5-lightning` | `venice/fp4` | Venice | 0% | 0% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 63% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

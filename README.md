@@ -85,30 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T06:32:59+00:00 UTC)
+## Current status (2026-12-04T06:47:26+00:00 UTC)
 
 468 models polled, 1381 inference endpoints:
-up 979, degraded 40, down 15, idle 347.
+up 975, degraded 43, down 13, idle 350.
 
-Currently down (15):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 0% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 53% | 60% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/priority` | DeepInfra | 88% | 100% |
+| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 20% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 40% | n/a |
 | `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 46% | 75% |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `inclusionai/ling-3.0-flash` | `antdigital/fp8` | Ant Digital | 73% | 100% |
-| `inclusionai/ling-3.1-flash` | `antdigital/fp8` | Ant Digital | 69% | 100% |
-| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 44% | 100% |
-| `nvidia/nemotron-3.5-super-vl` | `primeintellect/nvfp4` | PrimeIntellect | 100% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `inclusionai/ling-3.1-flash` | `antdigital/fp8` | Ant Digital | 76% | 100% |
+| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 37% | 80% |
+| `nvidia/nemotron-3.5-super-vl` | `primeintellect/nvfp4` | PrimeIntellect | 100% | n/a |
 | `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `relace/fp4` | Relace | 60% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 33% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

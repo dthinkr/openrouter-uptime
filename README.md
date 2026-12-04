@@ -85,22 +85,19 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T23:15:34+00:00 UTC)
+## Current status (2026-12-04T23:31:46+00:00 UTC)
 
 474 models polled, 1392 inference endpoints:
-up 978, degraded 22, down 7, idle 385.
+up 972, degraded 25, down 4, idle 391.
 
-Currently down (7):
+Currently down (4):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 50% | 100% |
-| `deepseek/deepseek-v4-flash` | `azure/us` | Azure | 0% | 0% |
+| `deepseek/deepseek-v4-flash` | `azure/us` | Azure | 33% | 33% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 8% | 50% |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/fp8` | PrimeIntellect | 40% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/fast` | PrimeIntellect | 0% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 22% | 50% |
+| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

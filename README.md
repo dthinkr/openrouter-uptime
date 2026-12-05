@@ -85,12 +85,12 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-05T17:03:22+00:00 UTC)
+## Current status (2026-12-05T17:18:25+00:00 UTC)
 
 472 models polled, 1388 inference endpoints:
-up 959, degraded 29, down 11, idle 389.
+up 965, degraded 26, down 9, idle 388.
 
-Currently down (11):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
@@ -99,12 +99,10 @@ Currently down (11):
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | n/a | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 40% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 43% | n/a |
+| `openai/gpt-5.6-luna-pro` | `azure` | Azure | 100% | n/a |
 | `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/fast` | PrimeIntellect | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 50% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

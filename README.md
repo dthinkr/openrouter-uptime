@@ -85,22 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-05T05:32:06+00:00 UTC)
+## Current status (2026-12-05T05:46:49+00:00 UTC)
 
 472 models polled, 1389 inference endpoints:
-up 975, degraded 23, down 7, idle 384.
+up 953, degraded 22, down 10, idle 404.
 
-Currently down (7):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 46% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 42% | 50% |
 | `google/gemma-4-31b-it` | `sambanova` | SambaNova | n/a | n/a |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
+| `nvidia/nemotron-3-nano-30b-a3b` | `nebius/fp8` | Nebius | 77% | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | n/a | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | 100% |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 50% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

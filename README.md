@@ -85,20 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T23:45:52+00:00 UTC)
+## Current status (2026-12-05T00:02:55+00:00 UTC)
 
 474 models polled, 1392 inference endpoints:
-up 955, degraded 28, down 5, idle 404.
+up 963, degraded 23, down 7, idle 399.
 
-Currently down (5):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `azure/us` | Azure | 42% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `digitalocean` | DigitalOcean | 23% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 79% | 80% |
-| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 0% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 71% | 100% |
 | `mistralai/mixtral-8x22b-instruct` | `mistral/zdr` | Mistral | 0% | n/a |
+| `openai/gpt-oss-120b` | `together` | Together | 92% | 100% |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 50% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

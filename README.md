@@ -85,28 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-05T01:45:57+00:00 UTC)
+## Current status (2026-12-05T02:01:20+00:00 UTC)
 
 472 models polled, 1384 inference endpoints:
-up 957, degraded 28, down 13, idle 386.
+up 949, degraded 28, down 14, idle 393.
 
-Currently down (13):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 40% | 20% |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 80% | 60% |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `liquid/lfm-2.5-24b-a2b` | `liquid` | Liquid | 50% | 100% |
-| `openai/gpt-6.2-astra` | `google-vertex/global` | Google | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash` | `inference-net/fp8` | InferenceNet | 37% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 63% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 89% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 80% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 20% | 50% |
+| `liquid/lfm-2.5-24b-a2b` | `liquid` | Liquid | 50% | 80% |
 | `openai/gpt-6.2-sol` | `azure` | Azure | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 46% | 25% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 37% | 80% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 33% | n/a |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 38% | 0% |
+| `openai/gpt-6.2-sol-pro` | `azure` | Azure | 0% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 47% | 60% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 20% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

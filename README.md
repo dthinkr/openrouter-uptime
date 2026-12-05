@@ -85,26 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-05T17:33:23+00:00 UTC)
+## Current status (2026-12-05T17:46:48+00:00 UTC)
 
 472 models polled, 1388 inference endpoints:
-up 962, degraded 34, down 11, idle 381.
+up 970, degraded 30, down 12, idle 376.
 
-Currently down (11):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | n/a | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 48% | 0% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 45% | 25% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 40% | n/a |
 | `moonshotai/kimi-k3` | `alibaba` | Alibaba | 0% | n/a |
-| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 85% | 100% |
-| `nvidia/nemotron-3.5-lightning` | `coreweave/bf16` | CoreWeave | 73% | 100% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 68% | 50% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 100% | 100% |
-| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 81% | 100% |
+| `nvidia/nemotron-3.5-lightning` | `coreweave/bf16` | CoreWeave | 76% | 100% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 65% | n/a |
+| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `z-ai/glm-5.4` | `primeintellect` | PrimeIntellect | 53% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

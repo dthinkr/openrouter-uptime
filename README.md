@@ -85,31 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-05T02:31:21+00:00 UTC)
+## Current status (2026-12-05T02:48:32+00:00 UTC)
 
 472 models polled, 1385 inference endpoints:
-up 945, degraded 31, down 16, idle 393.
+up 952, degraded 25, down 11, idle 397.
 
-Currently down (16):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash` | `inference-net/fp8` | InferenceNet | 40% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017` | `inference-net/fp8` | InferenceNet | 47% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 41% | 80% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 26% | 50% |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 80% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 75% | n/a |
-| `liquid/lfm-2.5-24b-a2b` | `liquid` | Liquid | 40% | 20% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 36% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 58% | 33% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 87% | 20% |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
+| `liquid/lfm-2.5-24b-a2b` | `liquid` | Liquid | 37% | 20% |
 | `openai/gpt-6.2-sol` | `azure` | Azure | 0% | 0% |
-| `openai/gpt-6.2-sol-pro` | `azure` | Azure | 0% | n/a |
 | `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
-| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 0% | n/a |
-| plus 1 more | | | | |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 33% | n/a |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 17% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,26 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-05T02:48:32+00:00 UTC)
+## Current status (2026-12-05T03:02:51+00:00 UTC)
 
-472 models polled, 1385 inference endpoints:
-up 952, degraded 25, down 11, idle 397.
+472 models polled, 1386 inference endpoints:
+up 963, degraded 27, down 14, idle 382.
 
-Currently down (11):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4-flash-0731` | `digitalocean` | DigitalOcean | 20% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 36% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 58% | 33% |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 87% | 20% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 20% | 40% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 57% | 50% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 83% | 100% |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
-| `liquid/lfm-2.5-24b-a2b` | `liquid` | Liquid | 37% | 20% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | 0% |
+| `liquid/lfm-2.5-24b-a2b` | `liquid` | Liquid | 40% | 80% |
 | `openai/gpt-6.2-sol` | `azure` | Azure | 0% | 0% |
 | `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 33% | n/a |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 17% | 0% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | n/a | n/a |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 47% | 40% |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 13% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

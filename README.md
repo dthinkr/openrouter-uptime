@@ -85,29 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-05T02:01:20+00:00 UTC)
+## Current status (2026-12-05T02:17:14+00:00 UTC)
 
 472 models polled, 1384 inference endpoints:
-up 949, degraded 28, down 14, idle 393.
+up 945, degraded 30, down 19, idle 390.
 
-Currently down (14):
+Currently down (19):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `inference-net/fp8` | InferenceNet | 37% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 63% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 89% | 100% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 80% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 20% | 50% |
-| `liquid/lfm-2.5-24b-a2b` | `liquid` | Liquid | 50% | 80% |
+| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash` | `inference-net/fp8` | InferenceNet | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `inference-net/fp8` | InferenceNet | 53% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 54% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 80% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 25% | 40% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 10% | 0% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 87% | 20% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 67% | 100% |
+| `liquid/lfm-2.5-24b-a2b` | `liquid` | Liquid | 50% | 20% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 70% | n/a |
 | `openai/gpt-6.2-sol` | `azure` | Azure | 0% | 0% |
-| `openai/gpt-6.2-sol-pro` | `azure` | Azure | 0% | 0% |
+| `openai/gpt-6.2-sol-pro` | `azure` | Azure | 0% | n/a |
 | `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 47% | 60% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 20% | 100% |
+| plus 4 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

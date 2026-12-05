@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-05T09:46:10+00:00 UTC)
+## Current status (2026-12-05T09:59:02+00:00 UTC)
 
 472 models polled, 1389 inference endpoints:
-up 963, degraded 27, down 17, idle 382.
+up 965, degraded 32, down 16, idle 376.
 
-Currently down (17):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | n/a | n/a |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 0% | n/a |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 52% | 100% |
-| `google/gemini-4-argon` | `google-vertex/global` | Google | 10% | 40% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 75% | 100% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 67% | 50% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 44% | 0% |
+| `google/gemini-4-argon` | `google-vertex/global` | Google | 43% | 60% |
+| `google/gemma-4-31b-it` | `chutes/fp4` | Chutes | 76% | 80% |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
-| `qwen/qwen3.5-397b-a17b` | `streamlake` | StreamLake | 64% | 100% |
-| `qwen/qwen3.6-27b` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.6-27b` | `deepinfra/fp8/priority` | DeepInfra | 50% | 0% |
-| plus 2 more | | | | |
+| `minimax/minimax-m3` | `venice/fp8` | Venice | 58% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | n/a | n/a |
+| `qwen/qwen3.6-27b` | `chutes/fp8` | Chutes | 20% | 33% |
+| `qwen/qwen3.6-27b` | `deepinfra/fp8/priority` | DeepInfra | 33% | 100% |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

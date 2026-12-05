@@ -85,28 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-05T16:46:40+00:00 UTC)
+## Current status (2026-12-05T17:03:22+00:00 UTC)
 
 472 models polled, 1388 inference endpoints:
-up 951, degraded 34, down 13, idle 390.
+up 959, degraded 29, down 11, idle 389.
 
-Currently down (13):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `anthropic/claude-opus-4.1` | `amazon-bedrock` | Amazon Bedrock | 33% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `chutes/fp8` | Chutes | n/a | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | n/a | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 53% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 40% | n/a |
 | `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
-| `openai/gpt-oss-20b` | `darkbloom/fp4` | Darkbloom | 70% | 100% |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 44% | n/a |
-| `prism-ml/ternary-bonsai-2-27b` | `darkbloom/int4` | Darkbloom | 44% | 100% |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/fp8` | PrimeIntellect | n/a | n/a |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
 | `qwen/qwen3.6-35b-a3b` | `primeintellect/fast` | PrimeIntellect | 0% | n/a |
-| `thinkingmachines/inkling-2-mini` | `darkbloom/nvfp4` | Darkbloom | 67% | n/a |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 33% | 0% |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 50% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,24 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-05T17:18:25+00:00 UTC)
+## Current status (2026-12-05T17:33:23+00:00 UTC)
 
 472 models polled, 1388 inference endpoints:
-up 965, degraded 26, down 9, idle 388.
+up 962, degraded 34, down 11, idle 381.
 
-Currently down (9):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-4.1` | `amazon-bedrock` | Amazon Bedrock | 33% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `chutes/fp8` | Chutes | n/a | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | n/a | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 43% | n/a |
-| `openai/gpt-5.6-luna-pro` | `azure` | Azure | 100% | n/a |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 48% | 0% |
+| `moonshotai/kimi-k3` | `alibaba` | Alibaba | 0% | n/a |
+| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 85% | 100% |
+| `nvidia/nemotron-3.5-lightning` | `coreweave/bf16` | CoreWeave | 73% | 100% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 68% | 50% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 100% | 100% |
+| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

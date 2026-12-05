@@ -85,30 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-05T13:33:24+00:00 UTC)
+## Current status (2026-12-05T13:45:40+00:00 UTC)
 
-472 models polled, 1389 inference endpoints:
-up 981, degraded 24, down 15, idle 369.
+472 models polled, 1388 inference endpoints:
+up 966, degraded 22, down 17, idle 383.
 
-Currently down (15):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | n/a | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `krea/fp8` | Krea | 68% | 100% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 29% | 20% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 42% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | 100% |
-| `minimax/minimax-m3` | `coreweave/fp4` | CoreWeave | 37% | 100% |
-| `minimax/minimax-m3` | `parasail/fast` | Parasail | 50% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 31% | 50% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | 0% |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 40% | 0% |
+| `minimax/minimax-m3` | `coreweave/fp4` | CoreWeave | 77% | 40% |
+| `minimax/minimax-m3` | `parasail/fast` | Parasail | 77% | 40% |
 | `nvidia/nemotron-3.5-super-vl` | `primeintellect/nvfp4` | PrimeIntellect | 0% | n/a |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 60% | n/a |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 20% | 20% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | n/a | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 67% | n/a |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

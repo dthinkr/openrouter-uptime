@@ -85,24 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-05T19:16:50+00:00 UTC)
+## Current status (2026-12-05T19:30:38+00:00 UTC)
 
 464 models polled, 1379 inference endpoints:
-up 979, degraded 23, down 9, idle 368.
+up 941, degraded 46, down 13, idle 379.
 
-Currently down (9):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | n/a | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 46% | 20% |
-| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl` | `primeintellect/nvfp4` | PrimeIntellect | 100% | 100% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 47% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
+| `nvidia/nemotron-3.5-super-vl` | `primeintellect/nvfp4` | PrimeIntellect | 100% | n/a |
+| `openai/gpt-5.6-luna-pro` | `azure` | Azure | 0% | 0% |
 | `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/fast` | PrimeIntellect | 38% | 33% |
+| `openai/gpt-oss-20b` | `akashml/fp4` | AkashML | 87% | 20% |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 77% | 0% |
+| `qwen/qwen3.6-35b-a3b` | `primeintellect/fp8` | PrimeIntellect | 35% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `primeintellect/fast` | PrimeIntellect | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

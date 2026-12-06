@@ -85,27 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-06T20:45:54+00:00 UTC)
+## Current status (2026-12-06T21:00:55+00:00 UTC)
 
 464 models polled, 1385 inference endpoints:
-up 971, degraded 26, down 12, idle 376.
+up 968, degraded 24, down 14, idle 379.
 
-Currently down (12):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
-| `anthropic/claude-fable-5.2` | `azure` | Azure | 40% | 0% |
-| `deepseek/deepseek-v3.1-terminus` | `siliconflow/fp8` | SiliconFlow | 90% | 100% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 22% | 100% |
+| `anthropic/claude-fable-5.2` | `azure` | Azure | 12% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 26% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | n/a | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 47% | 20% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | 50% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 48% | 20% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 25% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 43% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | 100% |
 | `openai/gpt-6-luna` | `google-vertex/global` | Google | 0% | 0% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 29% | 50% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 0% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 100% | n/a |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | n/a | n/a |
+| `thinkingmachines/inkling-2-mini` | `relace/fp4` | Relace | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

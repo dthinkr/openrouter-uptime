@@ -85,26 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-06T02:16:03+00:00 UTC)
+## Current status (2026-12-06T02:33:15+00:00 UTC)
 
-464 models polled, 1382 inference endpoints:
-up 954, degraded 28, down 11, idle 389.
+464 models polled, 1381 inference endpoints:
+up 943, degraded 33, down 12, idle 393.
 
-Currently down (11):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 58% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
 | `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | n/a | n/a |
-| `google/gemini-3-flash-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `nvidia/nemotron-3.5-lightning` | `venice/fp4` | Venice | 0% | n/a |
-| `openai/gpt-6-luna` | `google-vertex/global` | Google | 10% | 0% |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 14% | n/a |
+| `openai/gpt-6-luna` | `google-vertex/global` | Google | 7% | 40% |
 | `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 17% | 50% |
+| `perplexity/sonar-deep-research` | `perplexity` | Perplexity | 0% | n/a |
 | `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `z-ai/glm-5.3` | `featherless` | Featherless | 0% | 0% |
+| `z-ai/glm-5.3` | `featherless` | Featherless | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

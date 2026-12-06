@@ -85,28 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-06T05:03:04+00:00 UTC)
+## Current status (2026-12-06T05:18:15+00:00 UTC)
 
-464 models polled, 1381 inference endpoints:
-up 945, degraded 22, down 14, idle 400.
+464 models polled, 1382 inference endpoints:
+up 930, degraded 26, down 13, idle 413.
 
-Currently down (14):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `anthropic/claude-fable-5.2` | `azure` | Azure | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 53% | 100% |
-| `google/gemini-4-argon` | `google-vertex/global` | Google | 0% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 29% | 50% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 62% | 100% |
+| `google/gemini-4-argon` | `google-vertex/global` | Google | 10% | 60% |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
-| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 0% | 0% |
-| `openai/gpt-6-luna` | `google-vertex/global` | Google | 7% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 0% | n/a |
+| `openai/gpt-6-luna` | `google-vertex/global` | Google | 10% | 20% |
 | `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | n/a |
 | `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

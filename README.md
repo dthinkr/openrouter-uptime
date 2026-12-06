@@ -85,12 +85,12 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-06T11:02:54+00:00 UTC)
+## Current status (2026-12-06T11:16:01+00:00 UTC)
 
-464 models polled, 1381 inference endpoints:
-up 946, degraded 26, down 15, idle 394.
+464 models polled, 1382 inference endpoints:
+up 955, degraded 25, down 17, idle 385.
 
-Currently down (15):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
@@ -99,16 +99,17 @@ Currently down (15):
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | n/a | n/a |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
-| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 33% | n/a |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | n/a | n/a |
-| `openai/gpt-oss-20b` | `amazon-bedrock` | Amazon Bedrock | 32% | 100% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8` | DeepInfra | 62% | 75% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
+| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 38% | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
+| `openai/gpt-oss-20b` | `amazon-bedrock` | Amazon Bedrock | 62% | 100% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 50% | 100% |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8` | DeepInfra | 47% | n/a |
 | `qwen/qwen3.5-397b-a17b` | `streamlake` | StreamLake | 0% | 0% |
-| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 27% | 67% |
-| `qwen/qwen3.5-397b-a17b` | `venice` | Venice | 0% | n/a |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 27% | n/a |
+| `qwen/qwen3.5-397b-a17b` | `venice` | Venice | 0% | 0% |
 | `qwen/qwen3.6-35b-a3b` | `venice/fp8` | Venice | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 0% | n/a |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

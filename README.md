@@ -85,10 +85,10 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-06T16:48:35+00:00 UTC)
+## Current status (2026-12-06T17:01:36+00:00 UTC)
 
 464 models polled, 1384 inference endpoints:
-up 958, degraded 26, down 15, idle 385.
+up 964, degraded 26, down 15, idle 379.
 
 Currently down (15):
 
@@ -96,18 +96,18 @@ Currently down (15):
 |---|---|---|---|---|
 | `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/priority` | DeepInfra | 92% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
+| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/priority` | DeepInfra | 90% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | n/a | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 25% | 25% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
+| `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 43% | n/a |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
-| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 38% | n/a |
-| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 0% | 0% |
-| `openai/gpt-5.6-sol` | `openai` | OpenAI | 10% | 60% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | 100% |
+| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 0% | n/a |
+| `openai/gpt-5.6-sol` | `openai` | OpenAI | 40% | 100% |
 | `openai/gpt-6-luna` | `google-vertex/global` | Google | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 7% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 5% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 70% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

@@ -85,30 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-06T08:32:33+00:00 UTC)
+## Current status (2026-12-06T08:45:40+00:00 UTC)
 
 464 models polled, 1381 inference endpoints:
-up 951, degraded 34, down 16, idle 380.
+up 940, degraded 32, down 16, idle 393.
 
 Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
+| `deepseek/deepseek-v4-pro` | `siliconflow/fp8` | SiliconFlow | 83% | 0% |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | n/a | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
 | `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | n/a |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | n/a |
-| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 0% | 0% |
-| `openai/gpt-5.6-sol` | `openai` | OpenAI | 0% | 0% |
-| `openai/gpt-6-luna` | `google-vertex/global` | Google | 3% | 20% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 0% | 0% |
+| `google/gemini-4-neon` | `google-vertex/global` | Google | 43% | 80% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 33% | n/a |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 0% | n/a |
+| `openai/gpt-5.6-sol` | `openai` | OpenAI | 47% | 100% |
+| `openai/gpt-6-luna` | `google-vertex/global` | Google | 3% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | n/a | n/a |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 0% | n/a |
 | plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

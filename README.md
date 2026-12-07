@@ -85,24 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-07T20:46:02+00:00 UTC)
+## Current status (2026-12-07T21:00:43+00:00 UTC)
 
 470 models polled, 1373 inference endpoints:
-up 985, degraded 33, down 9, idle 346.
+up 982, degraded 31, down 8, idle 352.
 
-Currently down (9):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
 | `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 37% | 80% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 59% | 50% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 58% | 100% |
+| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 52% | 0% |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | n/a | n/a |
-| `z-ai/glm-5.2` | `deepinfra/fp4/priority` | DeepInfra | 75% | 75% |
-| `z-ai/glm-5.3-flash` | `relace/fp4` | Relace | 43% | 100% |
+| `z-ai/glm-5.2` | `deepinfra/fp4/priority` | DeepInfra | 50% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,25 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-07T17:32:54+00:00 UTC)
+## Current status (2026-12-07T17:45:41+00:00 UTC)
 
-465 models polled, 1387 inference endpoints:
-up 999, degraded 32, down 11, idle 345.
+465 models polled, 1383 inference endpoints:
+up 989, degraded 31, down 11, idle 352.
 
 Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `amazon-bedrock` | Amazon Bedrock | 27% | 100% |
-| `deepseek/deepseek-chat-v3.1` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `deepseek/deepseek-v3.1-terminus` | `siliconflow/fp8` | SiliconFlow | 90% | 100% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
+| `anthropic/claude-opus-5.5` | `amazon-bedrock` | Amazon Bedrock | 63% | 100% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | n/a | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | 100% | 100% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemma-3-27b-it` | `nextbit/fp8` | NextBit | 0% | 0% |
+| `google/gemma-3-27b-it` | `nextbit/fp8` | NextBit | 29% | n/a |
+| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 64% | n/a |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 22% | n/a |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 33% | 20% |
+| `openai/gpt-5-image` | `openai` | OpenAI | 0% | n/a |
 | `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

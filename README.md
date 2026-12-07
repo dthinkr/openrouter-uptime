@@ -85,27 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-07T23:16:12+00:00 UTC)
+## Current status (2026-12-07T23:30:54+00:00 UTC)
 
 470 models polled, 1374 inference endpoints:
-up 968, degraded 26, down 12, idle 368.
+up 977, degraded 23, down 14, idle 360.
 
-Currently down (12):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
 | `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 0% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 14% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `digitalocean` | DigitalOcean | 23% | 20% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 13% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `digitalocean` | DigitalOcean | 7% | 40% |
+| `deepseek/deepseek-v4-flash-0731` | `sail-research/us` | Sail Research | 57% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `sail-research/fp4` | Sail Research | 67% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `together/us` | Together | 3% | 0% |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `inclusionai/ling-3.1-flash` | `antdigital/fp8` | Ant Digital | 26% | 20% |
-| `moonshotai/kimi-k3.1-pro` | `doubleword/mxfp4` | Doubleword | 33% | 100% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 77% | 67% |
-| `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 0% | n/a |
-| `z-ai/glm-5.3` | `baseten/us/fast` | BaseTen | 73% | n/a |
+| `deepseek/deepseek-v4.1-flash` | `together/us` | Together | 36% | 100% |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `inclusionai/ling-3.1-flash` | `antdigital/fp8` | Ant Digital | 26% | 0% |
+| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 46% | 100% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 72% | 100% |
+| `z-ai/glm-5.3` | `baseten/us/fast` | BaseTen | 0% | n/a |
+| `z-ai/glm-5.3` | `baseten/fast` | BaseTen | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

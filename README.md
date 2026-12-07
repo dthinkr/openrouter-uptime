@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-07T12:18:19+00:00 UTC)
+## Current status (2026-12-07T12:33:03+00:00 UTC)
 
 464 models polled, 1386 inference endpoints:
-up 1000, degraded 24, down 26, idle 336.
+up 989, degraded 31, down 28, idle 338.
 
-Currently down (26):
+Currently down (28):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 57% | 80% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 52% | 50% |
+| `deepseek/deepseek-v4-flash-0731` | `chutes/fp8` | Chutes | n/a | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
+| `deepseek/deepseek-v4-pro` | `siliconflow/fp8` | SiliconFlow | 67% | 60% |
+| `deepseek/deepseek-v4-pro` | `alibaba/fp8/us-east-1` | Alibaba | 75% | 50% |
+| `deepseek/deepseek-v4-pro-0813` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | n/a | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 62% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 45% | 0% |
-| `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 41% | n/a |
-| `google/gemma-4-31b-it` | `chutes/fp4` | Chutes | 38% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 80% | 67% |
-| `inclusionai/ling-3.1-flash` | `antdigital/fp8` | Ant Digital | 67% | 100% |
-| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 80% | n/a |
-| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 41% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 35% | 0% |
-| plus 11 more | | | | |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 57% | 75% |
+| `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 0% | 0% |
+| `google/gemma-4-31b-it` | `chutes/fp4` | Chutes | 36% | 100% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 68% | 100% |
+| plus 13 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

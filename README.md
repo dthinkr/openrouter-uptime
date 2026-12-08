@@ -85,10 +85,10 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-08T14:03:07+00:00 UTC)
+## Current status (2026-12-08T14:15:40+00:00 UTC)
 
 471 models polled, 1375 inference endpoints:
-up 989, degraded 43, down 15, idle 328.
+up 986, degraded 41, down 15, idle 333.
 
 Currently down (15):
 
@@ -96,19 +96,19 @@ Currently down (15):
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | 0% |
-| `google/gemini-3-flash-preview` | `google-vertex/global/flex` | Google | 33% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 40% | 100% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 31% | 0% |
-| `google/gemma-3-27b-it` | `nextbit/fp8` | NextBit | 17% | n/a |
-| `google/gemma-3-27b-it` | `nebius/fp8` | Nebius | 59% | 40% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 25% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 46% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 61% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 80% | 50% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 4% | 0% |
+| `google/gemma-3-27b-it` | `nextbit/fp8` | NextBit | 25% | n/a |
+| `google/gemma-3-27b-it` | `nebius/fp8` | Nebius | 70% | 100% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 6% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 | `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 0% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
 | `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `thedrummer/unslopnemo-12b` | `parasail/bf16` | Parasail | 88% | 75% |
-| `x-ai/grok-4.7` | `amazon-bedrock/global` | Amazon Bedrock | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `darkbloom/fp4` | Darkbloom | 100% | n/a |
+| `thedrummer/unslopnemo-12b` | `parasail/bf16` | Parasail | 86% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

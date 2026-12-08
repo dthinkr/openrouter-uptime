@@ -85,28 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-08T13:32:30+00:00 UTC)
+## Current status (2026-12-08T13:47:57+00:00 UTC)
 
 471 models polled, 1375 inference endpoints:
-up 991, degraded 40, down 13, idle 331.
+up 994, degraded 35, down 8, idle 338.
 
-Currently down (13):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4-pro` | `siliconflow/fp8` | SiliconFlow | 67% | 100% |
+| `google/gemini-3-flash-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 69% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 54% | 67% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 26% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 11% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `doubleword/mxfp4` | Doubleword | 39% | 80% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 3% | 20% |
-| `qwen/qwen3.8-27b` | `chutes/fp8` | Chutes | 3% | 20% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 11% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 13% | 20% |
+| `google/gemma-3-27b-it` | `nextbit/fp8` | NextBit | 40% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 3% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `x-ai/grok-4.7` | `amazon-bedrock/global` | Amazon Bedrock | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

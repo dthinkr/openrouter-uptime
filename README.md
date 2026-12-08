@@ -85,23 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-08T23:17:00+00:00 UTC)
+## Current status (2026-12-08T23:32:39+00:00 UTC)
 
 476 models polled, 1382 inference endpoints:
-up 1002, degraded 27, down 8, idle 345.
+up 978, degraded 39, down 8, idle 357.
 
 Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `amazon/ergo-1.0` | `chutes/mxfp4` | Chutes | n/a | n/a |
 | `amazon/ergo-1.0:tee` | `chutes/mxfp4` | Chutes | n/a | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 38% | 100% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 69% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 50% | n/a |
-| `openai/gpt-6-astra` | `azure` | Azure | 57% | 80% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 77% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 50% | 100% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 43% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 33% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 56% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

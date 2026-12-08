@@ -85,29 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-08T16:31:22+00:00 UTC)
+## Current status (2026-12-08T16:47:40+00:00 UTC)
 
 475 models polled, 1380 inference endpoints:
-up 1014, degraded 35, down 14, idle 317.
+up 1019, degraded 29, down 14, idle 318.
 
 Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 45% | 100% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 48% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 72% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 33% | 0% |
 | `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 43% | 100% |
-| `google/gemma-3-27b-it` | `nextbit/fp8` | NextBit | 36% | n/a |
-| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 83% | 50% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 47% | 80% |
+| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 82% | 100% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 27% | n/a |
 | `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `inclusionai/ling-3.1-flash` | `antdigital/fp8` | Ant Digital | 11% | 33% |
+| `inclusionai/ling-3.1-flash` | `antdigital/fp8` | Ant Digital | 57% | 100% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 56% | n/a |
 | `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.5-397b-a17b` | `streamlake` | StreamLake | 0% | n/a |
-| `qwen/qwen3.8-27b:tee` | `chutes/fp8` | Chutes | n/a | n/a |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 53% | 80% |
+| `qwen/qwen3.8-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

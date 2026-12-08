@@ -85,25 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-08T22:16:55+00:00 UTC)
+## Current status (2026-12-08T22:32:53+00:00 UTC)
 
 476 models polled, 1382 inference endpoints:
-up 989, degraded 34, down 10, idle 349.
+up 992, degraded 31, down 11, idle 348.
 
-Currently down (10):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 0% | 0% |
+| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 0% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | n/a | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 75% | n/a |
-| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 71% | n/a |
-| `openai/gpt-6-astra` | `azure` | Azure | 87% | 20% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
-| `qwen/qwen3-vl-8b-instruct` | `parasail/bf16` | Parasail | 81% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 39% | 50% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 62% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 48% | 50% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 100% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 57% | n/a |
+| `openai/gpt-6-astra` | `azure` | Azure | 43% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 33% | n/a |
+| `qwen/qwen3-vl-8b-instruct` | `parasail/bf16` | Parasail | 64% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 44% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,22 +85,19 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-08T22:46:05+00:00 UTC)
+## Current status (2026-12-08T23:00:48+00:00 UTC)
 
 476 models polled, 1382 inference endpoints:
-up 1003, degraded 29, down 7, idle 343.
+up 1001, degraded 28, down 4, idle 349.
 
-Currently down (7):
+Currently down (4):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 10% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 48% | 100% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 52% | 75% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
-| `openai/gpt-6-astra` | `azure` | Azure | 0% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 67% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `openai/gpt-6-astra` | `azure` | Azure | 13% | 80% |
+| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 44% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

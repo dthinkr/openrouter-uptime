@@ -85,28 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-08T19:46:01+00:00 UTC)
+## Current status (2026-12-08T20:02:13+00:00 UTC)
 
-476 models polled, 1381 inference endpoints:
-up 1007, degraded 27, down 13, idle 334.
+476 models polled, 1382 inference endpoints:
+up 1001, degraded 23, down 14, idle 344.
 
-Currently down (13):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `aion-labs/aion-2.0` | `aion-labs` | AionLabs | 75% | n/a |
-| `aion-labs/aion-3.0` | `aion-labs` | AionLabs | 84% | 100% |
-| `aion-labs/aion-3.0-mini` | `aion-labs` | AionLabs | 67% | n/a |
+| `aion-labs/aion-2.0` | `aion-labs` | AionLabs | 71% | 100% |
+| `aion-labs/aion-3.0` | `aion-labs` | AionLabs | 82% | 100% |
+| `aion-labs/aion-3.0-mini` | `aion-labs` | AionLabs | 60% | n/a |
+| `aion-labs/aion-3.5-mini` | `aion-labs` | AionLabs | 88% | 100% |
 | `aion-labs/aion-rp-llama-3.1-8b` | `aion-labs` | AionLabs | 0% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8` | DeepInfra | 57% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 24% | 50% |
+| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8` | DeepInfra | 57% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 28% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 30% | 100% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 75% | 100% |
-| `thedrummer/unslopnemo-12b` | `parasail/bf16` | Parasail | 93% | 75% |
 | `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 43% | 20% |
+| `xiaomi/mimo-v2.6-flash` | `darkbloom/fp4` | Darkbloom | 86% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | n/a | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

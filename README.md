@@ -85,30 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-08T08:31:45+00:00 UTC)
+## Current status (2026-12-08T08:46:33+00:00 UTC)
 
-471 models polled, 1377 inference endpoints:
-up 985, degraded 34, down 21, idle 337.
+471 models polled, 1378 inference endpoints:
+up 964, degraded 56, down 21, idle 337.
 
 Currently down (21):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 47% | 100% |
+| `deepseek/deepseek-v3.2` | `siliconflow/fp8` | SiliconFlow | 93% | 60% |
+| `deepseek/deepseek-v4-flash-0731` | `digitalocean` | DigitalOcean | 57% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 33% | 100% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 44% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 55% | 0% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 25% | 100% |
-| `google/gemini-4-hydrogen` | `google-ai-studio/flex` | Google AI Studio | 13% | 20% |
-| `google/gemini-4-hydrogen` | `google-ai-studio` | Google AI Studio | 33% | 100% |
-| `google/gemini-4-hydrogen` | `google-ai-studio/priority` | Google AI Studio | 0% | n/a |
-| `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 93% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
-| `openai/gpt-5-image` | `openai` | OpenAI | 0% | 0% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 3% | 20% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3.8-2.4t-a95b` | `fireworks` | Fireworks | 57% | 100% |
+| `deepseek/deepseek-v4.1-flash` | `siliconflow/fp8` | SiliconFlow | 88% | 50% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 50% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 40% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 50% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | 20% |
+| `google/gemini-4-hydrogen` | `google-ai-studio/flex` | Google AI Studio | 40% | 60% |
+| `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 90% | 40% |
+| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 85% | 60% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 20% | 0% |
+| `openai/gpt-5-image` | `openai` | OpenAI | 0% | n/a |
+| `openai/gpt-6-sol` | `openai` | OpenAI | 30% | 40% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | 0% |
 | plus 6 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

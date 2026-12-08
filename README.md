@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-08T12:01:24+00:00 UTC)
+## Current status (2026-12-08T12:16:00+00:00 UTC)
 
-471 models polled, 1375 inference endpoints:
-up 987, degraded 26, down 19, idle 343.
+472 models polled, 1376 inference endpoints:
+up 985, degraded 35, down 16, idle 340.
 
-Currently down (19):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `siliconflow/fp8` | SiliconFlow | 61% | 100% |
-| `google/gemini-3-flash-preview` | `google-vertex/global/flex` | Google | 8% | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 38% | 0% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 75% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 73% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
-| `google/gemma-3-27b-it` | `nextbit/fp8` | NextBit | 33% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 38% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 48% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | 0% |
+| `google/gemma-3-27b-it` | `nextbit/fp8` | NextBit | 0% | n/a |
 | `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 87% | 100% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 73% | n/a |
+| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 95% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 62% | n/a |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 48% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | 53% | 100% |
 | `moonshotai/kimi-k3.1-pro` | `doubleword/mxfp4` | Doubleword | 0% | 0% |
 | `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 0% | 0% |
-| plus 4 more | | | | |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 33% | n/a |
+| `qwen/qwen3.8-27b` | `chutes/fp8` | Chutes | 13% | 80% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 12% | n/a |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

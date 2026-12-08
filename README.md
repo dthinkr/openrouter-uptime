@@ -85,10 +85,10 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-08T00:18:23+00:00 UTC)
+## Current status (2026-12-08T00:30:48+00:00 UTC)
 
-470 models polled, 1374 inference endpoints:
-up 978, degraded 32, down 12, idle 352.
+470 models polled, 1373 inference endpoints:
+up 979, degraded 32, down 12, idle 350.
 
 Currently down (12):
 
@@ -97,15 +97,15 @@ Currently down (12):
 | `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
 | `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `sail-research/us` | Sail Research | 57% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 47% | 100% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 41% | 25% |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 31% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `doubleword/mxfp4` | Doubleword | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 78% | 100% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 58% | 67% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 30% | 100% |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 40% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `doubleword/mxfp4` | Doubleword | 0% | n/a |
+| `x-ai/grok-4.7` | `amazon-bedrock/global` | Amazon Bedrock | 33% | 0% |
+| `z-ai/glm-5.4` | `primeintellect` | PrimeIntellect | 48% | 75% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

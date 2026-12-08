@@ -85,29 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-08T20:02:13+00:00 UTC)
+## Current status (2026-12-08T20:17:22+00:00 UTC)
 
 476 models polled, 1382 inference endpoints:
-up 1001, degraded 23, down 14, idle 344.
+up 998, degraded 27, down 11, idle 346.
 
-Currently down (14):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `aion-labs/aion-2.0` | `aion-labs` | AionLabs | 71% | 100% |
-| `aion-labs/aion-3.0` | `aion-labs` | AionLabs | 82% | 100% |
-| `aion-labs/aion-3.0-mini` | `aion-labs` | AionLabs | 60% | n/a |
-| `aion-labs/aion-3.5-mini` | `aion-labs` | AionLabs | 88% | 100% |
-| `aion-labs/aion-rp-llama-3.1-8b` | `aion-labs` | AionLabs | 0% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8` | DeepInfra | 57% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 28% | 0% |
+| `google/gemini-3-flash-preview` | `google-vertex/global/flex` | Google | 25% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
 | `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 30% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `darkbloom/fp4` | Darkbloom | 86% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | n/a | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 17% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 64% | n/a |
+| `qwen/qwen4-35b-a3b` | `chutes/fp4` | Chutes | 78% | n/a |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 40% | 0% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `xiaomi/mimo-v2.6-flash` | `darkbloom/fp4` | Darkbloom | 80% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

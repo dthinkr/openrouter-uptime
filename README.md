@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-08T12:31:01+00:00 UTC)
+## Current status (2026-12-08T12:48:10+00:00 UTC)
 
 472 models polled, 1376 inference endpoints:
-up 990, degraded 28, down 19, idle 339.
+up 970, degraded 41, down 16, idle 349.
 
-Currently down (19):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `chutes/mxfp4` | Chutes | 55% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 17% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 25% | 100% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 17% | 20% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
-| `google/gemma-3-27b-it` | `nextbit/fp8` | NextBit | 33% | n/a |
-| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 83% | n/a |
-| `google/gemma-4-31b-it` | `primeintellect/fp8` | PrimeIntellect | 72% | 100% |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 23% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 33% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `doubleword/mxfp4` | Doubleword | 0% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 17% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 66% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 58% | 80% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 50% | 80% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 25% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 17% | 50% |
+| `moonshotai/kimi-k3.1-pro` | `doubleword/mxfp4` | Doubleword | 40% | 100% |
 | `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 0% | 0% |
-| `qwen/qwen3.8-27b` | `chutes/fp8` | Chutes | 10% | 0% |
-| plus 4 more | | | | |
+| `qwen/qwen3.8-27b` | `chutes/fp8` | Chutes | 0% | 0% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 37% | 40% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 43% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 30% | 20% |
+| `z-ai/glm-5` | `amazon-bedrock` | Amazon Bedrock | 70% | 100% |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

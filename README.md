@@ -85,25 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-08T20:47:34+00:00 UTC)
+## Current status (2026-12-08T21:03:31+00:00 UTC)
 
 476 models polled, 1382 inference endpoints:
-up 1003, degraded 29, down 10, idle 340.
+up 1004, degraded 29, down 9, idle 340.
 
-Currently down (10):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 55% | 0% |
+| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 7% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 20% | 67% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 8% | 33% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
-| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 58% | 100% |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `darkbloom/fp4` | Darkbloom | n/a | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 67% | 50% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 38% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 25% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 31% | 0% |
+| `google/gemma-4-26b-a4b-it` | `primeintellect/flex` | PrimeIntellect | 87% | 20% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 77% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 20% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 43% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

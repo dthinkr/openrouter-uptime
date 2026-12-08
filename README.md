@@ -85,31 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-08T03:01:44+00:00 UTC)
+## Current status (2026-12-08T03:17:00+00:00 UTC)
 
 469 models polled, 1378 inference endpoints:
-up 967, degraded 31, down 18, idle 362.
+up 976, degraded 32, down 15, idle 355.
 
-Currently down (18):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `chutes/mxfp4` | Chutes | 0% | n/a |
-| `amazon/ergo-1.0` | `relace/mxfp4` | Relace | 30% | 0% |
-| `amazon/ergo-1.0` | `morph/fp4` | Morph | 18% | n/a |
-| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 3% | 0% |
+| `amazon/ergo-1.0` | `relace/mxfp4` | Relace | 50% | 100% |
+| `amazon/ergo-1.0` | `morph/fp4` | Morph | 0% | n/a |
+| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3-flash-preview` | `google-vertex/global/flex` | Google | 77% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 54% | 0% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 38% | 75% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 50% | 60% |
+| `google/gemini-3-flash-preview` | `google-vertex/global/flex` | Google | 43% | 60% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 50% | 75% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 36% | n/a |
 | `google/gemini-4-carbon` | `google-vertex/global/priority` | Google | 0% | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 67% | n/a |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
-| plus 3 more | | | | |
+| `inclusionai/ling-3.1-flash` | `antdigital/fp8` | Ant Digital | 57% | 50% |
+| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 81% | 100% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 100% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

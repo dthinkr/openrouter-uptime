@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T21:31:34+00:00 UTC)
+## Current status (2026-12-09T21:45:47+00:00 UTC)
 
-475 models polled, 1385 inference endpoints:
-up 950, degraded 43, down 33, idle 359.
+475 models polled, 1386 inference endpoints:
+up 964, degraded 45, down 27, idle 350.
 
-Currently down (33):
+Currently down (27):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-fable-5.2` | `azure` | Azure | 63% | 40% |
-| `anthropic/claude-haiku-4.5` | `azure/global` | Azure | 0% | n/a |
-| `anthropic/claude-haiku-5.5` | `azure/global` | Azure | 63% | 40% |
-| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 58% | 0% |
-| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 22% | 25% |
+| `anthropic/claude-fable-5.2` | `azure` | Azure | 80% | 100% |
+| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 38% | 100% |
+| `bytedance/ui-tars-1.5-7b` | `parasail/bf16` | Parasail | 33% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 70% | 100% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 33% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 20% | 50% |
 | `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 10% | n/a |
-| `minimax/minimax-m3.1-flash` | `doubleword/nvfp4` | Doubleword | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 29% | 0% |
-| `openai/gpt-5.1-codex` | `azure` | Azure | 0% | 0% |
-| `openai/gpt-5.2` | `azure` | Azure | 0% | 0% |
-| plus 18 more | | | | |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
+| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4/us` | Sail Research | 33% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 15% | n/a |
+| `openai/gpt-5.1-codex` | `azure` | Azure | 0% | n/a |
+| `openai/gpt-5.2` | `azure` | Azure | 25% | 100% |
+| `openai/gpt-5.4-mini` | `azure` | Azure | 80% | 100% |
+| plus 12 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

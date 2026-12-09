@@ -85,30 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T16:33:08+00:00 UTC)
+## Current status (2026-12-09T16:46:40+00:00 UTC)
 
 475 models polled, 1384 inference endpoints:
-up 986, degraded 39, down 15, idle 344.
+up 983, degraded 42, down 10, idle 349.
 
-Currently down (15):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 0% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 29% | n/a |
+| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 14% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 27% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `primeintellect` | PrimeIntellect | 30% | 40% |
-| `google/gemma-3-12b-it` | `deepinfra/bf16` | DeepInfra | 25% | 0% |
-| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 80% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
-| `moonshotai/kimi-k3` | `fireworks/spot` | Fireworks | n/a | n/a |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 20% | 20% |
-| `openai/gpt-6.1-sol` | `openai/flex` | OpenAI | 83% | 100% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 50% | n/a |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 33% | 40% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 91% | 100% |
-| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `mistral/fp8` | Mistral | 40% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `primeintellect` | PrimeIntellect | 10% | 0% |
+| `google/gemma-3-12b-it` | `deepinfra/bf16` | DeepInfra | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `openai/gpt-6-sol` | `openai` | OpenAI | 33% | 20% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 87% | 100% |
+| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `mistral/fp8` | Mistral | 77% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

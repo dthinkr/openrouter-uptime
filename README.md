@@ -85,22 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T04:02:53+00:00 UTC)
+## Current status (2026-12-09T04:16:09+00:00 UTC)
 
 476 models polled, 1380 inference endpoints:
-up 981, degraded 38, down 7, idle 354.
+up 991, degraded 27, down 9, idle 353.
 
-Currently down (7):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | n/a | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 52% | 0% |
 | `openai/gpt-5-image` | `openai` | OpenAI | 0% | n/a |
-| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 22% | 20% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 67% | n/a |
-| `qwen/qwen4-35b-a3b` | `featherless/bf16` | Featherless | 40% | 60% |
+| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 22% | 100% |
+| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 60% | 80% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | n/a |
+| `qwen/qwen4-35b-a3b` | `featherless/bf16` | Featherless | 37% | 20% |
+| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

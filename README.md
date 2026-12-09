@@ -85,23 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T04:48:20+00:00 UTC)
+## Current status (2026-12-09T05:02:31+00:00 UTC)
 
 476 models polled, 1381 inference endpoints:
-up 1000, degraded 24, down 8, idle 349.
+up 987, degraded 28, down 7, idle 359.
 
-Currently down (8):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 3% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 77% | 100% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 42% | 0% |
+| `google/gemini-3-flash-preview` | `google-vertex/global/flex` | Google | 80% | 20% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 8% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 42% | 50% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `qwen/qwen4-35b-a3b` | `featherless/bf16` | Featherless | 50% | 60% |
+| `radixark/daisyrose-27b` | `deepinfra/fp8` | DeepInfra | 50% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

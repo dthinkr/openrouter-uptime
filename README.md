@@ -85,10 +85,10 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T02:16:34+00:00 UTC)
+## Current status (2026-12-09T02:32:17+00:00 UTC)
 
 476 models polled, 1381 inference endpoints:
-up 994, degraded 41, down 14, idle 332.
+up 989, degraded 37, down 14, idle 341.
 
 Currently down (14):
 
@@ -98,15 +98,15 @@ Currently down (14):
 | `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
 | `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 77% | 80% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 72% | 100% |
 | `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 28% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 14% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
-| `meta/muse-spark-open` | `together` | Together | 50% | 67% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 15% | 60% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 29% | 100% |
 | `meta/muse-spark-open` | `nebius/fp4` | Nebius | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `primeintellect/fast` | PrimeIntellect | 14% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 63% | 60% |
+| `moonshotai/kimi-k3.1-pro` | `makora` | Makora | 48% | 100% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 67% | 100% |
+| `thinkingmachines/inkling-2-small` | `primeintellect/fast` | PrimeIntellect | 25% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 70% | 100% |
 | `z-ai/glm-5.1` | `chutes/fp8` | Chutes | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

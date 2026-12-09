@@ -85,26 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T02:48:06+00:00 UTC)
+## Current status (2026-12-09T03:03:22+00:00 UTC)
 
 476 models polled, 1381 inference endpoints:
-up 976, degraded 37, down 12, idle 356.
+up 972, degraded 44, down 14, idle 351.
 
-Currently down (12):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 74% | 100% |
 | `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 21% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 23% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 41% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 46% | 100% |
+| `google/lyria-3-clip-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `makora` | Makora | 67% | 100% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 100% | n/a |
-| `thinkingmachines/inkling-2-small` | `primeintellect/fast` | PrimeIntellect | 25% | n/a |
+| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 0% | n/a |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 62% | n/a |
+| `qwen/qwen3.5-397b-a17b` | `alibaba` | Alibaba | 67% | 80% |
+| `qwen/qwen3.6-35b-a3b` | `ambient/fp8` | Ambient | 57% | 100% |
+| `thinkingmachines/inkling-2-small` | `primeintellect/fast` | PrimeIntellect | 25% | 50% |
 | `z-ai/glm-5.1` | `chutes/fp8` | Chutes | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

@@ -85,10 +85,10 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T12:45:48+00:00 UTC)
+## Current status (2026-12-09T13:02:30+00:00 UTC)
 
-475 models polled, 1381 inference endpoints:
-up 973, degraded 34, down 8, idle 366.
+475 models polled, 1380 inference endpoints:
+up 968, degraded 34, down 8, idle 370.
 
 Currently down (8):
 
@@ -96,12 +96,12 @@ Currently down (8):
 |---|---|---|---|---|
 | `anthropic/claude-opus-5.5` | `azure/global` | Azure | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `primeintellect` | PrimeIntellect | 20% | 0% |
-| `google/gemma-4-26b-a4b-it` | `coreweave/bf16` | CoreWeave | 27% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 67% | 0% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 23% | 80% |
-| `z-ai/glm-5` | `amazon-bedrock` | Amazon Bedrock | 46% | 100% |
-| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 53% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `primeintellect` | PrimeIntellect | 7% | 0% |
+| `google/gemma-4-26b-a4b-it` | `coreweave/bf16` | CoreWeave | 10% | 0% |
+| `google/gemma-4-26b-a4b-it` | `google-vertex/global` | Google | 87% | 80% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | 0% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 30% | 40% |
+| `z-ai/glm-5` | `amazon-bedrock` | Amazon Bedrock | 79% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

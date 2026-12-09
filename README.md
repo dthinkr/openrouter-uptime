@@ -85,26 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T18:47:47+00:00 UTC)
+## Current status (2026-12-09T19:03:16+00:00 UTC)
 
-475 models polled, 1386 inference endpoints:
-up 995, degraded 40, down 11, idle 340.
+475 models polled, 1385 inference endpoints:
+up 980, degraded 39, down 11, idle 355.
 
 Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 38% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 29% | n/a |
+| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 23% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 80% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 67% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 60% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 0% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 50% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 12% | 25% |
 | `openai/gpt-6-sol` | `openai` | OpenAI | 0% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | 30% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 83% | 75% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 76% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 71% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 20% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 20% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

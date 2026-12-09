@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T20:31:00+00:00 UTC)
+## Current status (2026-12-09T20:47:58+00:00 UTC)
 
 475 models polled, 1386 inference endpoints:
-up 969, degraded 40, down 16, idle 361.
+up 973, degraded 25, down 17, idle 371.
 
-Currently down (16):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 27% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 52% | 0% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 90% | 100% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 70% | 100% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 67% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 0% | 0% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 3% | 0% |
-| `openai/gpt-oss-120b` | `together` | Together | 80% | 0% |
-| `qwen/qwen3-vl-235b-a22b-instruct` | `parasail/fp8` | Parasail | 67% | n/a |
-| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 73% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 86% | 100% |
-| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 33% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 0% | n/a |
-| plus 1 more | | | | |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 68% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 0% | n/a |
+| `openai/gpt-6-sol` | `openai` | OpenAI | 0% | 0% |
+| `openai/gpt-oss-120b` | `together` | Together | 53% | 0% |
+| `thinkingmachines/inkling` | `modal/nvfp4` | Modal | 59% | 60% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 50% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 78% | 80% |
+| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 20% | n/a |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

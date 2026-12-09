@@ -85,27 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T18:03:13+00:00 UTC)
+## Current status (2026-12-09T18:16:02+00:00 UTC)
 
 475 models polled, 1386 inference endpoints:
-up 1002, degraded 26, down 12, idle 346.
+up 1005, degraded 30, down 8, idle 343.
 
-Currently down (12):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `anthropic/claude-opus-5.5` | `azure/global` | Azure | 0% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 65% | 80% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 40% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 8% | 50% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 3% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
-| `qwen/qwen3.8-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `chutes/fp4` | Chutes | 0% | 0% |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 46% | n/a |
-| `z-ai/glm-5.3-flash` | `mistral/fp8` | Mistral | 67% | 100% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 59% | 100% |
+| `openai/gpt-6-sol` | `openai` | OpenAI | 0% | 0% |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 79% | 100% |
+| `qwen/qwen4-35b-a3b` | `chutes/fp4` | Chutes | 0% | n/a |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 36% | 75% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

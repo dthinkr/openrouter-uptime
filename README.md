@@ -85,23 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T00:47:19+00:00 UTC)
+## Current status (2026-12-09T01:03:24+00:00 UTC)
 
 476 models polled, 1381 inference endpoints:
-up 981, degraded 39, down 8, idle 353.
+up 972, degraded 44, down 10, idle 355.
 
-Currently down (8):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `cohere/command-r-08-2024` | `cohere` | Cohere | 0% | n/a |
 | `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 82% | 67% |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 45% | 40% |
+| `google/gemma-3-27b-it` | `nextbit/fp8` | NextBit | 47% | n/a |
+| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 44% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 0% | 0% |
+| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 0% | n/a |
 | `openai/gpt-5-image` | `openai` | OpenAI | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `relace/fp4` | Relace | 60% | 0% |
+| `z-ai/glm-5.3-flash` | `relace/fp4` | Relace | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,31 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T12:15:36+00:00 UTC)
+## Current status (2026-12-09T12:32:31+00:00 UTC)
 
 475 models polled, 1381 inference endpoints:
-up 975, degraded 29, down 17, idle 360.
+up 975, degraded 34, down 12, idle 360.
 
-Currently down (17):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 3% | 0% |
+| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `primeintellect` | PrimeIntellect | 47% | 80% |
+| `deepseek/deepseek-v4.1-flash-1017` | `primeintellect` | PrimeIntellect | 43% | 20% |
 | `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
-| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 95% | n/a |
-| `liquid/lfm-3-1.7b` | `liquid` | Liquid | 65% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `makora` | Makora | 50% | 0% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 13% | 40% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 48% | 100% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 43% | n/a |
-| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 57% | 100% |
-| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 3% | 20% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 35% | n/a |
-| `z-ai/glm-5` | `amazon-bedrock` | Amazon Bedrock | 77% | 60% |
-| plus 2 more | | | | |
+| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 83% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `makora` | Makora | 33% | 100% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 100% | n/a |
+| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 7% | 40% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 17% | n/a |
+| `z-ai/glm-5` | `amazon-bedrock` | Amazon Bedrock | 29% | 80% |
+| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 40% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

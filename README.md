@@ -85,30 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T21:15:45+00:00 UTC)
+## Current status (2026-12-09T21:31:34+00:00 UTC)
 
-475 models polled, 1386 inference endpoints:
-up 960, degraded 35, down 33, idle 358.
+475 models polled, 1385 inference endpoints:
+up 950, degraded 43, down 33, idle 359.
 
 Currently down (33):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-fable-5.1` | `azure` | Azure | 43% | 100% |
-| `anthropic/claude-fable-5.2` | `azure` | Azure | 40% | 100% |
-| `anthropic/claude-haiku-4.5` | `azure/global` | Azure | 14% | n/a |
-| `anthropic/claude-haiku-5.5` | `azure/global` | Azure | 40% | 100% |
-| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 38% | 100% |
-| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 0% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `anthropic/claude-fable-5.2` | `azure` | Azure | 63% | 40% |
+| `anthropic/claude-haiku-4.5` | `azure/global` | Azure | 0% | n/a |
+| `anthropic/claude-haiku-5.5` | `azure/global` | Azure | 63% | 40% |
+| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 58% | 0% |
+| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 22% | 25% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 10% | 0% |
-| `minimax/minimax-m3.1-flash` | `doubleword/nvfp4` | Doubleword | 40% | n/a |
-| `openai/gpt-5.1` | `azure` | Azure | n/a | n/a |
-| `openai/gpt-5.1-codex` | `azure` | Azure | 0% | n/a |
-| `openai/gpt-5.2` | `azure` | Azure | 0% | n/a |
-| `openai/gpt-5.4` | `azure` | Azure | 35% | 100% |
+| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 70% | 100% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 33% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 10% | n/a |
+| `minimax/minimax-m3.1-flash` | `doubleword/nvfp4` | Doubleword | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 29% | 0% |
+| `openai/gpt-5.1-codex` | `azure` | Azure | 0% | 0% |
+| `openai/gpt-5.2` | `azure` | Azure | 0% | 0% |
 | plus 18 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

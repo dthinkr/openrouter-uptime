@@ -85,10 +85,10 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T01:16:17+00:00 UTC)
+## Current status (2026-12-09T01:31:44+00:00 UTC)
 
 476 models polled, 1381 inference endpoints:
-up 987, degraded 34, down 11, idle 349.
+up 974, degraded 38, down 11, idle 358.
 
 Currently down (11):
 
@@ -96,15 +96,15 @@ Currently down (11):
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 77% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 41% | 0% |
 | `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 14% | 0% |
-| `google/gemma-3-27b-it` | `nextbit/fp8` | NextBit | 40% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 14% | n/a |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 60% | 0% |
-| `thinkingmachines/inkling-2-small` | `primeintellect/fast` | PrimeIntellect | 37% | 0% |
-| `z-ai/glm-5.3-flash` | `relace/fp4` | Relace | 0% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 28% | 75% |
+| `google/gemini-4-hydrogen` | `google-vertex/global` | Google | 47% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 50% | n/a |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 43% | 100% |
+| `thinkingmachines/inkling-2-small` | `primeintellect/fast` | PrimeIntellect | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `relace/fp4` | Relace | 37% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,27 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T22:17:51+00:00 UTC)
+## Current status (2026-12-09T22:30:51+00:00 UTC)
 
-475 models polled, 1392 inference endpoints:
-up 993, degraded 33, down 13, idle 353.
+475 models polled, 1397 inference endpoints:
+up 995, degraded 32, down 11, idle 359.
 
-Currently down (13):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 43% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
 | `openai/gpt-6.1-sol` | `azure` | Azure | 0% | 0% |
-| `openai/gpt-6.1-sol-pro` | `azure` | Azure | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 62% | 20% |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
+| `openai/gpt-6.1-sol-pro` | `azure` | Azure | 0% | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 45% | 100% |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
 | `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 100% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 40% | 100% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 40% | 100% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 57% | 60% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 29% | 33% |
 | `z-ai/glm-5.2` | `deepinfra/fp4/priority` | DeepInfra | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

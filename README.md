@@ -85,10 +85,10 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T14:17:25+00:00 UTC)
+## Current status (2026-12-09T14:30:58+00:00 UTC)
 
 475 models polled, 1380 inference endpoints:
-up 990, degraded 40, down 10, idle 340.
+up 1013, degraded 34, down 10, idle 323.
 
 Currently down (10):
 
@@ -96,14 +96,14 @@ Currently down (10):
 |---|---|---|---|---|
 | `anthropic/claude-opus-5.5` | `azure/global` | Azure | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `primeintellect` | PrimeIntellect | 30% | 40% |
+| `deepseek/deepseek-v4.1-flash-1017` | `primeintellect` | PrimeIntellect | 37% | 20% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 80% | 100% |
-| `liquid/lfm-3-1.7b` | `liquid` | Liquid | 56% | 100% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 10% | 40% |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 44% | 100% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 91% | 100% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 83% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 45% | 0% |
+| `openai/gpt-6-sol` | `openai` | OpenAI | 13% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 94% | 100% |
+| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,28 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T23:31:04+00:00 UTC)
+## Current status (2026-12-09T23:48:31+00:00 UTC)
 
-475 models polled, 1400 inference endpoints:
-up 980, degraded 32, down 13, idle 375.
+475 models polled, 1399 inference endpoints:
+up 990, degraded 25, down 8, idle 376.
 
-Currently down (13):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | n/a | n/a |
-| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 83% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 67% | n/a |
-| `mistralai/mistral-large-4-0` | `mistral/zdr` | Mistral | 17% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 62% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | 100% |
+| `mistralai/mistral-large-4-0` | `mistral/zdr` | Mistral | 50% | 100% |
+| `openai/gpt-6.1-sol` | `amazon-bedrock/global` | Amazon Bedrock | 33% | 40% |
 | `openai/gpt-6.1-sol` | `azure` | Azure | 0% | 0% |
-| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 50% | n/a |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 73% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 78% | n/a |
+| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

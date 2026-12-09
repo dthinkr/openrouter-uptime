@@ -85,21 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-08T23:47:51+00:00 UTC)
+## Current status (2026-12-09T00:02:16+00:00 UTC)
 
 476 models polled, 1381 inference endpoints:
-up 978, degraded 35, down 6, idle 362.
+up 970, degraded 28, down 6, idle 377.
 
 Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 43% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 62% | 0% |
+| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
-| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 0% | n/a |
-| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 0% | 0% |
+| `thinkingmachines/inkling-2-mini` | `nextbit/fp4` | NextBit | 90% | 40% |
+| `z-ai/glm-5.4` | `crusoe/fp8` | Crusoe | 40% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

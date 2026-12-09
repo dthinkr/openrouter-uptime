@@ -85,29 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T11:32:24+00:00 UTC)
+## Current status (2026-12-09T11:48:24+00:00 UTC)
 
 475 models polled, 1381 inference endpoints:
-up 966, degraded 37, down 14, idle 364.
+up 967, degraded 41, down 13, idle 360.
 
-Currently down (14):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 25% | 0% |
+| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 3% | 20% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `primeintellect` | PrimeIntellect | 33% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `primalabs/mxfp4` | PrimaLabs | 72% | n/a |
+| `deepseek/deepseek-v4.1-flash` | `makora/fp8` | Makora | 43% | 60% |
+| `deepseek/deepseek-v4.1-flash-1017` | `featherless/fp8` | Featherless | 56% | n/a |
+| `liquid/lfm-3-1.7b` | `liquid` | Liquid | 50% | 100% |
 | `openai/gpt-6-sol` | `openai` | OpenAI | 3% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 100% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | n/a |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 17% | 60% |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 33% | 100% |
-| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 23% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 23% | 0% |
-| `z-ai/glm-5.1` | `baidu/fp8` | Baidu | 50% | n/a |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 50% | 33% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 64% | n/a |
+| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 43% | 40% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 47% | 40% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 25% | 33% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 10% | 20% |
+| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 47% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

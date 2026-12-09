@@ -85,25 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T13:31:55+00:00 UTC)
+## Current status (2026-12-09T13:46:43+00:00 UTC)
 
-475 models polled, 1380 inference endpoints:
-up 983, degraded 38, down 10, idle 349.
+475 models polled, 1381 inference endpoints:
+up 998, degraded 40, down 11, idle 332.
 
-Currently down (10):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 0% | 0% |
+| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 31% | 20% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 81% | 100% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 53% | n/a |
-| `google/gemma-4-26b-a4b-it` | `coreweave/bf16` | CoreWeave | 13% | 40% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `liquid/lfm-3-1.7b` | `liquid` | Liquid | 35% | 100% |
-| `qwen/qwen3.5-397b-a17b` | `streamlake` | StreamLake | 20% | 100% |
-| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 67% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 79% | 50% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 60% | 100% |
+| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 90% | 40% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 75% | n/a |
+| `liquid/lfm-3-1.7b` | `liquid` | Liquid | 69% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `akashml/fp4` | AkashML | 57% | 0% |
+| `qwen/qwen3.5-397b-a17b` | `streamlake` | StreamLake | 20% | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 46% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

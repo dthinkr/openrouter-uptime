@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T19:16:23+00:00 UTC)
+## Current status (2026-12-09T19:32:11+00:00 UTC)
 
 475 models polled, 1386 inference endpoints:
-up 952, degraded 55, down 37, idle 342.
+up 962, degraded 41, down 47, idle 336.
 
-Currently down (37):
+Currently down (47):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 56% | 100% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `alibaba` | Alibaba | 67% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
+| `deepseek/deepseek-v4-pro` | `alibaba/fp8` | Alibaba | 57% | n/a |
+| `deepseek/deepseek-v4-pro-0813` | `alibaba` | Alibaba | 56% | n/a |
+| `deepseek/deepseek-v4.1-flash` | `alibaba` | Alibaba | 77% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `alibaba` | Alibaba | 77% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `featherless/fp8` | Featherless | 0% | n/a |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 64% | 0% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 44% | 50% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 38% | 20% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `moonshotai/kimi-k3` | `alibaba` | Alibaba | 67% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 73% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `alibaba/prime` | Alibaba | 46% | 0% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 0% | 0% |
-| `qwen/qwen-plus` | `alibaba` | Alibaba | 46% | 0% |
-| `qwen/qwen3.5-122b-a10b` | `alibaba` | Alibaba | 77% | 0% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 62% | 0% |
-| plus 22 more | | | | |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 53% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 52% | 0% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 44% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 46% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 25% | n/a |
+| `moonshotai/kimi-k3` | `alibaba` | Alibaba | 50% | n/a |
+| plus 32 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

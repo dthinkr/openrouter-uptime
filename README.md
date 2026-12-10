@@ -85,27 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-10T09:01:21+00:00 UTC)
+## Current status (2026-12-10T09:18:31+00:00 UTC)
 
 474 models polled, 1398 inference endpoints:
-up 991, degraded 34, down 12, idle 361.
+up 1016, degraded 27, down 13, idle 342.
 
-Currently down (12):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 4% | 25% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
+| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 8% | n/a |
+| `deepseek/deepseek-v4.1-flash` | `reka` | Reka | 48% | 20% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-4-argon` | `google-vertex/global/priority` | Google | 0% | n/a |
+| `google/gemini-4-argon` | `google-vertex/global/priority` | Google | n/a | n/a |
+| `google/gemini-4-carbon` | `google-vertex/global` | Google | 20% | 0% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `meta/muse-ember` | `meta` | Meta | 40% | 0% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 77% | 60% |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 50% | n/a |
-| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 33% | 40% |
+| `meta/muse-ember` | `meta` | Meta | 10% | 20% |
+| `openai/gpt-6-sol` | `openai` | OpenAI | 73% | 100% |
+| `perplexity/sonar-deep-research` | `perplexity` | Perplexity | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | 100% |
 | `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 63% | 80% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 50% | 80% |
+| `z-ai/glm-5.3` | `wafer/fp4` | Wafer | 46% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

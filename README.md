@@ -85,25 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-10T23:16:23+00:00 UTC)
+## Current status (2026-12-10T23:31:07+00:00 UTC)
 
-474 models polled, 1402 inference endpoints:
-up 982, degraded 38, down 10, idle 372.
+474 models polled, 1404 inference endpoints:
+up 990, degraded 25, down 5, idle 384.
 
-Currently down (10):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `io-net/fp4` | Io Net | 72% | 100% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 67% | 75% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 73% | 50% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 48% | 50% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 71% | 100% |
 | `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 40% | 100% |
-| `minimax/minimax-m3` | `coreweave/fp4` | CoreWeave | 73% | 100% |
-| `openai/gpt-5.4-nano` | `azure` | Azure | 94% | 100% |
-| `qwen/qwen3.5-9b` | `together` | Together | 47% | 100% |
-| `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 70% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

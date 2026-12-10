@@ -85,30 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-10T21:00:50+00:00 UTC)
+## Current status (2026-12-10T21:15:58+00:00 UTC)
 
 474 models polled, 1399 inference endpoints:
-up 994, degraded 23, down 23, idle 359.
+up 985, degraded 32, down 23, idle 359.
 
 Currently down (23):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `io-net/fp4` | Io Net | 0% | 0% |
-| `bytedance/ui-tars-1.5-7b` | `parasail/bf16` | Parasail | 100% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 35% | 40% |
-| `deepseek/deepseek-v4-pro-0813` | `deepinfra/fp8/flex` | DeepInfra | 67% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 67% | 100% |
-| `gryphe/mythomax-l2-13b` | `parasail/fp16` | Parasail | 0% | 0% |
-| `meta-llama/llama-3.2-3b-instruct` | `parasail/bf16` | Parasail | 70% | 0% |
+| `amazon/ergo-1.0` | `io-net/fp4` | Io Net | 0% | n/a |
+| `bytedance/ui-tars-1.5-7b` | `parasail/bf16` | Parasail | n/a | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 31% | 33% |
+| `deepseek/deepseek-v4-pro-0813` | `deepinfra/fp8/flex` | DeepInfra | 50% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 76% | 100% |
+| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 47% | 0% |
+| `gryphe/mythomax-l2-13b` | `parasail/fp16` | Parasail | 0% | n/a |
+| `meta-llama/llama-3.2-3b-instruct` | `parasail/bf16` | Parasail | 33% | n/a |
 | `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 0% | 0% |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 0% | n/a |
 | `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `akashml/fp4` | AkashML | 42% | 100% |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 0% | 0% |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 37% | 100% |
 | `qwen/qwen3.8-27b` | `primeintellect/flex` | PrimeIntellect | 0% | n/a |
-| `qwen/qwen3.8-27b` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `thedrummer/cydonia-24b-v4.1` | `parasail/bf16` | Parasail | 73% | 0% |
+| `qwen/qwen3.8-27b` | `siliconflow/fp8` | SiliconFlow | 25% | 67% |
 | plus 8 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

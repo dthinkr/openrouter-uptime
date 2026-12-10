@@ -85,28 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-10T09:18:31+00:00 UTC)
+## Current status (2026-12-10T09:31:40+00:00 UTC)
 
 474 models polled, 1398 inference endpoints:
-up 1016, degraded 27, down 13, idle 342.
+up 1023, degraded 27, down 14, idle 334.
 
-Currently down (13):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 8% | n/a |
-| `deepseek/deepseek-v4.1-flash` | `reka` | Reka | 48% | 20% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-4-argon` | `google-vertex/global/priority` | Google | n/a | n/a |
-| `google/gemini-4-carbon` | `google-vertex/global` | Google | 20% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 20% | n/a |
+| `deepseek/deepseek-v4-pro` | `siliconflow/fp8` | SiliconFlow | 67% | 0% |
+| `deepseek/deepseek-v4-pro-0813` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 70% | 100% |
+| `google/gemini-4-carbon` | `google-vertex/global` | Google | 33% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 8% | n/a |
 | `meta/muse-ember` | `meta` | Meta | 10% | 20% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 73% | 100% |
+| `openai/gpt-6-sol` | `openai` | OpenAI | 80% | 0% |
 | `perplexity/sonar-deep-research` | `perplexity` | Perplexity | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | 100% |
-| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 50% | 80% |
-| `z-ai/glm-5.3` | `wafer/fp4` | Wafer | 46% | 0% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 47% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 37% | 0% |
+| `z-ai/glm-5.3` | `wafer/fp4` | Wafer | 41% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

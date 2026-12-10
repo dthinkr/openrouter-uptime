@@ -85,10 +85,10 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-10T04:31:03+00:00 UTC)
+## Current status (2026-12-10T04:47:45+00:00 UTC)
 
 474 models polled, 1398 inference endpoints:
-up 994, degraded 32, down 8, idle 364.
+up 987, degraded 30, down 8, idle 373.
 
 Currently down (8):
 
@@ -97,11 +97,11 @@ Currently down (8):
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
 | `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 10% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 29% | 0% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 50% | 100% |
-| `openai/gpt-chat-latest` | `openai` | OpenAI | 42% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 20% | 0% |
+| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 96% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `openai/gpt-chat-latest` | `openai` | OpenAI | 12% | 25% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,29 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-10T07:47:39+00:00 UTC)
+## Current status (2026-12-10T08:03:30+00:00 UTC)
 
-474 models polled, 1397 inference endpoints:
-up 997, degraded 24, down 14, idle 362.
+474 models polled, 1399 inference endpoints:
+up 1020, degraded 21, down 12, idle 346.
 
-Currently down (14):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 0% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 50% | 60% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `reka` | Reka | 60% | n/a |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-flash-image` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 57% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | 0% |
-| `meta/muse-ember` | `meta` | Meta | 63% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 57% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `meta/muse-ember` | `meta` | Meta | 57% | 100% |
 | `openai/gpt-6-sol` | `openai` | OpenAI | 3% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 25% | 50% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 97% | 100% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 90% | 40% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 29% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 22% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 50% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

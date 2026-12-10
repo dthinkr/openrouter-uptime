@@ -85,30 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-10T16:48:24+00:00 UTC)
+## Current status (2026-12-10T17:02:58+00:00 UTC)
 
-474 models polled, 1401 inference endpoints:
-up 1000, degraded 39, down 18, idle 344.
+474 models polled, 1400 inference endpoints:
+up 1005, degraded 32, down 18, idle 345.
 
 Currently down (18):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 43% | 80% |
-| `google/gemini-3-flash-preview` | `google-ai-studio/flex` | Google AI Studio | 53% | 20% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 33% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 57% | 0% |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 33% | n/a |
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 44% | 25% |
-| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4/us` | Sail Research | 53% | 60% |
+| `google/gemini-3-flash-preview` | `google-ai-studio/flex` | Google AI Studio | 47% | 80% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 33% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 43% | 0% |
+| `google/gemma-4-31b-it` | `modal` | Modal | 79% | 40% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | n/a |
+| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 58% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4/us` | Sail Research | 47% | 80% |
 | `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 0% | 0% |
-| `openai/gpt-6-luna` | `amazon-bedrock/global` | Amazon Bedrock | 53% | 100% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 3% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 67% | 50% |
-| `qwen/qwen3.8-27b` | `ionstream/fp8` | Ionstream | 63% | 0% |
+| `openai/gpt-6-sol` | `openai` | OpenAI | 10% | 0% |
+| `qwen/qwen3.8-27b` | `ionstream/fp8` | Ionstream | 17% | 0% |
 | `qwen/qwen3.8-27b` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 45% | 40% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 74% | 100% |
 | plus 3 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

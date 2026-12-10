@@ -85,25 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-10T13:31:19+00:00 UTC)
+## Current status (2026-12-10T13:46:55+00:00 UTC)
 
 474 models polled, 1401 inference endpoints:
-up 1012, degraded 38, down 10, idle 341.
+up 1000, degraded 30, down 11, idle 360.
 
-Currently down (10):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 43% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 24% | 75% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 13% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 46% | 0% |
-| `moonshotai/kimi-k2.7-code` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
+| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 60% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 17% | 100% |
+| `deepseek/deepseek-v4.1-flash` | `reka` | Reka | 33% | 20% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 28% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 37% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | 50% |
+| `minimax/minimax-m3.1-flash` | `inference-net/fp4/us` | InferenceNet | 0% | n/a |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 40% | 100% |
 | `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 0% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 100% | n/a |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

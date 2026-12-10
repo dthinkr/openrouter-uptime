@@ -85,27 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-10T14:47:34+00:00 UTC)
+## Current status (2026-12-10T15:01:43+00:00 UTC)
 
 474 models polled, 1401 inference endpoints:
-up 1011, degraded 48, down 12, idle 330.
+up 1004, degraded 39, down 21, idle 337.
 
-Currently down (12):
+Currently down (21):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 59% | 100% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 17% | 25% |
+| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 63% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 43% | 100% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
 | `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 17% | 100% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 29% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 31% | 100% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 29% | 50% |
+| `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 50% | 100% |
+| `google/gemma-4-31b-it` | `chutes/fp4` | Chutes | 50% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 25% | 0% |
+| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 27% | 0% |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 36% | 40% |
 | `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 82% | n/a |
-| `qwen/qwen3.5-9b` | `deepinfra/bf16` | DeepInfra | 0% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 43% | n/a |
+| `qwen/qwen3-vl-8b-instruct` | `parasail/bf16` | Parasail | 83% | 0% |
+| plus 6 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

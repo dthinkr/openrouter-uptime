@@ -85,26 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-10T13:02:09+00:00 UTC)
+## Current status (2026-12-10T13:16:44+00:00 UTC)
 
 474 models polled, 1400 inference endpoints:
-up 1016, degraded 39, down 11, idle 334.
+up 1020, degraded 43, down 11, idle 326.
 
 Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 42% | 100% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 72% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 37% | 20% |
 | `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 44% | 50% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 50% | 20% |
-| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 0% | 0% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 50% | 100% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 19% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 43% | n/a |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 80% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 0% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 60% | n/a |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 80% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

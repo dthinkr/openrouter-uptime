@@ -85,25 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-10T08:17:22+00:00 UTC)
+## Current status (2026-12-10T08:30:40+00:00 UTC)
 
 474 models polled, 1399 inference endpoints:
-up 1007, degraded 32, down 10, idle 350.
+up 1002, degraded 36, down 8, idle 353.
 
-Currently down (10):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 0% | 0% |
+| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 4% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
+| `google/gemini-4-argon` | `google-vertex/global/priority` | Google | 0% | 0% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 3% | 0% |
-| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 100% | n/a |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 71% | n/a |
+| `openai/gpt-6-sol` | `openai` | OpenAI | 37% | 100% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 60% | 100% |
 | `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 60% | 100% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 77% | 100% |
-| `z-ai/glm-5.2` | `deepinfra/fp4/flex` | DeepInfra | 50% | 20% |
+| `z-ai/glm-5.2` | `deepinfra/fp4/flex` | DeepInfra | 56% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

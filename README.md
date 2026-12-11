@@ -85,31 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-11T20:46:10+00:00 UTC)
+## Current status (2026-12-11T21:03:10+00:00 UTC)
 
 466 models polled, 1402 inference endpoints:
-up 977, degraded 30, down 17, idle 378.
+up 990, degraded 31, down 12, idle 369.
 
-Currently down (17):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 61% | 80% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 59% | 100% |
-| `moonshotai/kimi-k3` | `chutes/mxfp4` | Chutes | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `river` | River | 43% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `river` | River | 7% | 0% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 0% | n/a |
 | `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 0% | 0% |
 | `openai/gpt-5-nano` | `azure` | Azure | 0% | 0% |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.8-27b` | `chutes/fp8` | Chutes | 47% | 40% |
+| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | n/a | n/a |
+| `qwen/qwen3.8-27b` | `chutes/fp8` | Chutes | 40% | 80% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 0% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 50% | 0% |
-| plus 2 more | | | | |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 3% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 70% | 100% |
+| `z-ai/glm-5.3-flash` | `mistral/fp8` | Mistral | 43% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

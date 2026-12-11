@@ -85,28 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-11T01:47:08+00:00 UTC)
+## Current status (2026-12-11T02:01:40+00:00 UTC)
 
 474 models polled, 1405 inference endpoints:
-up 968, degraded 47, down 13, idle 377.
+up 981, degraded 39, down 6, idle 379.
 
-Currently down (13):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `inference-net/mxfp4/us` | InferenceNet | 89% | 100% |
-| `amazon/ergo-1.0` | `inference-net/mxfp4` | InferenceNet | 33% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 12% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us/spot` | Fireworks | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `kt` | KT | 29% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `primalabs/mxfp4` | PrimaLabs | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `wafer/mxfp4` | Wafer | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `inference-net/mxfp4` | InferenceNet | 44% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 0% | n/a |
-| `openai/gpt-6.2-sol` | `azure` | Azure | 43% | 60% |
-| `openai/gpt-6.2-sol` | `amazon-bedrock/global` | Amazon Bedrock | 17% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 21% | n/a |
+| `deepseek/deepseek-v4-pro-0813` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 67% | 50% |
+| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 7% | 0% |
+| `openai/gpt-6.2-sol` | `amazon-bedrock/global` | Amazon Bedrock | 30% | n/a |
+| `qwen/qwen4-max` | `alibaba/us-east-1` | Alibaba | 10% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 15% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

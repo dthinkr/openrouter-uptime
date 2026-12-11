@@ -85,24 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-11T02:48:08+00:00 UTC)
+## Current status (2026-12-11T03:02:17+00:00 UTC)
 
-474 models polled, 1406 inference endpoints:
-up 991, degraded 30, down 9, idle 376.
+474 models polled, 1407 inference endpoints:
+up 971, degraded 34, down 7, idle 395.
 
-Currently down (9):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `io-net/fp4` | Io Net | 67% | n/a |
 | `amazon/ergo-1.0` | `amazon-bedrock/us` | Amazon Bedrock | 57% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 23% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 14% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
 | `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `river` | River | 80% | 100% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 67% | 100% |
-| `z-ai/glm-4.5-air` | `siliconflow/fp8` | SiliconFlow | 40% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 40% | 100% |
+| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 40% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | n/a |
+| `qwen/qwen4-max` | `alibaba/us-east-1` | Alibaba | 50% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

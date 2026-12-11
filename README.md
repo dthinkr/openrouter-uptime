@@ -85,26 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-11T01:02:41+00:00 UTC)
+## Current status (2026-12-11T01:15:48+00:00 UTC)
 
-474 models polled, 1402 inference endpoints:
-up 977, degraded 29, down 11, idle 385.
+474 models polled, 1403 inference endpoints:
+up 962, degraded 34, down 19, idle 388.
 
-Currently down (11):
+Currently down (19):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 59% | 100% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 40% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/spot` | Fireworks | 23% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 18% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us/spot` | Fireworks | 24% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `river` | River | 8% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `together` | Together | 20% | 20% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 72% | 100% |
+| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 73% | 100% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 57% | n/a |
+| `google/gemma-4-26b-a4b-it` | `cloudflare` | Cloudflare | 63% | 0% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 29% | 25% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/spot` | Fireworks | 73% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 40% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us/spot` | Fireworks | 56% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `wafer/mxfp4` | Wafer | 90% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `river` | River | 64% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 67% | 40% |
+| `openai/gpt-6.2-sol` | `amazon-bedrock/global` | Amazon Bedrock | 29% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 17% | 100% |
+| plus 4 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

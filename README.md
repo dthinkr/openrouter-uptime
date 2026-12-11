@@ -85,23 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-11T00:16:59+00:00 UTC)
+## Current status (2026-12-11T00:32:58+00:00 UTC)
 
 474 models polled, 1405 inference endpoints:
-up 989, degraded 28, down 8, idle 380.
+up 994, degraded 34, down 12, idle 365.
 
-Currently down (8):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `cohere/command-r-08-2024` | `cohere` | Cohere | n/a | n/a |
 | `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 34% | 20% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `perplexity/sonar-reasoning-pro` | `perplexity` | Perplexity | 0% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 43% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/spot` | Fireworks | 80% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us/spot` | Fireworks | 73% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 73% | 0% |
 | `qwen/qwen3.6-35b-a3b` | `primeintellect/flex` | PrimeIntellect | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/spot/flex` | Fireworks | 48% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 71% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 80% | 100% |
+| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 45% | 50% |
+| `z-ai/glm-5.3-flash` | `fireworks/spot/flex` | Fireworks | 29% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

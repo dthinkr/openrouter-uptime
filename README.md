@@ -85,23 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-11T10:33:05+00:00 UTC)
+## Current status (2026-12-11T10:46:21+00:00 UTC)
 
 473 models polled, 1409 inference endpoints:
-up 990, degraded 28, down 8, idle 383.
+up 1003, degraded 35, down 5, idle 366.
 
-Currently down (8):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 43% | n/a |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 83% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 7% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 3% | 0% |
+| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 30% | 100% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `z-ai/glm-5.1` | `baidu/fp8` | Baidu | n/a | n/a |
-| `z-ai/glm-5.4` | `z-ai/fp8` | Z.AI | 30% | 100% |
+| `openai/gpt-6-sol` | `azure` | Azure | 80% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

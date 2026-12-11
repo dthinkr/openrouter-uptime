@@ -85,24 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-11T22:16:12+00:00 UTC)
+## Current status (2026-12-11T22:32:33+00:00 UTC)
 
 466 models polled, 1403 inference endpoints:
-up 989, degraded 34, down 9, idle 371.
+up 980, degraded 29, down 7, idle 387.
 
-Currently down (9):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 39% | 25% |
-| `deepseek/deepseek-v4-flash-0731` | `sail-research/fp4` | Sail Research | 20% | n/a |
-| `nvidia/nemotron-3.5-lightning` | `fireworks/spot` | Fireworks | 94% | 100% |
-| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 0% | n/a |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 75% | n/a |
-| `perplexity/sonar-deep-research` | `perplexity` | Perplexity | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `inference-net/mxfp4` | InferenceNet | 48% | 50% |
+| `moonshotai/kimi-k3.1-pro` | `inference-net/mxfp4/us` | InferenceNet | 44% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | 0% |
 | `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 0% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 67% | 100% |
+| `thinkingmachines/inkling` | `together/us` | Together | n/a | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 64% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 70% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

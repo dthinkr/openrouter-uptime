@@ -85,30 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-11T11:32:48+00:00 UTC)
+## Current status (2026-12-11T11:45:49+00:00 UTC)
 
 473 models polled, 1410 inference endpoints:
-up 1002, degraded 30, down 21, idle 357.
+up 984, degraded 32, down 21, idle 373.
 
 Currently down (21):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/priority` | DeepInfra | 93% | 100% |
-| `deepseek/deepseek-v4-pro` | `siliconflow/fp8` | SiliconFlow | 29% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | n/a |
-| `google/gemma-4-26b-a4b-it` | `darkbloom/int4` | Darkbloom | 47% | 0% |
-| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 47% | n/a |
+| `google/gemma-4-26b-a4b-it` | `darkbloom/int4` | Darkbloom | 0% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | 100% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl` | `darkbloom/nvfp4` | Darkbloom | 33% | n/a |
-| `openai/gpt-6-sol` | `azure` | Azure | 47% | 40% |
-| `openai/gpt-6.1-sol` | `azure` | Azure | 33% | 0% |
-| `openai/gpt-oss-20b` | `darkbloom/fp4` | Darkbloom | 47% | 0% |
-| `qwen/qwen3.5-35b-a3b` | `darkbloom/fp4` | Darkbloom | 31% | 0% |
-| `qwen/qwen3.5-9b` | `darkbloom/fp4` | Darkbloom | 37% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `darkbloom/fp4` | Darkbloom | 23% | 0% |
-| `qwen/qwen3.8-27b` | `darkbloom/fp4` | Darkbloom | 17% | 0% |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 43% | 0% |
+| `nvidia/nemotron-3.5-super-vl` | `darkbloom/nvfp4` | Darkbloom | 0% | n/a |
+| `openai/gpt-6-sol` | `azure` | Azure | 63% | 20% |
+| `openai/gpt-6.1-sol` | `azure` | Azure | 0% | 0% |
+| `openai/gpt-oss-20b` | `darkbloom/fp4` | Darkbloom | 13% | 0% |
+| `prism-ml/ternary-bonsai-2-27b` | `darkbloom/int4` | Darkbloom | 0% | n/a |
+| `prism-ml/ternary-bonsai-2-9b` | `darkbloom/int4` | Darkbloom | 0% | n/a |
+| `qwen/qwen3.5-35b-a3b` | `darkbloom/fp4` | Darkbloom | 0% | n/a |
+| `qwen/qwen3.5-9b` | `darkbloom/fp4` | Darkbloom | 0% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `darkbloom/fp4` | Darkbloom | 0% | 0% |
+| `qwen/qwen3.8-27b` | `darkbloom/fp4` | Darkbloom | 0% | 0% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 0% | 0% |
+| `tencent/hy4` | `deepinfra/fp8` | DeepInfra | 73% | 0% |
 | plus 6 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

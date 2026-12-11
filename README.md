@@ -85,29 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-11T00:48:00+00:00 UTC)
+## Current status (2026-12-11T01:02:41+00:00 UTC)
 
 474 models polled, 1402 inference endpoints:
-up 990, degraded 30, down 14, idle 368.
+up 977, degraded 29, down 11, idle 385.
 
-Currently down (14):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `io-net/fp4` | Io Net | 60% | n/a |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 50% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 30% | 80% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
-| `liquid/lfm-3-1.7b:free` | `liquid` | Liquid | 60% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/spot` | Fireworks | 23% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 32% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us/spot` | Fireworks | 19% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `doubleword/mxfp4` | Doubleword | 43% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `river` | River | 40% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `together` | Together | 33% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 25% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 59% | 100% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 40% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/spot` | Fireworks | 23% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 18% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us/spot` | Fireworks | 24% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `river` | River | 8% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `together` | Together | 20% | 20% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 0% | n/a |
 | `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 70% | 80% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 72% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

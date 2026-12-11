@@ -85,23 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-11T02:17:10+00:00 UTC)
+## Current status (2026-12-11T02:32:45+00:00 UTC)
 
 474 models polled, 1405 inference endpoints:
-up 975, degraded 38, down 8, idle 384.
+up 999, degraded 35, down 5, idle 366.
 
-Currently down (8):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-pro-0813` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 40% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `deepinfra/bf16` | DeepInfra | 83% | 100% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `qwen/qwen4-max` | `alibaba/us-east-1` | Alibaba | 43% | 100% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 14% | 20% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 4% | 20% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 30% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 0% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 33% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 24% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

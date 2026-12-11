@@ -85,25 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-11T11:02:57+00:00 UTC)
+## Current status (2026-12-11T11:15:40+00:00 UTC)
 
 473 models polled, 1410 inference endpoints:
-up 1009, degraded 31, down 11, idle 359.
+up 1013, degraded 34, down 13, idle 350.
 
-Currently down (11):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 100% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
-| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 47% | 20% |
+| `deepseek/deepseek-v4-pro` | `siliconflow/fp8` | SiliconFlow | 58% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
+| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 45% | 0% |
+| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 40% | 100% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-6-sol` | `azure` | Azure | 37% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/bf16` | DeepInfra | 67% | 40% |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 63% | 80% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 80% | 100% |
+| `nvidia/nemotron-3.5-super-vl` | `darkbloom/nvfp4` | Darkbloom | 70% | 0% |
+| `openai/gpt-6-sol` | `azure` | Azure | 17% | 0% |
+| `qwen/qwen3.6-35b-a3b` | `darkbloom/fp4` | Darkbloom | 73% | 0% |
+| `qwen/qwen3.8-27b` | `darkbloom/fp4` | Darkbloom | 67% | 0% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/bf16` | DeepInfra | 70% | 100% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 57% | 60% |
 | `z-ai/glm-5.1` | `baidu/fp8` | Baidu | n/a | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

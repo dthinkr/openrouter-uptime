@@ -85,28 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-11T10:16:04+00:00 UTC)
+## Current status (2026-12-11T10:33:05+00:00 UTC)
 
 473 models polled, 1409 inference endpoints:
-up 981, degraded 27, down 13, idle 388.
+up 990, degraded 28, down 8, idle 383.
 
-Currently down (13):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 25% | 50% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 20% | 25% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
-| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 70% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 43% | n/a |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 83% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 7% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 3% | 0% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 82% | n/a |
-| `qwen/qwen4-35b-a3b` | `alibaba` | Alibaba | 80% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 40% | 100% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 63% | 100% |
-| `z-ai/glm-5.4` | `baidu` | Baidu | 0% | n/a |
-| `z-ai/glm-5.4` | `z-ai/fp8` | Z.AI | 3% | 0% |
+| `z-ai/glm-5.1` | `baidu/fp8` | Baidu | n/a | n/a |
+| `z-ai/glm-5.4` | `z-ai/fp8` | Z.AI | 30% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

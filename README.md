@@ -85,27 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-11T22:03:34+00:00 UTC)
+## Current status (2026-12-11T22:16:12+00:00 UTC)
 
-466 models polled, 1402 inference endpoints:
-up 980, degraded 30, down 12, idle 380.
+466 models polled, 1403 inference endpoints:
+up 989, degraded 34, down 9, idle 371.
 
-Currently down (12):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 46% | 60% |
-| `deepseek/deepseek-v4-flash-0731` | `sail-research/fp4` | Sail Research | 69% | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 47% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `nvidia/nemotron-3.5-lightning` | `fireworks/spot` | Fireworks | 95% | 100% |
-| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 75% | n/a |
-| `openai/gpt-5-nano` | `azure` | Azure | 60% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 39% | 25% |
+| `deepseek/deepseek-v4-flash-0731` | `sail-research/fp4` | Sail Research | 20% | n/a |
+| `nvidia/nemotron-3.5-lightning` | `fireworks/spot` | Fireworks | 94% | 100% |
+| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 0% | n/a |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 75% | n/a |
 | `perplexity/sonar-deep-research` | `perplexity` | Perplexity | 0% | n/a |
 | `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 0% | 0% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 33% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 8% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 67% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

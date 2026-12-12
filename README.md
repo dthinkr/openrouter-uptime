@@ -85,23 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T09:16:48+00:00 UTC)
+## Current status (2026-12-12T09:33:36+00:00 UTC)
 
 466 models polled, 1404 inference endpoints:
-up 989, degraded 21, down 8, idle 386.
+up 991, degraded 23, down 14, idle 376.
 
-Currently down (8):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | 25% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 18% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 0% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 69% | n/a |
 | `openai/gpt-5-nano` | `azure` | Azure | 0% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 97% | 80% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 19% | 20% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 23% | 0% |
+| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 90% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 83% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 32% | 50% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 37% | 100% |
+| `z-ai/glm-5.3-flash` | `fireworks/us/spot` | Fireworks | 43% | 0% |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 33% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 48% | 20% |
+| `z-ai/glm-5.4` | `primeintellect` | PrimeIntellect | 40% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

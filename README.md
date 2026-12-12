@@ -85,10 +85,10 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T03:48:28+00:00 UTC)
+## Current status (2026-12-12T04:01:51+00:00 UTC)
 
 466 models polled, 1405 inference endpoints:
-up 987, degraded 29, down 5, idle 384.
+up 993, degraded 31, down 5, idle 376.
 
 Currently down (5):
 
@@ -96,9 +96,9 @@ Currently down (5):
 |---|---|---|---|---|
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 | `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 0% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | 50% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 0% | n/a |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 64% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

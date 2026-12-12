@@ -85,24 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T02:32:57+00:00 UTC)
+## Current status (2026-12-12T02:46:22+00:00 UTC)
 
 466 models polled, 1405 inference endpoints:
-up 993, degraded 15, down 9, idle 388.
+up 994, degraded 19, down 7, idle 385.
 
-Currently down (9):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 55% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 55% | 67% |
-| `google/gemini-4-carbon` | `google-vertex/global` | Google | 37% | 40% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 42% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 0% | n/a |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
-| `z-ai/glm-5.4` | `primeintellect` | PrimeIntellect | n/a | n/a |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `z-ai/glm-5.4` | `primeintellect` | PrimeIntellect | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

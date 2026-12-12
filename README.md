@@ -85,25 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T03:16:20+00:00 UTC)
+## Current status (2026-12-12T03:31:24+00:00 UTC)
 
 466 models polled, 1404 inference endpoints:
-up 975, degraded 26, down 10, idle 393.
+up 971, degraded 26, down 11, idle 396.
 
-Currently down (10):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 48% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 17% | 33% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 31% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 50% | n/a |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
 | `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 100% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 75% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 33% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 37% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 10% | 60% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | n/a |
 | `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 0% | n/a |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
 | `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 0% | n/a |
-| `z-ai/glm-5.4` | `primeintellect` | PrimeIntellect | 5% | 0% |
+| `z-ai/glm-5.4` | `primeintellect` | PrimeIntellect | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,21 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T20:46:03+00:00 UTC)
+## Current status (2026-12-12T21:02:44+00:00 UTC)
 
 466 models polled, 1403 inference endpoints:
-up 981, degraded 24, down 6, idle 392.
+up 983, degraded 21, down 7, idle 392.
 
-Currently down (6):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
-| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 60% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 57% | 50% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 67% | 40% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
+| `nvidia/nemotron-3.5-lightning` | `fireworks/spot` | Fireworks | 79% | n/a |
+| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 0% | n/a |
+| `openai/gpt-6.2-sol` | `amazon-bedrock/global` | Amazon Bedrock | 0% | n/a |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 71% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 80% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

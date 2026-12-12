@@ -85,24 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T05:31:25+00:00 UTC)
+## Current status (2026-12-12T05:45:44+00:00 UTC)
 
 466 models polled, 1404 inference endpoints:
-up 985, degraded 23, down 9, idle 387.
+up 1001, degraded 20, down 8, idle 375.
 
-Currently down (9):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `google/gemini-3.1-flash-lite-image` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 40% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us/spot` | Fireworks | 59% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `primalabs/mxfp4` | PrimaLabs | 25% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 44% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us/spot` | Fireworks | 11% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `primalabs/mxfp4` | PrimaLabs | 0% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 70% | 20% |
+| `thedrummer/cydonia-24b-v4.1` | `parasail/bf16` | Parasail | 0% | 0% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
-| `z-ai/glm-5.3` | `baseten/fp4/us` | BaseTen | 71% | n/a |
-| `z-ai/glm-5.4` | `primeintellect` | PrimeIntellect | 42% | n/a |
+| `z-ai/glm-5.3` | `baseten/fp4/us` | BaseTen | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

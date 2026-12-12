@@ -85,26 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T08:31:24+00:00 UTC)
+## Current status (2026-12-12T08:46:00+00:00 UTC)
 
 466 models polled, 1404 inference endpoints:
-up 990, degraded 25, down 11, idle 378.
+up 991, degraded 26, down 12, idle 375.
 
-Currently down (11):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 42% | 40% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us/spot` | Fireworks | 40% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 0% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 41% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `inference-net/mxfp4` | InferenceNet | 60% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `inference-net/mxfp4/us` | InferenceNet | 38% | 100% |
 | `openai/gpt-5-nano` | `azure` | Azure | 0% | 0% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 38% | n/a |
 | `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3.8-27b` | `deepinfra/fp8` | DeepInfra | 21% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 17% | 25% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 40% | 60% |
+| `qwen/qwen3.8-27b` | `deepinfra/fp8` | DeepInfra | 30% | 100% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 8% | 25% |
+| `z-ai/glm-5.4` | `primeintellect` | PrimeIntellect | 53% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

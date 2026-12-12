@@ -85,27 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T08:46:00+00:00 UTC)
+## Current status (2026-12-12T09:03:22+00:00 UTC)
 
 466 models polled, 1404 inference endpoints:
-up 991, degraded 26, down 12, idle 375.
+up 983, degraded 20, down 8, idle 393.
 
-Currently down (12):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 41% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `inference-net/mxfp4` | InferenceNet | 60% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `inference-net/mxfp4/us` | InferenceNet | 38% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 67% | n/a |
+| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 64% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `inference-net/mxfp4/us` | InferenceNet | 44% | n/a |
 | `openai/gpt-5-nano` | `azure` | Azure | 0% | 0% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 38% | n/a |
-| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3.8-27b` | `deepinfra/fp8` | DeepInfra | 30% | 100% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 8% | 25% |
-| `z-ai/glm-5.4` | `primeintellect` | PrimeIntellect | 53% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 12% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 37% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

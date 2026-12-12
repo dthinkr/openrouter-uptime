@@ -85,22 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T01:03:27+00:00 UTC)
+## Current status (2026-12-12T01:18:20+00:00 UTC)
 
 466 models polled, 1405 inference endpoints:
-up 984, degraded 23, down 7, idle 391.
+up 967, degraded 31, down 8, idle 399.
 
-Currently down (7):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 100% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
 | `openai/gpt-5-nano` | `azure` | Azure | 0% | 0% |
-| `openai/gpt-6-astra` | `azure` | Azure | 37% | 100% |
-| `qwen/qwen3.8-flash` | `alibaba/us-east-1` | Alibaba | 25% | 100% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 0% | n/a |
-| `tencent/hy4` | `deepinfra/fp8` | DeepInfra | 43% | 100% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/bf16` | DeepInfra | 10% | 60% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 0% | 0% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `z-ai/glm-5.3` | `sambanova` | SambaNova | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

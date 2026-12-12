@@ -85,21 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T05:15:46+00:00 UTC)
+## Current status (2026-12-12T05:31:25+00:00 UTC)
 
 466 models polled, 1404 inference endpoints:
-up 986, degraded 28, down 6, idle 384.
+up 985, degraded 23, down 9, idle 387.
 
-Currently down (6):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `google/gemini-3.1-flash-lite-image` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 15% | n/a |
-| `google/gemini-4-argon` | `google-ai-studio` | Google AI Studio | 73% | 80% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
-| `openai/gpt-5.4` | `azure` | Azure | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 40% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us/spot` | Fireworks | 59% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `primalabs/mxfp4` | PrimaLabs | 25% | n/a |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
+| `z-ai/glm-5.3` | `baseten/fp4/us` | BaseTen | 71% | n/a |
+| `z-ai/glm-5.4` | `primeintellect` | PrimeIntellect | 42% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

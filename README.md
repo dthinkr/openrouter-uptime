@@ -85,23 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T17:31:50+00:00 UTC)
+## Current status (2026-12-12T17:46:20+00:00 UTC)
 
 466 models polled, 1403 inference endpoints:
-up 991, degraded 31, down 8, idle 373.
+up 987, degraded 25, down 9, idle 382.
 
-Currently down (8):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 23% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 31% | 100% |
-| `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 70% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `openai/gpt-5.4` | `azure` | Azure | 40% | 33% |
+| `deepseek/deepseek-v4.1-flash-1017` | `featherless/fp8` | Featherless | 0% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 22% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 46% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
+| `openai/gpt-5-nano` | `azure` | Azure | 53% | 40% |
+| `openai/gpt-5.4` | `azure` | Azure | 40% | n/a |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
 | `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 82% | n/a |
+| `x-ai/grok-4.7` | `google-vertex/global` | Google | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

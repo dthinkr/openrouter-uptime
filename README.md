@@ -85,16 +85,12 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T22:48:15+00:00 UTC)
+## Current status (2026-12-12T23:02:33+00:00 UTC)
 
 466 models polled, 1403 inference endpoints:
-up 983, degraded 20, down 1, idle 399.
+up 970, degraded 25, down 0, idle 408.
 
-Currently down (1):
-
-| model | endpoint | provider | 30m uptime | 5m uptime |
-|---|---|---|---|---|
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
+No endpoints are fully down.
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

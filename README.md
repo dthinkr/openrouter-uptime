@@ -85,20 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T17:15:42+00:00 UTC)
+## Current status (2026-12-12T17:31:50+00:00 UTC)
 
 466 models polled, 1403 inference endpoints:
-up 1006, degraded 21, down 5, idle 371.
+up 991, degraded 31, down 8, idle 373.
 
-Currently down (5):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 33% | 0% |
-| `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 80% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 23% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 31% | 100% |
+| `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 70% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `openai/gpt-5.4` | `azure` | Azure | 40% | 33% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 85% | 50% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 82% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

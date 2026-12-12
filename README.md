@@ -85,20 +85,18 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T16:45:57+00:00 UTC)
+## Current status (2026-12-12T17:02:34+00:00 UTC)
 
 466 models polled, 1403 inference endpoints:
-up 978, degraded 32, down 8, idle 385.
+up 998, degraded 29, down 6, idle 370.
 
-Currently down (8):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 40% | 100% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 29% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 48% | 25% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 39% | 100% |
-| `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 77% | 60% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 22% | n/a |
+| `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 80% | 100% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 33% | 33% |
 | `minimax/minimax-m3` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
 | `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | n/a | n/a |

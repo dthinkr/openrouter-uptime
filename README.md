@@ -85,23 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T13:16:30+00:00 UTC)
+## Current status (2026-12-12T13:32:40+00:00 UTC)
 
-466 models polled, 1404 inference endpoints:
-up 973, degraded 30, down 8, idle 393.
+466 models polled, 1403 inference endpoints:
+up 984, degraded 27, down 9, idle 383.
 
-Currently down (8):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-pro` | `siliconflow/fp8` | SiliconFlow | 100% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 24% | 100% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 56% | n/a |
-| `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 53% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 17% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `primalabs/mxfp4` | PrimaLabs | 38% | 0% |
-| `openai/gpt-5-nano` | `azure` | Azure | 47% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 52% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 45% | 67% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
+| `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 77% | 100% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 8% | 100% |
+| `openai/gpt-5-nano` | `azure` | Azure | 0% | 0% |
+| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen3.6-27b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,22 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T12:02:56+00:00 UTC)
+## Current status (2026-12-12T12:17:30+00:00 UTC)
 
 466 models polled, 1404 inference endpoints:
-up 980, degraded 27, down 7, idle 390.
+up 983, degraded 26, down 9, idle 386.
 
-Currently down (7):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 38% | 0% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 50% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `primalabs/mxfp4` | PrimaLabs | 19% | 0% |
-| `openai/gpt-6.1-sol` | `openai/flex` | OpenAI | 67% | 100% |
-| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 88% | 100% |
-| `openai/gpt-oss-20b` | `parasail/fp4` | Parasail | 53% | 0% |
-| `qwen/qwen3.6-27b` | `deepinfra/fp8/priority` | DeepInfra | 25% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
+| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 33% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `primalabs/mxfp4` | PrimaLabs | 18% | 100% |
+| `qwen/qwen3.6-27b` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen3.6-27b` | `deepinfra/fp8/priority` | DeepInfra | 33% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

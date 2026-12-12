@@ -85,23 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T16:01:39+00:00 UTC)
+## Current status (2026-12-12T16:17:03+00:00 UTC)
 
 466 models polled, 1403 inference endpoints:
-up 972, degraded 30, down 10, idle 391.
+up 988, degraded 27, down 15, idle 373.
 
-Currently down (10):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `amazon/ergo-1.0:tee` | `chutes/mxfp4` | Chutes | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 10% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 22% | 100% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | 0% |
-| `openai/gpt-5-nano` | `azure` | Azure | 50% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 53% | 60% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 30% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 25% | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
+| `openai/gpt-5-nano` | `azure` | Azure | 83% | 100% |
 | `openai/gpt-5.4` | `openai` | OpenAI | 93% | 100% |
 | `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
 | `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 50% | 0% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 87% | 100% |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 33% | 100% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
 | `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 

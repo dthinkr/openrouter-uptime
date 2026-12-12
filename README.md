@@ -85,21 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T12:31:43+00:00 UTC)
+## Current status (2026-12-12T12:47:02+00:00 UTC)
 
 466 models polled, 1404 inference endpoints:
-up 989, degraded 26, down 6, idle 383.
+up 988, degraded 34, down 6, idle 376.
 
 Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 38% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
-| `qwen/qwen3.6-27b` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.6-27b` | `deepinfra/fp8` | DeepInfra | 40% | n/a |
-| `qwen/qwen3.6-27b` | `deepinfra/fp8/priority` | DeepInfra | 67% | n/a |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 55% | n/a |
+| `qwen/qwen3.6-27b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `z-ai/glm-5.2` | `deepinfra/fp4/flex` | DeepInfra | 48% | n/a |
+| `z-ai/glm-5.2` | `deepinfra/fp4/priority` | DeepInfra | 58% | n/a |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

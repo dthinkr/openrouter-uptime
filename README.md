@@ -85,25 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T07:02:00+00:00 UTC)
+## Current status (2026-12-12T07:17:46+00:00 UTC)
 
 466 models polled, 1404 inference endpoints:
-up 974, degraded 18, down 10, idle 402.
+up 974, degraded 24, down 7, idle 399.
 
-Currently down (10):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/priority` | DeepInfra | 90% | 100% |
-| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 43% | 100% |
 | `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 77% | 100% |
-| `openai/gpt-6.1-sol` | `openai/flex` | OpenAI | 63% | 100% |
-| `qwen/qwen4-35b-a3b` | `chutes/fp4` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 28% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 17% | 40% |
-| `z-ai/glm-5.4` | `primeintellect` | PrimeIntellect | 75% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 36% | 50% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 41% | 80% |
+| `openai/gpt-6.1-sol` | `openai/flex` | OpenAI | 23% | 20% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 8% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 43% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

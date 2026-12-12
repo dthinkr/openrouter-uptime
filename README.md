@@ -85,23 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T22:16:35+00:00 UTC)
+## Current status (2026-12-12T22:31:52+00:00 UTC)
 
 466 models polled, 1403 inference endpoints:
-up 977, degraded 22, down 8, idle 396.
+up 982, degraded 19, down 5, idle 397.
 
-Currently down (8):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `wafer/us` | Wafer | 60% | 100% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 40% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 67% | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 44% | 100% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 77% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 44% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 38% | 100% |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
+| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 86% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

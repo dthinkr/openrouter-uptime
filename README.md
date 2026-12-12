@@ -85,24 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T16:30:43+00:00 UTC)
+## Current status (2026-12-12T16:45:57+00:00 UTC)
 
 466 models polled, 1403 inference endpoints:
-up 990, degraded 26, down 11, idle 376.
+up 978, degraded 32, down 8, idle 385.
 
-Currently down (11):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 70% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 58% | 0% |
-| `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 73% | 80% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 100% | n/a |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.5-plus-02-15` | `alibaba` | Alibaba | 67% | n/a |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 29% | 0% |
+| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 40% | 100% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 29% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 48% | 25% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 39% | 100% |
+| `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 77% | 60% |
+| `minimax/minimax-m3` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
 | `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | n/a | n/a |
 

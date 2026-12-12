@@ -85,24 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T10:30:37+00:00 UTC)
+## Current status (2026-12-12T10:47:31+00:00 UTC)
 
 466 models polled, 1404 inference endpoints:
-up 987, degraded 23, down 9, idle 385.
+up 995, degraded 16, down 12, idle 381.
 
-Currently down (9):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 41% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
-| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 61% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
+| `moonshotai/kimi-k3.1-pro` | `primalabs/mxfp4` | PrimaLabs | 58% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 63% | 60% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
 | `qwen/qwen3.6-27b` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `chutes/fp4` | Chutes | 48% | 100% |
+| `qwen/qwen3.6-27b` | `deepinfra/fp8/priority` | DeepInfra | 40% | n/a |
+| `qwen/qwen3.8-flash` | `alibaba/us-east-1` | Alibaba | 76% | 100% |
 | `thinkingmachines/inkling` | `together/us` | Together | n/a | n/a |
 | `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 92% | 100% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 37% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 53% | 80% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 9% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 50% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

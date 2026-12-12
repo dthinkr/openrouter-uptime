@@ -85,20 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T22:01:17+00:00 UTC)
+## Current status (2026-12-12T22:16:35+00:00 UTC)
 
 466 models polled, 1403 inference endpoints:
-up 993, degraded 24, down 5, idle 381.
+up 977, degraded 22, down 8, idle 396.
 
-Currently down (5):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
-| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 0% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 100% | n/a |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | 40% |
+| `deepseek/deepseek-v4-flash-0731` | `wafer/us` | Wafer | 60% | 100% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 40% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 67% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 44% | 100% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 77% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 44% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

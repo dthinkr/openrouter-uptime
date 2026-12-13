@@ -85,27 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-13T08:02:06+00:00 UTC)
+## Current status (2026-12-13T08:15:58+00:00 UTC)
 
 466 models polled, 1404 inference endpoints:
-up 967, degraded 27, down 12, idle 398.
+up 972, degraded 28, down 12, idle 392.
 
 Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-pro-0813` | `deepinfra/fp8/priority` | DeepInfra | 33% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 71% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | 67% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 43% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us/spot` | Fireworks | 69% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `akashml/fp4` | AkashML | 90% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 20% | 75% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | 50% |
+| `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | 47% | 80% |
+| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 29% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us/spot` | Fireworks | 58% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `akashml/fp4` | AkashML | 93% | 100% |
 | `moonshotai/kimi-k3.1-pro` | `inferact-vllm` | Inferact vLLM | 17% | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 58% | 100% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 3% | 20% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 100% | 100% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 20% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 64% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 7% | 0% |
+| `z-ai/glm-5.3` | `fireworks/fast` | Fireworks | 92% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

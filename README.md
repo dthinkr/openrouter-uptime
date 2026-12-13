@@ -85,22 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-13T14:30:55+00:00 UTC)
+## Current status (2026-12-13T14:45:44+00:00 UTC)
 
 466 models polled, 1405 inference endpoints:
-up 1012, degraded 17, down 7, idle 369.
+up 984, degraded 21, down 5, idle 395.
 
-Currently down (7):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 50% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 57% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 0% | n/a |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 33% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 25% | 0% |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 83% | 100% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

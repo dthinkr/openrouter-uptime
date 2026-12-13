@@ -85,23 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-13T11:30:39+00:00 UTC)
+## Current status (2026-12-13T11:47:24+00:00 UTC)
 
-466 models polled, 1405 inference endpoints:
-up 978, degraded 35, down 8, idle 384.
+466 models polled, 1404 inference endpoints:
+up 976, degraded 27, down 6, idle 395.
 
-Currently down (8):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 33% | n/a |
+| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 0% | n/a |
 | `moonshotai/kimi-k3.1-pro` | `akashml/fp4` | AkashML | 0% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | n/a | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 67% | 33% |
-| `z-ai/glm-5.2` | `deepinfra/fp4/flex` | DeepInfra | 60% | 100% |
-| `z-ai/glm-5.2` | `deepinfra/fp4/priority` | DeepInfra | 55% | n/a |
-| `z-ai/glm-5.3-flash` | `friendli/zdr` | Friendli | 21% | 0% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 62% | n/a |
+| `z-ai/glm-5.3-flash` | `friendli/zdr` | Friendli | 48% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,20 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-13T05:17:22+00:00 UTC)
+## Current status (2026-12-13T05:31:09+00:00 UTC)
 
-466 models polled, 1403 inference endpoints:
-up 958, degraded 24, down 5, idle 416.
+466 models polled, 1404 inference endpoints:
+up 969, degraded 21, down 10, idle 404.
 
-Currently down (5):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 67% | 100% |
+| `cohere/command-r-08-2024` | `cohere` | Cohere | 0% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 71% | n/a |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 9% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `qwen/qwen3.8-flash` | `alibaba/us-east-1` | Alibaba | 77% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 57% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `meta/muse-spark-1.2-contributor` | `meta` | Meta | 50% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 88% | 60% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 25% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

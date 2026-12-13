@@ -85,25 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-13T03:33:03+00:00 UTC)
+## Current status (2026-12-13T03:47:20+00:00 UTC)
 
 466 models polled, 1403 inference endpoints:
-up 970, degraded 27, down 10, idle 396.
+up 970, degraded 31, down 10, idle 392.
 
 Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 50% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 71% | 100% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 3% | 0% |
+| `deepseek/deepseek-v4-pro` | `siliconflow/fp8` | SiliconFlow | 81% | 100% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | 0% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
-| `meta/muse-spark-1.2` | `meta` | Meta | 50% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 71% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `akashml/fp4` | AkashML | 33% | 33% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 33% | 0% |
-| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 0% | n/a |
+| `meta/muse-spark-1.2` | `meta` | Meta | 0% | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 56% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `akashml/fp4` | AkashML | 60% | 100% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | n/a | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 33% | n/a |
+| `qwen/qwen3.8-27b` | `streamlake` | StreamLake | 50% | 0% |
+| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 33% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

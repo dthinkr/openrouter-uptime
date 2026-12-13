@@ -85,21 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-13T00:16:32+00:00 UTC)
+## Current status (2026-12-13T00:33:36+00:00 UTC)
 
 466 models polled, 1403 inference endpoints:
-up 994, degraded 32, down 6, idle 371.
+up 999, degraded 25, down 8, idle 371.
 
-Currently down (6):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `cohere/command-r-08-2024` | `cohere` | Cohere | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `alibaba/us-east-1` | Alibaba | 0% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 48% | 100% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
-| `mistralai/mistral-large-2512` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 73% | 60% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 56% | n/a |
-| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 75% | 67% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `x-ai/grok-4.6` | `xai` | xAI | 27% | 100% |
+| `mistralai/mistral-large-2512` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 73% | 100% |
+| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 50% | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `x-ai/grok-4.6` | `xai` | xAI | 40% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

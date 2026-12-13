@@ -85,21 +85,19 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-13T06:02:21+00:00 UTC)
+## Current status (2026-12-13T06:18:03+00:00 UTC)
 
 466 models polled, 1404 inference endpoints:
-up 956, degraded 17, down 6, idle 425.
+up 948, degraded 24, down 4, idle 428.
 
-Currently down (6):
+Currently down (4):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `meta/muse-spark-1.2-contributor` | `meta` | Meta | 32% | 20% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
-| `openai/gpt-oss-120b` | `siliconflow/fp8` | SiliconFlow | 67% | 100% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 50% | 50% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | n/a | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 67% | 100% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 87% | 100% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

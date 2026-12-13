@@ -85,22 +85,19 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-13T05:31:09+00:00 UTC)
+## Current status (2026-12-13T05:47:50+00:00 UTC)
 
 466 models polled, 1404 inference endpoints:
-up 969, degraded 21, down 10, idle 404.
+up 950, degraded 18, down 7, idle 429.
 
-Currently down (10):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `cohere/command-r-08-2024` | `cohere` | Cohere | 0% | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 71% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 57% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `meta/muse-spark-1.2-contributor` | `meta` | Meta | 50% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 88% | 60% |
+| `meta/muse-spark-1.2-contributor` | `meta` | Meta | 20% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 75% | n/a |
+| `openai/gpt-oss-120b` | `siliconflow/fp8` | SiliconFlow | 33% | 50% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 67% | n/a |
 | `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 25% | n/a |
 | `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |

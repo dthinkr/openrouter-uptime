@@ -85,21 +85,19 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-13T04:30:58+00:00 UTC)
+## Current status (2026-12-13T04:47:21+00:00 UTC)
 
 466 models polled, 1403 inference endpoints:
-up 961, degraded 23, down 6, idle 413.
+up 964, degraded 19, down 4, idle 416.
 
-Currently down (6):
+Currently down (4):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
-| `mistralai/mistral-large-2512` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 74% | 100% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 71% | 50% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 60% | n/a |
-| `z-ai/glm-5.3` | `wafer/us` | Wafer | 70% | 100% |
-| `z-ai/glm-5.3` | `wafer/fp4` | Wafer | 57% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 62% | n/a |
+| `z-ai/glm-5.3` | `wafer/us` | Wafer | 80% | 100% |
+| `z-ai/glm-5.3` | `wafer/fp4` | Wafer | 14% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,20 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-13T00:02:57+00:00 UTC)
+## Current status (2026-12-13T00:16:32+00:00 UTC)
 
 466 models polled, 1403 inference endpoints:
-up 977, degraded 18, down 5, idle 403.
+up 994, degraded 32, down 6, idle 371.
 
-Currently down (5):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
+| `mistralai/mistral-large-2512` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 73% | 60% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 56% | n/a |
+| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 75% | 67% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `x-ai/grok-4.6` | `xai/zdr` | xAI | 43% | 80% |
-| `x-ai/grok-4.6` | `xai` | xAI | 9% | n/a |
+| `x-ai/grok-4.6` | `xai` | xAI | 27% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

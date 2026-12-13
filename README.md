@@ -85,24 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-13T17:17:17+00:00 UTC)
+## Current status (2026-12-13T17:31:34+00:00 UTC)
 
 466 models polled, 1407 inference endpoints:
-up 994, degraded 23, down 9, idle 381.
+up 1007, degraded 19, down 9, idle 372.
 
 Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 65% | 60% |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 40% | 67% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 10% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `wafer/mxfp4` | Wafer | 50% | n/a |
-| `openai/gpt-6.1-sol` | `openai/flex` | OpenAI | 63% | 0% |
-| `openai/gpt-oss-120b` | `deepinfra/bf16` | DeepInfra | 93% | 100% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 67% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 22% | 100% |
+| `openai/gpt-6.1-sol` | `openai/flex` | OpenAI | 13% | 0% |
+| `qwen/qwen3.6-35b-a3b` | `ambient/fp8` | Ambient | 89% | 100% |
+| `qwen/qwen3.8-flash` | `alibaba/us-east-1` | Alibaba | 38% | 100% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 86% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 30% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 57% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

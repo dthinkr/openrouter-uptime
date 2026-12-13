@@ -85,17 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-13T12:02:30+00:00 UTC)
+## Current status (2026-12-13T12:17:22+00:00 UTC)
 
 466 models polled, 1404 inference endpoints:
-up 984, degraded 26, down 2, idle 392.
+up 995, degraded 19, down 6, idle 384.
 
-Currently down (2):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 75% | 100% |
+| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 40% | n/a |
 | `moonshotai/kimi-k3.1-pro` | `akashml/fp4` | AkashML | 0% | 0% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 82% | n/a |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 43% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

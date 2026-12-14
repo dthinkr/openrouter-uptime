@@ -85,28 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-14T21:47:42+00:00 UTC)
+## Current status (2026-12-14T22:02:22+00:00 UTC)
 
 469 models polled, 1416 inference endpoints:
-up 1009, degraded 26, down 13, idle 368.
+up 997, degraded 33, down 14, idle 372.
 
-Currently down (13):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 75% | 75% |
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 33% | n/a |
-| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 40% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 47% | 40% |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 40% | 25% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 29% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 67% | 100% |
-| `qwen/qwen3-32b` | `siliconflow/fp8` | SiliconFlow | 55% | n/a |
-| `qwen/qwen3.8-max-0902` | `alibaba/us-east-1` | Alibaba | 82% | n/a |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 14% | 100% |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 3% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/ultrafast` | Fireworks | 0% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 17% | 100% |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 31% | 0% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 4% | 25% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 67% | n/a |
+| `meta/muse-glimmer-30b` | `modelrun/bf16` | ModelRun | 87% | 100% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `qwen/qwen3.8-max-0902` | `alibaba/us-east-1` | Alibaba | 57% | n/a |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 19% | 20% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 3% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

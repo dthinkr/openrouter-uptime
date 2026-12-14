@@ -85,29 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-14T21:32:26+00:00 UTC)
+## Current status (2026-12-14T21:47:42+00:00 UTC)
 
-469 models polled, 1415 inference endpoints:
-up 1007, degraded 26, down 15, idle 367.
+469 models polled, 1416 inference endpoints:
+up 1009, degraded 26, down 13, idle 368.
 
-Currently down (15):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 67% | 80% |
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `tenstorrent/fp8` | Tenstorrent | 80% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 33% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 53% | 20% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 69% | n/a |
-| `qwen/qwen3-32b` | `tenstorrent/fp8` | Tenstorrent | 70% | 100% |
-| `qwen/qwen3.8-27b` | `tenstorrent/fp8` | Tenstorrent | 71% | 100% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 0% | 0% |
-| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 83% | 100% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 13% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 33% | n/a |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 40% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 47% | 40% |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 40% | 25% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 29% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 67% | 100% |
+| `qwen/qwen3-32b` | `siliconflow/fp8` | SiliconFlow | 55% | n/a |
+| `qwen/qwen3.8-max-0902` | `alibaba/us-east-1` | Alibaba | 82% | n/a |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 14% | 100% |
 | `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 3% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

@@ -85,30 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-14T06:31:55+00:00 UTC)
+## Current status (2026-12-14T06:46:41+00:00 UTC)
 
 466 models polled, 1406 inference endpoints:
-up 995, degraded 26, down 15, idle 370.
+up 997, degraded 31, down 7, idle 371.
 
-Currently down (15):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 25% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 38% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `meta/muse-ember` | `meta` | Meta | 23% | 100% |
-| `meta/muse-ember-1.1:free` | `meta` | Meta | 23% | 100% |
-| `meta/muse-spark-1.1` | `meta` | Meta | 0% | n/a |
-| `meta/muse-spark-1.2` | `meta` | Meta | 20% | 100% |
-| `meta/muse-spark-1.2-contributor` | `meta` | Meta | 27% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 62% | 60% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 | `meta/muse-spark-1.3` | `meta` | Meta | 0% | n/a |
-| `meta/muse-spark-1.3-contributor` | `meta` | Meta | 27% | 100% |
-| `moonshotai/kimi-k3` | `alibaba` | Alibaba | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | n/a | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 37% | 20% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 53% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

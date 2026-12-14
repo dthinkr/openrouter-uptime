@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-14T09:01:32+00:00 UTC)
+## Current status (2026-12-14T09:17:05+00:00 UTC)
 
 466 models polled, 1407 inference endpoints:
-up 993, degraded 25, down 17, idle 372.
+up 999, degraded 26, down 16, idle 366.
 
-Currently down (17):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 25% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 31% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `meta/muse-spark-1.3` | `google-vertex/global` | Google | 47% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/spot` | Fireworks | 42% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 38% | 0% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 83% | 100% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/priority` | DeepInfra | 90% | 60% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 75% | n/a |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 20% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 50% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 48% | 100% |
+| `qwen/qwen3-14b` | `deepinfra/fp8/priority` | DeepInfra | 67% | 100% |
+| `qwen/qwen4-max` | `alibaba` | Alibaba | 56% | 0% |
+| `ricursiveai/ripple-65b-preview` | `together` | Together | 0% | n/a |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| plus 2 more | | | | |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 30% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 10% | 0% |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

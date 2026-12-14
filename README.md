@@ -85,12 +85,12 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-14T14:31:55+00:00 UTC)
+## Current status (2026-12-14T14:48:26+00:00 UTC)
 
-469 models polled, 1410 inference endpoints:
-up 1020, degraded 30, down 16, idle 344.
+469 models polled, 1411 inference endpoints:
+up 1029, degraded 26, down 18, idle 338.
 
-Currently down (16):
+Currently down (18):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
@@ -98,18 +98,18 @@ Currently down (16):
 | `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | n/a |
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 29% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 41% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 40% | 100% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 100% | n/a |
-| `qwen/qwen3.5-9b` | `primeintellect/flex` | PrimeIntellect | 13% | 50% |
-| `qwen/qwen3.8-max-0902` | `alibaba/us-east-1` | Alibaba | 35% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
-| `z-ai/glm-5.2` | `digitalocean` | DigitalOcean | 0% | n/a |
-| plus 1 more | | | | |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 48% | 67% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 21% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 45% | 80% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | 100% |
+| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
+| `qwen/qwen3-32b` | `siliconflow/fp8` | SiliconFlow | 50% | 100% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 75% | 100% |
+| `qwen/qwen3.5-9b` | `primeintellect/flex` | PrimeIntellect | 25% | 0% |
+| `qwen/qwen3.8-max-0902` | `alibaba/us-east-1` | Alibaba | 41% | n/a |
+| plus 3 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

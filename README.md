@@ -85,27 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-14T12:46:21+00:00 UTC)
+## Current status (2026-12-14T13:02:45+00:00 UTC)
 
 469 models polled, 1409 inference endpoints:
-up 1020, degraded 30, down 12, idle 347.
+up 1019, degraded 22, down 12, idle 356.
 
 Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 50% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 70% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 25% | 0% |
-| `qwen/qwen3.8-max-0902` | `alibaba/us-east-1` | Alibaba | 40% | 40% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 93% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 40% | 60% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 67% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 57% | 80% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 48% | 33% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 33% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 40% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
+| `qwen/qwen3.8-max-0902` | `alibaba/us-east-1` | Alibaba | 36% | n/a |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 59% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 27% | 100% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 60% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,31 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-14T16:15:45+00:00 UTC)
+## Current status (2026-12-14T16:32:40+00:00 UTC)
 
-469 models polled, 1413 inference endpoints:
-up 1012, degraded 31, down 17, idle 353.
+469 models polled, 1412 inference endpoints:
+up 1008, degraded 42, down 12, idle 350.
 
-Currently down (17):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 60% | 0% |
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 9% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 27% | 100% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 10% | 20% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 33% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 75% | 50% |
-| `qwen/qwen3-32b` | `siliconflow/fp8` | SiliconFlow | 58% | 80% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 80% | n/a |
-| `qwen/qwen3.5-9b` | `primeintellect/flex` | PrimeIntellect | 45% | 0% |
-| `qwen/qwen3.8-max-0902` | `alibaba/us-east-1` | Alibaba | 67% | 100% |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 22% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 83% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 10% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | 0% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 64% | 100% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 71% | n/a |
-| plus 2 more | | | | |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 33% | n/a |
+| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 67% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

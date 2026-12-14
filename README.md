@@ -85,25 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-14T21:02:41+00:00 UTC)
+## Current status (2026-12-14T21:17:15+00:00 UTC)
 
-469 models polled, 1414 inference endpoints:
-up 1007, degraded 37, down 10, idle 360.
+469 models polled, 1416 inference endpoints:
+up 1003, degraded 40, down 11, idle 362.
 
-Currently down (10):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 67% | 0% |
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
-| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 7% | 0% |
-| `google/gemma-3-27b-it` | `nebius/fp8` | Nebius | 87% | 40% |
-| `qwen/qwen3-32b` | `siliconflow/fp8` | SiliconFlow | 21% | 100% |
-| `qwen/qwen3.5-9b` | `together` | Together | 50% | 75% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 12% | 0% |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 23% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214` | `tenstorrent/fp8` | Tenstorrent | 70% | 60% |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 40% | 100% |
+| `google/gemma-3-27b-it` | `nebius/fp8` | Nebius | 81% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 36% | 0% |
+| `qwen/qwen3-32b` | `tenstorrent/fp8` | Tenstorrent | 70% | 100% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 12% | 100% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 3% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

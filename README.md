@@ -85,31 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-14T15:15:57+00:00 UTC)
+## Current status (2026-12-14T15:31:45+00:00 UTC)
 
 469 models polled, 1410 inference endpoints:
-up 1006, degraded 33, down 16, idle 355.
+up 1004, degraded 37, down 15, idle 354.
 
-Currently down (16):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 69% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 79% | 100% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 43% | 50% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 22% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 67% | 0% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 17% | 0% |
-| `qwen/qwen3.5-9b` | `primeintellect/flex` | PrimeIntellect | 17% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 50% | 100% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 60% | 100% |
-| `z-ai/glm-5.1` | `streamlake/fp8` | StreamLake | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 84% | 100% |
-| plus 1 more | | | | |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 40% | 20% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 59% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 52% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 33% | 20% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 50% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
+| `openai/gpt-6-sol` | `openai` | OpenAI | 10% | 0% |
+| `qwen/qwen3-32b` | `siliconflow/fp8` | SiliconFlow | 32% | 20% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 77% | 0% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 3% | 0% |
+| `z-ai/glm-5.4` | `inferact-vllm` | Inferact vLLM | 67% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

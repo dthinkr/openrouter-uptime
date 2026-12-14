@@ -85,22 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-14T04:16:59+00:00 UTC)
+## Current status (2026-12-14T04:31:38+00:00 UTC)
 
 466 models polled, 1407 inference endpoints:
-up 971, degraded 38, down 7, idle 391.
+up 972, degraded 32, down 17, idle 386.
 
-Currently down (7):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 40% | 40% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
+| `meta/muse-ember` | `meta` | Meta | 23% | 0% |
+| `meta/muse-ember-1.1:free` | `meta` | Meta | 23% | 0% |
+| `meta/muse-spark-1.1` | `meta` | Meta | 50% | 0% |
+| `meta/muse-spark-1.2` | `meta` | Meta | 22% | 0% |
+| `meta/muse-spark-1.2-contributor` | `meta` | Meta | 23% | 0% |
+| `meta/muse-spark-1.3` | `meta` | Meta | 27% | 0% |
+| `meta/muse-spark-1.3-contributor` | `meta` | Meta | 23% | 0% |
+| `meta/muse-wonder` | `meta` | Meta | 0% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 43% | n/a |
 | `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | n/a |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 78% | 100% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 54% | 0% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 85% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 40% | 100% |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

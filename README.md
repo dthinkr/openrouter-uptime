@@ -85,21 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-14T04:00:54+00:00 UTC)
+## Current status (2026-12-14T04:16:59+00:00 UTC)
 
 466 models polled, 1407 inference endpoints:
-up 989, degraded 30, down 6, idle 382.
+up 971, degraded 38, down 7, idle 391.
 
-Currently down (6):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `moonshotai/highspeed` | Moonshot AI | 67% | 100% |
-| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3.8-flash` | `alibaba/us-east-1` | Alibaba | 87% | 100% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 40% | 40% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | 100% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | n/a |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 78% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 54% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

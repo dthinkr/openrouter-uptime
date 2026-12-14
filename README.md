@@ -85,30 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-14T20:17:36+00:00 UTC)
+## Current status (2026-12-14T20:32:19+00:00 UTC)
 
-469 models polled, 1418 inference endpoints:
-up 1025, degraded 42, down 15, idle 336.
+469 models polled, 1415 inference endpoints:
+up 1014, degraded 43, down 16, idle 342.
 
-Currently down (15):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 61% | 67% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 48% | 0% |
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 33% | 100% |
-| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 50% | 20% |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `google/gemma-3-27b-it` | `nebius/fp8` | Nebius | 76% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 77% | 100% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 40% | 20% |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 37% | 20% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 70% | n/a |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 75% | 100% |
+| `google/gemma-3-27b-it` | `nebius/fp8` | Nebius | 40% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
+| `qwen/qwen3-32b` | `siliconflow/fp8` | SiliconFlow | 40% | 0% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
 | `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 0% | 0% |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 33% | 80% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 17% | n/a |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks/spot/flex` | Fireworks | 47% | 20% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 12% | 0% |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

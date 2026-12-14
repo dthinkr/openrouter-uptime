@@ -85,26 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-14T19:17:07+00:00 UTC)
+## Current status (2026-12-14T19:31:23+00:00 UTC)
 
-469 models polled, 1419 inference endpoints:
-up 1027, degraded 23, down 11, idle 358.
+469 models polled, 1418 inference endpoints:
+up 1017, degraded 31, down 12, idle 358.
 
-Currently down (11):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
-| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 55% | 100% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 47% | 60% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `meta/muse-ember-1.1:free` | `meta` | Meta | 43% | 100% |
-| `qwen/qwen4-35b-a3b` | `featherless/bf16` | Featherless | 47% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 83% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | n/a | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 17% | 80% |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 7% | 0% |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 46% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 55% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 60% | n/a |
+| `minimax/minimax-m3` | `deepinfra/fp8/flex` | DeepInfra | 50% | n/a |
+| `qwen/qwen4-35b-a3b` | `featherless/bf16` | Featherless | 0% | 0% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 0% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 13% | 0% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 17% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,25 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-14T23:46:39+00:00 UTC)
+## Current status (2026-12-15T00:00:45+00:00 UTC)
 
-469 models polled, 1418 inference endpoints:
-up 1001, degraded 20, down 10, idle 387.
+469 models polled, 1419 inference endpoints:
+up 1009, degraded 22, down 10, idle 378.
 
 Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214` | `inferact-vllm` | Inferact vLLM | 37% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 86% | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 33% | 0% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 13% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 17% | 50% |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 7% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | n/a | n/a |
+| `qwen/qwen3.5-9b` | `together` | Together | 45% | 100% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 7% | 0% |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 83% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 89% | 80% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 25% | 0% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 3% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,28 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T09:32:13+00:00 UTC)
+## Current status (2026-12-15T09:46:18+00:00 UTC)
 
 470 models polled, 1444 inference endpoints:
-up 1051, degraded 29, down 13, idle 351.
+up 1042, degraded 30, down 12, idle 360.
 
-Currently down (13):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 80% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 87% | 100% |
 | `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
-| `google/gemini-4-hydrogen` | `google-ai-studio` | Google AI Studio | 3% | 20% |
+| `google/gemini-4-hydrogen` | `google-ai-studio` | Google AI Studio | 10% | 40% |
 | `google/gemini-4-hydrogen` | `google-ai-studio/priority` | Google AI Studio | 0% | n/a |
 | `inclusionai/ling-3.0-flash` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
 | `inclusionai/ling-3.0-flash-vl` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
-| `minimax/minimax-m3.1-flash` | `venice` | Venice | 43% | 20% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3.6-27b` | `alibaba` | Alibaba | 0% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 14% | n/a |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 3% | 0% |
+| `minimax/minimax-m3.1-flash` | `venice` | Venice | 32% | 67% |
+| `qwen/qwen3.6-27b` | `alibaba` | Alibaba | 0% | n/a |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 33% | 100% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 3% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

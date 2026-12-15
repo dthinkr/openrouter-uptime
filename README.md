@@ -85,24 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T19:33:20+00:00 UTC)
+## Current status (2026-12-15T19:48:15+00:00 UTC)
 
 470 models polled, 1445 inference endpoints:
-up 1077, degraded 29, down 10, idle 329.
+up 1059, degraded 35, down 9, idle 342.
 
-Currently down (10):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 44% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 4% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 75% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 75% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 23% | 20% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 67% | 20% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 44% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 14% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | n/a | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 27% | 40% |
+| `qwen/qwen3-14b` | `nextbit/int4` | NextBit | 56% | n/a |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 62% | 100% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | n/a |
 | `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

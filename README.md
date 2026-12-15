@@ -85,22 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T02:00:59+00:00 UTC)
+## Current status (2026-12-15T02:17:05+00:00 UTC)
 
-469 models polled, 1429 inference endpoints:
-up 1025, degraded 29, down 7, idle 368.
+469 models polled, 1431 inference endpoints:
+up 1018, degraded 23, down 12, idle 378.
 
-Currently down (7):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 37% | 20% |
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `tenstorrent/fp8` | Tenstorrent | 90% | 40% |
+| `deepseek/deepseek-v4.1-flash-1017` | `tenstorrent/fp8` | Tenstorrent | 33% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214` | `tenstorrent/fp8` | Tenstorrent | 0% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 40% | 0% |
+| `qwen/qwen3-32b` | `tenstorrent/fp8` | Tenstorrent | 55% | 0% |
+| `qwen/qwen3.8-27b` | `tenstorrent/fp8` | Tenstorrent | 67% | n/a |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 71% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 93% | 100% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 43% | n/a |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 33% | 0% |
+| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 47% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 20% | 0% |
+| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 43% | 60% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 10% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

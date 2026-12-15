@@ -85,20 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T01:47:25+00:00 UTC)
+## Current status (2026-12-15T02:00:59+00:00 UTC)
 
 469 models polled, 1429 inference endpoints:
-up 1044, degraded 27, down 5, idle 353.
+up 1025, degraded 29, down 7, idle 368.
 
-Currently down (5):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `tenstorrent/fp8` | Tenstorrent | 90% | 40% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 71% | n/a |
 | `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 93% | 100% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 67% | n/a |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 33% | 20% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 43% | n/a |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 33% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

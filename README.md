@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T15:48:32+00:00 UTC)
+## Current status (2026-12-15T16:00:54+00:00 UTC)
 
-469 models polled, 1445 inference endpoints:
-up 1066, degraded 28, down 17, idle 334.
+469 models polled, 1444 inference endpoints:
+up 1054, degraded 27, down 16, idle 347.
 
-Currently down (17):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 38% | 67% |
-| `deepseek/deepseek-v4.1-flash-1214` | `fireworks` | Fireworks | 38% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 60% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 37% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 11% | 25% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 22% | 100% |
-| `mistralai/mistral-medium-3-5` | `mistral/zdr` | Mistral | 40% | 100% |
-| `moonshotai/kimi-k3` | `kt` | KT | 33% | n/a |
-| `moonshotai/kimi-k3` | `river` | River | 50% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 37% | 80% |
+| `deepseek/deepseek-v3.2` | `siliconflow/fp8` | SiliconFlow | 50% | 40% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 41% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 50% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 73% | 20% |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 76% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 47% | 0% |
+| `google/gemini-4-argon` | `google-vertex/global/priority` | Google | 0% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 13% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
 | `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | 0% |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 94% | n/a |
+| `tencent/hy4-flash` | `deepinfra/fp8` | DeepInfra | 90% | 100% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 67% | n/a |
 | `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| plus 2 more | | | | |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

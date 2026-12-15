@@ -85,23 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T11:01:37+00:00 UTC)
+## Current status (2026-12-15T11:15:51+00:00 UTC)
 
-470 models polled, 1445 inference endpoints:
-up 1052, degraded 28, down 8, idle 357.
+470 models polled, 1444 inference endpoints:
+up 1056, degraded 33, down 11, idle 344.
 
-Currently down (8):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 25% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 48% | 80% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 45% | 25% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 47% | 0% |
 | `inclusionai/ling-3.0-flash` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
 | `inclusionai/ling-3.0-flash-vl` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 88% | 100% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 56% | 100% |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 40% | 20% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 60% | 100% |
+| `qwen/qwen3.8-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 29% | 0% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 43% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

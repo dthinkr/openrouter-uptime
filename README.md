@@ -85,22 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T23:00:53+00:00 UTC)
+## Current status (2026-12-15T23:17:54+00:00 UTC)
 
 472 models polled, 1451 inference endpoints:
-up 1058, degraded 28, down 7, idle 358.
+up 1063, degraded 26, down 11, idle 351.
 
-Currently down (7):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 52% | 80% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 48% | 0% |
-| `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 65% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 9% | 33% |
+| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 77% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `together` | Together | 43% | 0% |
+| `nvidia/nemotron-3.5-lightning` | `fireworks/spot` | Fireworks | 58% | n/a |
+| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 69% | 100% |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 40% | 100% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 83% | 100% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 43% | 75% |
+| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 85% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 43% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

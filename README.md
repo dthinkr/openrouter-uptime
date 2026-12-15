@@ -85,26 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T00:32:15+00:00 UTC)
+## Current status (2026-12-15T00:47:56+00:00 UTC)
 
-469 models polled, 1419 inference endpoints:
-up 1015, degraded 41, down 11, idle 352.
+469 models polled, 1420 inference endpoints:
+up 1002, degraded 33, down 6, idle 379.
 
-Currently down (11):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 47% | 100% |
-| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemma-3-27b-it` | `nebius/fp8` | Nebius | 79% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 84% | 100% |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/flex` | PrimeIntellect | 0% | n/a |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 43% | 0% |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 17% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | 100% |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 80% | n/a |
+| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 3% | 20% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 23% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

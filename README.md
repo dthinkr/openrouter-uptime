@@ -85,26 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T06:03:34+00:00 UTC)
+## Current status (2026-12-15T06:16:53+00:00 UTC)
 
-469 models polled, 1440 inference endpoints:
-up 1025, degraded 19, down 11, idle 385.
+470 models polled, 1441 inference endpoints:
+up 1021, degraded 21, down 16, idle 383.
 
-Currently down (11):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 47% | 20% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 45% | 40% |
 | `google/gemma-4-31b-it` | `akashml/fp4` | AkashML | 0% | 0% |
 | `inclusionai/ling-3.0-flash` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
 | `inclusionai/ling-3.0-flash-vl` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
-| `meta-llama/llama-3.3-70b-instruct` | `akashml/fp8` | AkashML | n/a | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 33% | n/a |
-| `openai/gpt-5.4` | `azure` | Azure | 20% | 0% |
+| `meta-llama/llama-3.3-70b-instruct` | `akashml/fp8` | AkashML | 0% | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 20% | n/a |
+| `openai/gpt-5.4` | `azure` | Azure | 67% | 100% |
 | `openai/gpt-oss-20b` | `akashml/fp4` | AkashML | 0% | 0% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 53% | 25% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 25% | 0% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 44% | 100% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 14% | n/a |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 13% | 20% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | 60% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 50% | 50% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 10% | n/a |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

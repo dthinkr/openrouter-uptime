@@ -85,29 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T05:46:58+00:00 UTC)
+## Current status (2026-12-15T06:03:34+00:00 UTC)
 
-469 models polled, 1439 inference endpoints:
-up 1011, degraded 28, down 14, idle 386.
+469 models polled, 1440 inference endpoints:
+up 1025, degraded 19, down 11, idle 385.
 
-Currently down (14):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `cohere/command-r-08-2024` | `cohere` | Cohere | 100% | n/a |
-| `google/gemini-3.1-flash-lite-image` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 | `google/gemma-4-31b-it` | `akashml/fp4` | AkashML | 0% | 0% |
 | `inclusionai/ling-3.0-flash` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
 | `inclusionai/ling-3.0-flash-vl` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
-| `meta-llama/llama-3.3-70b-instruct` | `akashml/fp8` | AkashML | 0% | n/a |
-| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-2` | Amazon Bedrock | n/a | n/a |
+| `meta-llama/llama-3.3-70b-instruct` | `akashml/fp8` | AkashML | n/a | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 33% | n/a |
+| `openai/gpt-5.4` | `azure` | Azure | 20% | 0% |
 | `openai/gpt-oss-20b` | `akashml/fp4` | AkashML | 0% | 0% |
-| `qwen/qwen3-32b` | `siliconflow/fp8` | SiliconFlow | 44% | n/a |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 53% | 25% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 62% | 100% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 13% | 0% |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 10% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 14% | n/a |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 13% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

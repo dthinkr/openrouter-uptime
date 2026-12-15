@@ -85,26 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T01:15:58+00:00 UTC)
+## Current status (2026-12-15T01:32:26+00:00 UTC)
 
-469 models polled, 1427 inference endpoints:
-up 1012, degraded 31, down 11, idle 373.
+469 models polled, 1428 inference endpoints:
+up 1040, degraded 27, down 9, idle 352.
 
-Currently down (11):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 53% | 100% |
-| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash-1017` | `cloudflare` | Cloudflare | 77% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 33% | 0% |
-| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 50% | 0% |
-| `google/gemma-4-26b-a4b-it` | `cloudflare` | Cloudflare | 67% | 40% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 50% | n/a |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 55% | 100% |
+| `google/gemma-4-26b-a4b-it` | `cloudflare` | Cloudflare | 67% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 57% | 0% |
+| `z-ai/glm-5.3` | `cloudflare` | Cloudflare | 64% | 100% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 40% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

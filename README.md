@@ -85,24 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T17:17:03+00:00 UTC)
+## Current status (2026-12-15T17:33:03+00:00 UTC)
 
-469 models polled, 1441 inference endpoints:
-up 1036, degraded 34, down 11, idle 360.
+469 models polled, 1443 inference endpoints:
+up 1040, degraded 38, down 14, idle 351.
 
-Currently down (11):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-4.5` | `amazon-bedrock` | Amazon Bedrock | 10% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 26% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 20% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 64% | 100% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 36% | 100% |
+| `anthropic/claude-opus-4.5` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `cohere/command-r-08-2024` | `cohere` | Cohere | 100% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 25% | 67% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 60% | 100% |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 63% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 58% | n/a |
+| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 78% | n/a |
 | `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 50% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 30% | 60% |
-| `tencent/hy4-flash` | `deepinfra/fp8` | DeepInfra | 70% | 100% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 27% | 40% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 45% | 75% |
+| `tencent/hy4` | `tencent/fp4` | Tencent | 75% | n/a |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
 | `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 0% | n/a |
 

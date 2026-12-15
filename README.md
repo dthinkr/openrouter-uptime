@@ -85,28 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T04:02:51+00:00 UTC)
+## Current status (2026-12-15T04:15:42+00:00 UTC)
 
-469 models polled, 1438 inference endpoints:
-up 1028, degraded 26, down 13, idle 371.
+469 models polled, 1437 inference endpoints:
+up 1039, degraded 20, down 13, idle 365.
 
 Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 43% | 60% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | n/a |
-| `google/gemma-4-31b-it` | `akashml/fp4` | AkashML | 63% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 57% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
+| `google/gemma-4-31b-it` | `akashml/fp4` | AkashML | 15% | 0% |
 | `inclusionai/ling-3.0-flash` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
 | `inclusionai/ling-3.0-flash-vl` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
-| `openai/gpt-oss-20b` | `akashml/fp4` | AkashML | 47% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `meta-llama/llama-3.3-70b-instruct` | `akashml/fp8` | AkashML | 16% | 0% |
+| `openai/gpt-oss-20b` | `akashml/fp4` | AkashML | 13% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 80% | 100% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 12% | 33% |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 43% | 60% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 75% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 58% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 18% | 25% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 40% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

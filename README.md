@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T15:16:52+00:00 UTC)
+## Current status (2026-12-15T15:32:02+00:00 UTC)
 
 469 models polled, 1443 inference endpoints:
-up 1011, degraded 27, down 16, idle 389.
+up 1010, degraded 26, down 20, idle 387.
 
-Currently down (16):
+Currently down (20):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 70% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 23% | 0% |
-| `google/gemini-2.5-flash-lite` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `google/gemini-3-flash-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 11% | 67% |
+| `deepseek/deepseek-v4.1-flash-1214` | `fireworks` | Fireworks | 3% | 0% |
+| `google/gemini-2.5-flash-lite` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `google/gemini-3-flash-preview` | `google-vertex/global/flex` | Google | 25% | 0% |
 | `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 40% | n/a |
 | `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
 | `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `mistralai/mistral-medium-3-5` | `mistral/zdr` | Mistral | 17% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 25% | n/a |
-| `moonshotai/kimi-k2.6` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
+| `mistralai/mistral-medium-3-5` | `mistral/zdr` | Mistral | 10% | 0% |
+| `moonshotai/kimi-k2.5` | `siliconflow/int4` | SiliconFlow | 84% | 100% |
+| `moonshotai/kimi-k2.6` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `moonshotai/kimi-k3` | `kt` | KT | 60% | n/a |
+| `moonshotai/kimi-k3` | `river` | River | 75% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 27% | 80% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 29% | n/a |
-| plus 1 more | | | | |
+| plus 5 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

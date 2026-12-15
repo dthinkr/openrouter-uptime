@@ -85,27 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T02:17:05+00:00 UTC)
+## Current status (2026-12-15T02:30:42+00:00 UTC)
 
 469 models polled, 1431 inference endpoints:
-up 1018, degraded 23, down 12, idle 378.
+up 1018, degraded 34, down 13, idle 366.
 
-Currently down (12):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 37% | 20% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 37% | 100% |
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `tenstorrent/fp8` | Tenstorrent | 33% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214` | `tenstorrent/fp8` | Tenstorrent | 0% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 40% | 0% |
-| `qwen/qwen3-32b` | `tenstorrent/fp8` | Tenstorrent | 55% | 0% |
-| `qwen/qwen3.8-27b` | `tenstorrent/fp8` | Tenstorrent | 67% | n/a |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 47% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 20% | 0% |
-| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 43% | 60% |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 10% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `tenstorrent/fp8` | Tenstorrent | 3% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214` | `tenstorrent/fp8` | Tenstorrent | 10% | 20% |
+| `inclusionai/ling-3.0-flash` | `deepinfra/fp4` | DeepInfra | 37% | 0% |
+| `inclusionai/ling-3.0-flash-vl` | `deepinfra/fp4` | DeepInfra | 38% | 0% |
+| `qwen/qwen3-32b` | `tenstorrent/fp8` | Tenstorrent | 12% | 0% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | n/a |
+| `qwen/qwen3.8-27b` | `tenstorrent/fp8` | Tenstorrent | 17% | n/a |
+| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 10% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks/spot/flex` | Fireworks | 47% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 7% | 0% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 13% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

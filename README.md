@@ -85,29 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T03:33:19+00:00 UTC)
+## Current status (2026-12-15T03:46:54+00:00 UTC)
 
 469 models polled, 1437 inference endpoints:
-up 1026, degraded 29, down 14, idle 368.
+up 1023, degraded 29, down 13, idle 372.
 
-Currently down (14):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `cohere/command-r-08-2024` | `cohere` | Cohere | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 40% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 43% | 80% |
+| `deepseek/deepseek-v4.1-flash-1017` | `siliconflow/fp8` | SiliconFlow | 100% | 100% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 52% | 25% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 45% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 48% | 60% |
 | `inclusionai/ling-3.0-flash` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
 | `inclusionai/ling-3.0-flash-vl` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 25% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 75% | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/spot/flex` | Fireworks | 67% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 12% | 50% |
-| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 57% | 100% |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 20% | 40% |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 33% | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 6% | 0% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 33% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

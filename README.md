@@ -85,28 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T09:01:22+00:00 UTC)
+## Current status (2026-12-15T09:18:21+00:00 UTC)
 
 470 models polled, 1444 inference endpoints:
-up 1038, degraded 33, down 13, idle 360.
+up 1047, degraded 38, down 10, idle 349.
 
-Currently down (13):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
 | `google/gemini-4-hydrogen` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `google/gemma-4-31b-it` | `akashml/fp4` | AkashML | 0% | n/a |
 | `inclusionai/ling-3.0-flash` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
 | `inclusionai/ling-3.0-flash-vl` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 33% | 100% |
-| `openai/gpt-oss-20b` | `akashml/fp4` | AkashML | 21% | 100% |
+| `openai/gpt-oss-20b` | `akashml/fp4` | AkashML | 83% | 100% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 86% | 100% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 77% | 100% |
-| `z-ai/glm-5.3` | `wafer/us` | Wafer | 47% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 11% | 25% |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 27% | 0% |
+| `z-ai/glm-5.3` | `wafer/us` | Wafer | 47% | 100% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 14% | 0% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 17% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

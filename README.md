@@ -85,27 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T03:47:01+00:00 UTC)
+## Current status (2026-12-16T04:02:17+00:00 UTC)
 
 473 models polled, 1455 inference endpoints:
-up 1055, degraded 27, down 12, idle 361.
+up 1052, degraded 20, down 16, idle 367.
 
-Currently down (12):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-4.1` | `amazon-bedrock` | Amazon Bedrock | 50% | 50% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 10% | 40% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 46% | 100% |
-| `nvidia/nemotron-3.5-lightning` | `fireworks/spot` | Fireworks | 50% | n/a |
+| `anthropic/claude-opus-4.1` | `amazon-bedrock` | Amazon Bedrock | 11% | 0% |
+| `cohere/command-r-08-2024` | `cohere` | Cohere | 40% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 23% | 40% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 33% | n/a |
+| `moonshotai/kimi-k3` | `river` | River | 80% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 50% | 0% |
+| `nvidia/nemotron-3.5-lightning` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 71% | 100% |
 | `openai/gpt-6.1-sol` | `azure` | Azure | 0% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 17% | 50% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 31% | 0% |
-| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 75% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
+| `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 12% | 0% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 21% | 25% |
+| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 25% | n/a |
-| `z-ai/glm-5.3-flash` | `relace/fp4` | Relace | 70% | 0% |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

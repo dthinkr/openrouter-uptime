@@ -85,27 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T12:17:08+00:00 UTC)
+## Current status (2026-12-16T12:32:20+00:00 UTC)
 
-473 models polled, 1461 inference endpoints:
-up 1051, degraded 30, down 12, idle 368.
+473 models polled, 1460 inference endpoints:
+up 1039, degraded 37, down 12, idle 372.
 
 Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 55% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 8% | n/a |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 56% | 33% |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 44% | 50% |
-| `recursive/flint-v1.1:free` | `recursive/bf16` | Recursive | 57% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 36% | 0% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | n/a |
+| `minimax/minimax-m3.1-flash` | `digitalocean` | DigitalOcean | 69% | 100% |
+| `mistralai/mistral-large-4-0` | `mistral/zdr` | Mistral | 90% | 100% |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 20% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 7% | 0% |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 44% | 0% |
+| `recursive/flint-v1.1:free` | `recursive/bf16` | Recursive | 20% | 40% |
 | `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | n/a | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 7% | 0% |
-| `z-ai/glm-5.4` | `primeintellect` | PrimeIntellect | 69% | 100% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

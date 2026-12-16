@@ -85,28 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T20:48:02+00:00 UTC)
+## Current status (2026-12-16T21:01:42+00:00 UTC)
 
-473 models polled, 1467 inference endpoints:
-up 1083, degraded 19, down 13, idle 352.
+473 models polled, 1466 inference endpoints:
+up 1058, degraded 19, down 17, idle 372.
 
-Currently down (13):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 44% | 0% |
 | `deepseek/deepseek-v4-pro-0813` | `deepseek` | DeepSeek | 70% | 100% |
-| `deepseek/deepseek-v4.1-flash-1214` | `cohere/fp8` | Cohere | 57% | 20% |
+| `deepseek/deepseek-v4.1-flash-1017` | `stepfun/fp8` | StepFun | 28% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214` | `stepfun/fp8` | StepFun | 30% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214` | `cohere/fp8` | Cohere | 60% | 100% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
 | `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 6% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
-| `openai/gpt-6.3-astra` | `azure` | Azure | 0% | n/a |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
+| `moonshotai/kimi-k3` | `chutes/mxfp4` | Chutes | 0% | n/a |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
 | `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 22% | 50% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 37% | 40% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 30% | 50% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

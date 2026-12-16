@@ -85,7 +85,7 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T07:32:49+00:00 UTC)
+## Current status (2026-12-16T07:47:21+00:00 UTC)
 
 473 models polled, 1456 inference endpoints:
 up 1069, degraded 25, down 13, idle 349.

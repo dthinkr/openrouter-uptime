@@ -85,28 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T12:47:19+00:00 UTC)
+## Current status (2026-12-16T13:02:06+00:00 UTC)
 
 473 models polled, 1461 inference endpoints:
-up 1045, degraded 32, down 16, idle 368.
+up 1051, degraded 30, down 16, idle 364.
 
 Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 39% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 58% | 33% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 30% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | n/a | n/a |
-| `minimax/minimax-m3.1-flash` | `digitalocean` | DigitalOcean | 79% | 100% |
-| `minimax/minimax-m3.1-flash` | `together` | Together | 27% | 50% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 16% | 0% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 48% | 75% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `minimax/minimax-m3.1-flash` | `together` | Together | 33% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 63% | 0% |
-| `openai/gpt-5.6-sol` | `openai` | OpenAI | 80% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 40% | 0% |
+| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 33% | 0% |
+| `openai/gpt-5.6-sol` | `openai` | OpenAI | 33% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 33% | n/a |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 40% | 50% |
+| `recursive/flint-v1.1:free` | `recursive/bf16` | Recursive | 43% | 0% |
 | `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | n/a | n/a |
 | `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | plus 1 more | | | | |

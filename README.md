@@ -85,21 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T06:16:00+00:00 UTC)
+## Current status (2026-12-16T06:31:28+00:00 UTC)
 
 473 models polled, 1456 inference endpoints:
-up 1063, degraded 26, down 6, idle 361.
+up 1046, degraded 29, down 11, idle 370.
 
-Currently down (6):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 12% | 0% |
+| `moonshotai/kimi-k3` | `chutes/mxfp4` | Chutes | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 0% | 0% |
 | `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | 100% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 40% | 67% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 57% | 50% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 41% | 50% |
+| `tencent/hy4-flash` | `fireworks/spot` | Fireworks | 60% | 0% |
+| `tencent/hy4-flash` | `fireworks` | Fireworks | 78% | 100% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 50% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

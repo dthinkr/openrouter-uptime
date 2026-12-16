@@ -85,29 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T01:17:49+00:00 UTC)
+## Current status (2026-12-16T01:33:27+00:00 UTC)
 
 473 models polled, 1453 inference endpoints:
-up 1010, degraded 59, down 14, idle 370.
+up 1008, degraded 51, down 21, idle 373.
 
-Currently down (14):
+Currently down (21):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 27% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `wafer/fast` | Wafer | 83% | 0% |
-| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/flex` | Fireworks | 33% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `wafer/us` | Wafer | 83% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `wafer/fast` | Wafer | 83% | 100% |
+| `deepseek/deepseek-v4.1-flash` | `wafer/us` | Wafer | 83% | 100% |
+| `deepseek/deepseek-v4.1-flash` | `wafer/mxfp4` | Wafer | 83% | 100% |
+| `deepseek/deepseek-v4.1-flash-1214` | `wafer/mxfp4` | Wafer | 79% | 100% |
 | `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | n/a |
 | `nvidia/nemotron-3.5-super-vl` | `crusoe/bf16` | Crusoe | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 36% | 100% |
-| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 50% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/fast` | PrimeIntellect | 17% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | n/a | n/a |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 62% | 0% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `primeintellect/fast` | PrimeIntellect | 40% | 100% |
+| `qwen/qwen3.8-27b` | `river` | River | 94% | n/a |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 89% | 100% |
+| plus 6 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,26 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T08:48:32+00:00 UTC)
+## Current status (2026-12-16T09:02:30+00:00 UTC)
 
 473 models polled, 1457 inference endpoints:
-up 1044, degraded 30, down 12, idle 371.
+up 1060, degraded 21, down 11, idle 365.
 
-Currently down (12):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-4.1` | `amazon-bedrock` | Amazon Bedrock | 24% | 50% |
-| `deepseek/deepseek-v3.2` | `siliconflow/fp8` | SiliconFlow | 47% | 20% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 33% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
+| `deepseek/deepseek-v3.2` | `siliconflow/fp8` | SiliconFlow | 37% | 40% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 40% | 60% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 7% | 0% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 3% | 0% |
 | `openai/gpt-5.4` | `azure` | Azure | 0% | n/a |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
-| `tencent/hy4-flash` | `fireworks/spot` | Fireworks | 60% | 0% |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 17% | n/a |
+| `tencent/hy4-flash` | `fireworks/spot` | Fireworks | 30% | 20% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 87% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 77% | n/a |
 | `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 13% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

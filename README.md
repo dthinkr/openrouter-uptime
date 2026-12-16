@@ -85,26 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T12:02:28+00:00 UTC)
+## Current status (2026-12-16T12:17:08+00:00 UTC)
 
 473 models polled, 1461 inference endpoints:
-up 1066, degraded 30, down 11, idle 354.
+up 1051, degraded 30, down 12, idle 368.
 
-Currently down (11):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 57% | 100% |
-| `minimax/minimax-m3.1-flash` | `together` | Together | 43% | 100% |
-| `moonshotai/kimi-k2.6` | `digitalocean` | DigitalOcean | 25% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 4% | 0% |
-| `openai/gpt-6.2-astra` | `google-vertex/global` | Google | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 55% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 8% | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 56% | 33% |
 | `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
-| `qwen/qwen3.8-27b` | `crusoe/bf16` | Crusoe | 62% | 100% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 44% | 50% |
+| `recursive/flint-v1.1:free` | `recursive/bf16` | Recursive | 57% | 0% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 50% | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 10% | 40% |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | n/a | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 7% | 0% |
+| `z-ai/glm-5.4` | `primeintellect` | PrimeIntellect | 69% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

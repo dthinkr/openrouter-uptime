@@ -85,25 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T11:18:35+00:00 UTC)
+## Current status (2026-12-16T11:31:05+00:00 UTC)
 
 473 models polled, 1461 inference endpoints:
-up 1073, degraded 25, down 12, idle 351.
+up 1068, degraded 28, down 9, idle 356.
 
-Currently down (12):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 40% | 60% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 50% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 33% | 20% |
-| `moonshotai/kimi-k2.6` | `digitalocean` | DigitalOcean | 37% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 43% | 80% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 50% | n/a |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 47% | 100% |
+| `moonshotai/kimi-k2.6` | `digitalocean` | DigitalOcean | 0% | 0% |
 | `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 0% | 0% |
-| `openai/gpt-6.2-astra` | `google-vertex/global` | Google | 0% | n/a |
 | `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 38% | 0% |
-| `tencent/hy4-flash` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
 | `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
 

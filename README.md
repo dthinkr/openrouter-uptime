@@ -85,28 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T05:32:08+00:00 UTC)
+## Current status (2026-12-16T05:47:05+00:00 UTC)
 
 473 models polled, 1455 inference endpoints:
-up 1058, degraded 23, down 13, idle 361.
+up 1057, degraded 24, down 9, idle 365.
 
-Currently down (13):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-4.1` | `amazon-bedrock` | Amazon Bedrock | 24% | 40% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 27% | 0% |
+| `anthropic/claude-opus-4.1` | `amazon-bedrock` | Amazon Bedrock | 57% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 33% | 100% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 62% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 33% | 20% |
-| `openai/gpt-6.1-sol` | `azure` | Azure | 47% | 100% |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 57% | 67% |
-| `tencent/hy4-flash` | `fireworks/spot` | Fireworks | 13% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 11% | 20% |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 38% | 0% |
+| `tencent/hy4-flash` | `fireworks/spot` | Fireworks | 43% | 100% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

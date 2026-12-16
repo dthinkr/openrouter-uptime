@@ -85,31 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T01:33:27+00:00 UTC)
+## Current status (2026-12-16T01:45:42+00:00 UTC)
 
-473 models polled, 1453 inference endpoints:
-up 1008, degraded 51, down 21, idle 373.
+473 models polled, 1452 inference endpoints:
+up 1060, degraded 25, down 13, idle 354.
 
-Currently down (21):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `wafer/us` | Wafer | 83% | 100% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `wafer/fast` | Wafer | 83% | 100% |
-| `deepseek/deepseek-v4.1-flash` | `wafer/us` | Wafer | 83% | 100% |
-| `deepseek/deepseek-v4.1-flash` | `wafer/mxfp4` | Wafer | 83% | 100% |
-| `deepseek/deepseek-v4.1-flash-1214` | `wafer/mxfp4` | Wafer | 79% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 10% | 20% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 43% | 20% |
+| `deepseek/deepseek-v4-flash-0731` | `digitalocean` | DigitalOcean | 77% | 80% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 43% | 50% |
 | `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | n/a |
 | `nvidia/nemotron-3.5-super-vl` | `crusoe/bf16` | Crusoe | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | n/a | n/a |
+| `openai/gpt-6.1-sol` | `azure` | Azure | 30% | 0% |
 | `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 62% | 0% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 41% | 100% |
 | `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/fast` | PrimeIntellect | 40% | 100% |
-| `qwen/qwen3.8-27b` | `river` | River | 94% | n/a |
+| `qwen/qwen3.8-27b` | `river` | River | 86% | n/a |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| plus 6 more | | | | |
+| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

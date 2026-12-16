@@ -85,31 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T02:46:42+00:00 UTC)
+## Current status (2026-12-16T03:02:08+00:00 UTC)
 
 473 models polled, 1454 inference endpoints:
-up 1013, degraded 37, down 17, idle 387.
+up 1023, degraded 38, down 15, idle 378.
 
-Currently down (17):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 13% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 46% | 25% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 70% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 13% | 20% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 52% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | n/a |
 | `nvidia/nemotron-3.5-lightning` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 36% | n/a |
+| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 71% | 100% |
 | `openai/gpt-6.1-sol` | `azure` | Azure | 0% | 0% |
 | `openai/gpt-6.1-sol-pro` | `azure` | Azure | 0% | n/a |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
 | `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 50% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/fast` | PrimeIntellect | 0% | n/a |
-| `qwen/qwen3.8-2.4t-a95b` | `fireworks` | Fireworks | 3% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| plus 2 more | | | | |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `primeintellect/fast` | PrimeIntellect | 67% | 67% |
+| `qwen/qwen3.8-2.4t-a95b` | `fireworks` | Fireworks | 35% | 100% |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 17% | 20% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `z-ai/glm-5.4` | `amazon-bedrock/global` | Amazon Bedrock | 46% | 100% |
+| `z-ai/glm-5.4` | `amazon-bedrock/us` | Amazon Bedrock | 29% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

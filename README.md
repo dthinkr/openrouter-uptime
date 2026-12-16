@@ -85,27 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T00:31:25+00:00 UTC)
+## Current status (2026-12-16T00:47:20+00:00 UTC)
 
-473 models polled, 1451 inference endpoints:
-up 1076, degraded 22, down 12, idle 341.
+473 models polled, 1453 inference endpoints:
+up 1061, degraded 20, down 12, idle 360.
 
 Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `io-net/fp4` | Io Net | 86% | 100% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 50% | 100% |
-| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/flex` | Fireworks | 6% | 25% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 54% | 100% |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
+| `amazon/ergo-1.0` | `io-net/fp4` | Io Net | 86% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/flex` | Fireworks | 25% | 33% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 80% | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 44% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | n/a | n/a |
+| `nvidia/nemotron-3.5-super-vl` | `crusoe/bf16` | Crusoe | 30% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 40% | n/a |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
 | `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/flex` | PrimeIntellect | 0% | n/a |
-| `qwen/qwen3.8-flash` | `alibaba/us-east-1` | Alibaba | 60% | 100% |
-| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 93% | 100% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 42% | 100% |
+| `qwen/qwen3.8-flash` | `alibaba/us-east-1` | Alibaba | 57% | 100% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

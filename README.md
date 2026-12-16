@@ -85,27 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T03:16:47+00:00 UTC)
+## Current status (2026-12-16T03:32:20+00:00 UTC)
 
-473 models polled, 1454 inference endpoints:
-up 1033, degraded 43, down 12, idle 366.
+473 models polled, 1455 inference endpoints:
+up 1052, degraded 30, down 14, idle 359.
 
-Currently down (12):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 20% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 73% | 100% |
-| `nvidia/nemotron-3.5-lightning` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 73% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 36% | 20% |
+| `nvidia/nemotron-3.5-lightning` | `fireworks/spot` | Fireworks | 60% | 100% |
 | `openai/gpt-6.1-sol` | `azure` | Azure | 0% | 0% |
 | `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 50% | 100% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 25% | 0% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 66% | 40% |
+| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 75% | n/a |
 | `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/fast` | PrimeIntellect | 67% | n/a |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 72% | 100% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
 | `thinkingmachines/inkling-2-mini` | `inferact-vllm/nvfp4` | Inferact vLLM | 0% | n/a |
-| `z-ai/glm-5.4` | `amazon-bedrock/global` | Amazon Bedrock | 46% | 100% |
-| `z-ai/glm-5.4` | `amazon-bedrock/us` | Amazon Bedrock | 0% | n/a |
+| `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 25% | 0% |
+| `z-ai/glm-5.4` | `amazon-bedrock/us` | Amazon Bedrock | 56% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

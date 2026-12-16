@@ -85,24 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T10:31:18+00:00 UTC)
+## Current status (2026-12-16T10:46:20+00:00 UTC)
 
-473 models polled, 1458 inference endpoints:
-up 1087, degraded 29, down 10, idle 332.
+473 models polled, 1460 inference endpoints:
+up 1090, degraded 24, down 10, idle 336.
 
 Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 45% | 0% |
-| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 23% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 10% | 60% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `minimax/minimax-m3.1-flash` | `together` | Together | 33% | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 45% | 100% |
+| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 43% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 13% | 80% |
 | `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
-| `tencent/hy4-flash` | `fireworks/spot` | Fireworks | 10% | 0% |
-| `tencent/hy4-flash` | `fireworks` | Fireworks | 57% | 100% |
+| `tencent/hy4-flash` | `fireworks/spot` | Fireworks | 0% | 0% |
+| `tencent/hy4-flash` | `fireworks` | Fireworks | 65% | 100% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 25% | n/a |
 | `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

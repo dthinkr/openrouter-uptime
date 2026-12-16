@@ -85,24 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T00:01:11+00:00 UTC)
+## Current status (2026-12-16T00:16:17+00:00 UTC)
 
 472 models polled, 1451 inference endpoints:
-up 1044, degraded 32, down 9, idle 366.
+up 1066, degraded 27, down 14, idle 344.
 
-Currently down (9):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/flex` | Fireworks | 50% | 100% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 80% | 80% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 72% | 100% |
-| `nvidia/nemotron-3.5-lightning` | `fireworks/spot` | Fireworks | 50% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 45% | 40% |
+| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/flex` | Fireworks | 47% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 80% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 62% | 25% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 62% | 100% |
 | `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 47% | 20% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 3% | 0% |
+| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
+| `qwen/qwen3.6-35b-a3b` | `primeintellect/flex` | PrimeIntellect | 0% | n/a |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
 | `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 25% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 23% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

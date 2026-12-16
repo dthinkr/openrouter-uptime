@@ -85,31 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T13:46:44+00:00 UTC)
+## Current status (2026-12-16T14:02:15+00:00 UTC)
 
 473 models polled, 1461 inference endpoints:
-up 1055, degraded 38, down 16, idle 352.
+up 1056, degraded 32, down 15, idle 358.
 
-Currently down (16):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 30% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 45% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | 75% |
+| `bytedance-seed/seed-2-1-turbo` | `seed/fp8` | Seed | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 48% | 60% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 41% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 50% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
 | `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 0% | n/a |
-| `openai/gpt-5.6-sol` | `openai` | OpenAI | 20% | 100% |
-| `openai/gpt-6.2-sol` | `amazon-bedrock/global` | Amazon Bedrock | 85% | 100% |
+| `openai/gpt-5.6-sol` | `openai` | OpenAI | 70% | 100% |
 | `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
-| `qwen/qwen3-32b` | `siliconflow/fp8` | SiliconFlow | 33% | 40% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 45% | 0% |
-| `recursive/flint-v1.1:free` | `recursive/bf16` | Recursive | 7% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | n/a | n/a |
-| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 93% | 60% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 13% | 0% |
-| plus 1 more | | | | |
+| `qwen/qwen3-32b` | `tenstorrent/fp8` | Tenstorrent | 59% | 100% |
+| `qwen/qwen3-32b` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 45% | 67% |
+| `recursive/flint-v1.1:free` | `recursive/bf16` | Recursive | 0% | 0% |
+| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 93% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 17% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

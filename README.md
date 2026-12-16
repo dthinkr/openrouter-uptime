@@ -85,31 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T13:02:06+00:00 UTC)
+## Current status (2026-12-16T13:15:49+00:00 UTC)
 
 473 models polled, 1461 inference endpoints:
-up 1051, degraded 30, down 16, idle 364.
+up 1043, degraded 37, down 14, idle 367.
 
-Currently down (16):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 16% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
 | `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 48% | 75% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `minimax/minimax-m3.1-flash` | `together` | Together | 33% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | 80% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 46% | 0% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 10% | 60% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 33% | 0% |
-| `openai/gpt-5.6-sol` | `openai` | OpenAI | 33% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 33% | n/a |
+| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 0% | 0% |
+| `openai/gpt-5.6-sol` | `openai` | OpenAI | 0% | 0% |
 | `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 40% | 50% |
-| `recursive/flint-v1.1:free` | `recursive/bf16` | Recursive | 43% | 0% |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | n/a | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 25% | 0% |
+| `recursive/flint-v1.1:free` | `recursive/bf16` | Recursive | 47% | 40% |
 | `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| plus 1 more | | | | |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 94% | 80% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

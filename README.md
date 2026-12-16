@@ -85,26 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T01:45:42+00:00 UTC)
+## Current status (2026-12-16T02:02:47+00:00 UTC)
 
-473 models polled, 1452 inference endpoints:
-up 1060, degraded 25, down 13, idle 354.
+473 models polled, 1454 inference endpoints:
+up 1056, degraded 26, down 9, idle 363.
 
-Currently down (13):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 10% | 20% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 43% | 20% |
-| `deepseek/deepseek-v4-flash-0731` | `digitalocean` | DigitalOcean | 77% | 80% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 43% | 50% |
-| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 30% | 60% |
+| `deepseek/deepseek-v4-flash-0731` | `digitalocean` | DigitalOcean | 70% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 46% | 100% |
 | `nvidia/nemotron-3.5-super-vl` | `crusoe/bf16` | Crusoe | 0% | 0% |
-| `openai/gpt-6.1-sol` | `azure` | Azure | 30% | 0% |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 41% | 100% |
+| `openai/gpt-6.1-sol` | `azure` | Azure | 0% | 0% |
 | `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | n/a |
-| `qwen/qwen3.8-27b` | `river` | River | 86% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `primeintellect/fast` | PrimeIntellect | 33% | n/a |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
 | `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 0% | 0% |
 

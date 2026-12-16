@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T02:32:26+00:00 UTC)
+## Current status (2026-12-16T02:46:42+00:00 UTC)
 
 473 models polled, 1454 inference endpoints:
-up 1043, degraded 32, down 18, idle 361.
+up 1013, degraded 37, down 17, idle 387.
 
-Currently down (18):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 40% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 25% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 13% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 46% | 25% |
 | `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 80% | 0% |
-| `nvidia/nemotron-3.5-lightning` | `fireworks/spot` | Fireworks | 14% | n/a |
-| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 58% | 100% |
-| `nvidia/nemotron-3.5-lightning` | `deepinfra/fp4` | DeepInfra | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 70% | n/a |
+| `nvidia/nemotron-3.5-lightning` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 36% | n/a |
 | `openai/gpt-6.1-sol` | `azure` | Azure | 0% | 0% |
 | `openai/gpt-6.1-sol-pro` | `azure` | Azure | 0% | n/a |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | n/a | n/a |
 | `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 80% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 50% | n/a |
 | `qwen/qwen3.6-35b-a3b` | `primeintellect/fast` | PrimeIntellect | 0% | n/a |
-| `qwen/qwen3.8-2.4t-a95b` | `fireworks` | Fireworks | 44% | 0% |
-| plus 3 more | | | | |
+| `qwen/qwen3.8-2.4t-a95b` | `fireworks` | Fireworks | 3% | 0% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,31 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T15:32:04+00:00 UTC)
+## Current status (2026-12-16T15:48:28+00:00 UTC)
 
 473 models polled, 1468 inference endpoints:
-up 1073, degraded 31, down 16, idle 348.
+up 1062, degraded 47, down 13, idle 346.
 
-Currently down (16):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `amazon-bedrock` | Amazon Bedrock | 80% | 100% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `anyscale` | Anyscale | 17% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks` | Fireworks | 64% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 33% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 73% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `anyscale` | Anyscale | 100% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks` | Fireworks | 50% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 43% | n/a |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 44% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 32% | 20% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us/spot` | Fireworks | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 0% | n/a |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 20% | 100% |
-| `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 17% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 17% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 38% | 60% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 17% | 0% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 30% | 0% |
-| plus 1 more | | | | |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 0% | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `z-ai/glm-5.4` | `primeintellect` | PrimeIntellect | 14% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

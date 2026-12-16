@@ -85,23 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T16:31:32+00:00 UTC)
+## Current status (2026-12-16T16:47:22+00:00 UTC)
 
-473 models polled, 1468 inference endpoints:
-up 1080, degraded 42, down 8, idle 338.
+473 models polled, 1467 inference endpoints:
+up 1096, degraded 40, down 12, idle 319.
 
-Currently down (8):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 17% | 67% |
-| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 45% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 0% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 20% | 100% |
-| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 33% | 0% |
+| `deepseek/deepseek-chat-v3.1` | `siliconflow/fp8` | SiliconFlow | 31% | 0% |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 47% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-4-argon` | `google-vertex/global/priority` | Google | 0% | 0% |
+| `moonshotai/kimi-k3` | `chutes/mxfp4` | Chutes | 0% | 0% |
+| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 30% | n/a |
 | `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 14% | 50% |
+| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `z-ai/glm-5.4` | `amazon-bedrock/global` | Amazon Bedrock | 53% | 0% |
+| `z-ai/glm-5.4` | `amazon-bedrock/us` | Amazon Bedrock | 50% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

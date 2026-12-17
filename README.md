@@ -85,28 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-17T22:17:17+00:00 UTC)
+## Current status (2026-12-17T22:33:12+00:00 UTC)
 
 473 models polled, 1474 inference endpoints:
-up 1086, degraded 26, down 13, idle 349.
+up 1052, degraded 40, down 9, idle 373.
 
-Currently down (13):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/ergo-1.0` | `morph/fp4` | Morph | n/a | n/a |
-| `deepseek/deepseek-v4.1-flash` | `makora/fp8` | Makora | 43% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214` | `coreweave/fp8` | CoreWeave | 77% | 100% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 50% | n/a |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 42% | 100% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 55% | 20% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 8% | 0% |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 57% | n/a |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 50% | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 25% | 25% |
+| `openai/gpt-5` | `azure` | Azure | 77% | 100% |
 | `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | 100% |
-| `z-ai/glm-5.3-flash` | `relace/fp4` | Relace | 60% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

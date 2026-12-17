@@ -85,30 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-17T17:01:11+00:00 UTC)
+## Current status (2026-12-17T17:18:07+00:00 UTC)
 
 473 models polled, 1472 inference endpoints:
-up 1072, degraded 36, down 15, idle 349.
+up 1073, degraded 36, down 12, idle 351.
 
-Currently down (15):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `siliconflow/fp8` | SiliconFlow | 47% | 100% |
-| `deepseek/deepseek-v4.1-flash-1214` | `morph/fp8` | Morph | 60% | 100% |
-| `deepseek/deepseek-v4.1-flash-1214` | `cohere/fp8` | Cohere | 50% | 100% |
-| `deepseek/deepseek-v4.1-flash-1214` | `fireworks/us` | Fireworks | 57% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 30% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214` | `cohere/fp8` | Cohere | 87% | 100% |
+| `deepseek/deepseek-v4.1-flash-1214` | `morph/fast` | Morph | 77% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 33% | 40% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 24% | 100% |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | n/a | n/a |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 43% | 100% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 33% | n/a |
-| `qwen/qwen4-35b-a3b` | `chutes/fp4` | Chutes | 71% | 100% |
-| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 83% | 100% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 80% | 100% |
+| `openai/gpt-5.6-sol` | `amazon-bedrock/global` | Amazon Bedrock | 0% | n/a |
+| `qwen/qwen4-35b-a3b` | `chutes/fp4` | Chutes | 54% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 81% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

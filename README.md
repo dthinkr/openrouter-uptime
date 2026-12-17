@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-17T02:02:32+00:00 UTC)
+## Current status (2026-12-17T02:17:21+00:00 UTC)
 
 473 models polled, 1473 inference endpoints:
-up 1065, degraded 24, down 16, idle 368.
+up 1051, degraded 32, down 17, idle 373.
 
-Currently down (16):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1214` | `morph/fast` | Morph | 50% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `morph/fast` | Morph | 45% | 100% |
+| `deepseek/deepseek-v4.1-flash-1214` | `morph/fast` | Morph | 10% | n/a |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
 | `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | n/a | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 18% | 40% |
 | `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | n/a |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
 | `moonshotai/kimi-k3.1-pro` | `relace/prime` | Relace | n/a | n/a |
+| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | n/a | n/a |
 | `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | n/a | n/a |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 45% | n/a |
 | `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | n/a |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | n/a | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 85% | 100% |
-| plus 1 more | | | | |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 55% | 0% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | 100% |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

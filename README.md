@@ -85,29 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-17T08:45:59+00:00 UTC)
+## Current status (2026-12-17T09:02:36+00:00 UTC)
 
-472 models polled, 1471 inference endpoints:
-up 1058, degraded 36, down 14, idle 363.
+472 models polled, 1472 inference endpoints:
+up 1055, degraded 36, down 17, idle 364.
 
-Currently down (14):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1214` | `inference-net/fp8/us` | InferenceNet | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214` | `inference-net/fp8` | InferenceNet | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214` | `doubleword/fp4/us` | Doubleword | 75% | 50% |
-| `deepseek/deepseek-v4.1-flash-1214` | `doubleword/fp4` | Doubleword | 71% | 33% |
-| `deepseek/deepseek-v4.1-flash-1214` | `cohere/fp8` | Cohere | 57% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214` | `makora/fp8` | Makora | 44% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214` | `krea/fp8` | Krea | 60% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214` | `inference-net/fp8/us` | InferenceNet | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `inference-net/fp8` | InferenceNet | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `doubleword/fp4/us` | Doubleword | 30% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `doubleword/fp4` | Doubleword | 30% | 100% |
+| `deepseek/deepseek-v4.1-flash-1214` | `cohere/fp8` | Cohere | 40% | 100% |
+| `deepseek/deepseek-v4.1-flash-1214` | `makora/fp8` | Makora | 42% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 27% | 100% |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | n/a |
-| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 17% | 20% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 43% | 50% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 67% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | 0% |
+| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 11% | n/a |
+| `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 50% | 100% |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

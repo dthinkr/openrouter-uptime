@@ -85,25 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-17T20:00:57+00:00 UTC)
+## Current status (2026-12-17T20:15:41+00:00 UTC)
 
 473 models polled, 1469 inference endpoints:
-up 1071, degraded 36, down 10, idle 352.
+up 1055, degraded 38, down 14, idle 362.
 
-Currently down (10):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/ergo-1.0` | `morph/fp4` | Morph | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214` | `inference-net/fp8/us` | InferenceNet | 60% | 80% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 40% | n/a |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 5% | 50% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 100% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `coreweave/fp8` | CoreWeave | 27% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214` | `fireworks/us` | Fireworks | 90% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 53% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 53% | 0% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 13% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | n/a | n/a |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
 | `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
-| `z-ai/glm-5.3-flash` | `relace/fp4` | Relace | 61% | 100% |
+| `qwen/qwen3.5-9b` | `together` | Together | 25% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 93% | 60% |
+| `z-ai/glm-5.3-flash` | `ionstream/nvfp4` | Ionstream | 62% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

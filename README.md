@@ -85,30 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-17T00:32:18+00:00 UTC)
+## Current status (2026-12-17T00:48:02+00:00 UTC)
 
 473 models polled, 1470 inference endpoints:
-up 1076, degraded 29, down 15, idle 350.
+up 1052, degraded 25, down 16, idle 377.
 
-Currently down (15):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-pro-0813` | `inworld` | Inworld | 0% | n/a |
+| `deepseek/deepseek-v4-pro-0813` | `inworld` | Inworld | 11% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `cohere/fp8` | Cohere | 63% | 0% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 67% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-4-argon` | `google-vertex/global/priority` | Google | 0% | n/a |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 100% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
 | `moonshotai/kimi-k3` | `relace/fp4` | Relace | 0% | n/a |
 | `moonshotai/kimi-k3.1-pro` | `relace/prime` | Relace | n/a | n/a |
 | `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | n/a | n/a |
+| `openai/gpt-6.1-sol` | `openai/flex` | OpenAI | 10% | 20% |
 | `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
-| `qwen/qwen3-coder-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 80% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/flex` | PrimeIntellect | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/us/spot` | Fireworks | 97% | 80% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `thinkingmachines/inkling-2-mini` | `deepinfra/fp4` | DeepInfra | 90% | 40% |
+| `z-ai/glm-5.3-flash` | `cohere/nvfp4` | Cohere | 90% | 100% |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

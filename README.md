@@ -85,31 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-17T08:00:39+00:00 UTC)
+## Current status (2026-12-17T08:16:55+00:00 UTC)
 
-472 models polled, 1472 inference endpoints:
-up 1057, degraded 25, down 16, idle 374.
+472 models polled, 1471 inference endpoints:
+up 1054, degraded 28, down 12, idle 377.
 
-Currently down (16):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `anthropic/claude-opus-5.5` | `amazon-bedrock` | Amazon Bedrock | 70% | 100% |
-| `cohere/command-r-08-2024` | `cohere` | Cohere | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1214` | `wafer/mxfp4` | Wafer | 87% | 100% |
 | `deepseek/deepseek-v4.1-flash-1214` | `inference-net/fp8/us` | InferenceNet | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash-1214` | `inference-net/fp8` | InferenceNet | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214` | `cohere/fp8` | Cohere | 50% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214` | `cohere/fp8` | Cohere | 10% | 60% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 13% | 0% |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | n/a | n/a |
-| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 13% | 40% |
-| `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
+| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | n/a |
+| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 20% | 20% |
 | `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3.8-27b` | `pearl-research/fp8` | Pearl Research | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 90% | 100% |
-| plus 1 more | | | | |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 23% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

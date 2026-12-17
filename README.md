@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T23:47:58+00:00 UTC)
+## Current status (2026-12-17T00:00:40+00:00 UTC)
 
 473 models polled, 1479 inference endpoints:
-up 1055, degraded 22, down 16, idle 386.
+up 1049, degraded 22, down 18, idle 390.
 
-Currently down (16):
+Currently down (18):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-pro` | `inworld` | Inworld | 41% | n/a |
-| `deepseek/deepseek-v4-pro-0813` | `inworld` | Inworld | 22% | n/a |
-| `deepseek/deepseek-v4.1-flash-1214` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `deepseek/deepseek-v4-pro` | `inworld` | Inworld | 0% | n/a |
+| `deepseek/deepseek-v4-pro-0813` | `inworld` | Inworld | 0% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 20% | 0% |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
 | `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 25% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `relace/prime` | Relace | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | 0% |
-| `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
+| `moonshotai/kimi-k3.1-pro` | `relace/prime` | Relace | n/a | n/a |
+| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | n/a | n/a |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
 | `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 25% | 0% |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 100% | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 45% | n/a |
-| plus 1 more | | | | |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 38% | 50% |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 33% | 100% |
+| plus 3 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

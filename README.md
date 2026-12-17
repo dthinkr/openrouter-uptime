@@ -85,25 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-17T18:15:49+00:00 UTC)
+## Current status (2026-12-17T18:30:53+00:00 UTC)
 
 473 models polled, 1470 inference endpoints:
-up 1068, degraded 29, down 10, idle 363.
+up 1065, degraded 28, down 8, idle 369.
 
-Currently down (10):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 20% | 0% |
+| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 3% | 0% |
 | `deepseek/deepseek-v4.1-flash-1017` | `cohere/fp8` | Cohere | 3% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214` | `makora/fp8` | Makora | 50% | 100% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 44% | 0% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 29% | 100% |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 47% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 50% | 100% |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
 | `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 50% | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 29% | 40% |
+| `qwen/qwen3.5-9b` | `together` | Together | 21% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

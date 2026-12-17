@@ -85,25 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-17T09:31:00+00:00 UTC)
+## Current status (2026-12-17T09:47:38+00:00 UTC)
 
 472 models polled, 1471 inference endpoints:
-up 1067, degraded 28, down 10, idle 366.
+up 1070, degraded 30, down 11, idle 360.
 
-Currently down (10):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1214` | `inference-net/fp8` | InferenceNet | 38% | 100% |
-| `deepseek/deepseek-v4.1-flash-1214` | `cohere/fp8` | Cohere | 73% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 57% | 60% |
+| `deepseek/deepseek-v4.1-flash-1214` | `inference-net/fp8` | InferenceNet | 67% | 100% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 63% | 100% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 37% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 7% | 20% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 27% | 100% |
+| `google/gemma-4-31b-it` | `featherless/fp8` | Featherless | 43% | 0% |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | n/a |
 | `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

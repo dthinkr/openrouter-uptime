@@ -85,25 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-17T22:47:33+00:00 UTC)
+## Current status (2026-12-17T23:02:41+00:00 UTC)
 
-471 models polled, 1472 inference endpoints:
-up 1044, degraded 43, down 10, idle 375.
+471 models polled, 1473 inference endpoints:
+up 1056, degraded 31, down 9, idle 377.
 
-Currently down (10):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/ergo-1.0` | `morph/fp4` | Morph | n/a | n/a |
 | `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
 | `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 6% | 0% |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 53% | 40% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 25% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 9% | 25% |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 43% | 0% |
+| `openai/gpt-5-nano` | `azure` | Azure | 60% | 0% |
 | `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 67% | 0% |
-| `qwen/qwen4-35b-a3b` | `chutes/fp4` | Chutes | 0% | n/a |
-| `tencent/hy4-flash` | `deepinfra/fp8` | DeepInfra | 59% | 50% |
+| `qwen/qwen3.5-9b` | `together` | Together | 43% | n/a |
+| `tencent/hy4-flash` | `deepinfra/fp8` | DeepInfra | 56% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

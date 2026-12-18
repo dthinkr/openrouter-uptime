@@ -85,22 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T13:16:50+00:00 UTC)
+## Current status (2026-12-18T13:30:45+00:00 UTC)
 
 472 models polled, 1485 inference endpoints:
-up 1092, degraded 31, down 7, idle 355.
+up 1075, degraded 35, down 8, idle 367.
 
-Currently down (7):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 60% | 40% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
 | `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 50% | 0% |
-| `google/gemma-4-26b-a4b-it` | `coreweave/bf16` | CoreWeave | 37% | 100% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 83% | n/a |
-| `z-ai/glm-5.2` | `streamlake/fp8` | StreamLake | 67% | 100% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 50% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 25% | 0% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 17% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

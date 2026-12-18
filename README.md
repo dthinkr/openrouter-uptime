@@ -85,27 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T04:02:01+00:00 UTC)
+## Current status (2026-12-18T04:17:09+00:00 UTC)
 
 472 models polled, 1479 inference endpoints:
-up 1047, degraded 32, down 12, idle 388.
+up 1052, degraded 34, down 8, idle 385.
 
-Currently down (12):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | 100% |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
 | `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
 | `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
-| `qwen/qwen3-32b` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 25% | 0% |
-| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/fast` | PrimeIntellect | 100% | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 70% | 40% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 7% | 0% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 70% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 3% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

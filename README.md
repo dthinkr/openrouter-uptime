@@ -85,24 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T11:18:13+00:00 UTC)
+## Current status (2026-12-18T11:32:33+00:00 UTC)
 
 472 models polled, 1485 inference endpoints:
-up 1079, degraded 32, down 9, idle 365.
+up 1072, degraded 30, down 10, idle 373.
 
-Currently down (9):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 21% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214` | `primalabs/mxfp4` | PrimaLabs | 50% | n/a |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 23% | 20% |
 | `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 7% | 20% |
+| `minimax/minimax-m4` | `fireworks` | Fireworks | 53% | 20% |
 | `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `ambient/fp8` | Ambient | 57% | n/a |
-| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 36% | 0% |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 61% | 100% |
+| `qwen/qwen3.6-27b` | `deepinfra/fp8` | DeepInfra | 58% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 38% | n/a |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 57% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

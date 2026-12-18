@@ -85,19 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T06:32:42+00:00 UTC)
+## Current status (2026-12-18T06:47:19+00:00 UTC)
 
 472 models polled, 1481 inference endpoints:
-up 1054, degraded 31, down 4, idle 392.
+up 1055, degraded 27, down 6, idle 393.
 
-Currently down (4):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 33% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
 | `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 50% | 100% |
-| `z-ai/glm-5.1` | `alibaba/fp8` | Alibaba | 86% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 14% | 0% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 89% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

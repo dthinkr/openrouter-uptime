@@ -85,29 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T00:32:34+00:00 UTC)
+## Current status (2026-12-18T00:47:47+00:00 UTC)
 
 471 models polled, 1475 inference endpoints:
-up 1062, degraded 28, down 14, idle 371.
+up 1053, degraded 26, down 13, idle 383.
 
-Currently down (14):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `morph/fp4` | Morph | n/a | n/a |
-| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `amazon/ergo-1.0` | `particle-ai/mxfp4` | Particle AI | 90% | n/a |
+| `amazon/ergo-1.0` | `morph/fp4` | Morph | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214` | `inferact-vllm/openrouter` | Inferact vLLM | 70% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 75% | 100% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 18% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 57% | n/a |
-| `moonshotai/kimi-k3` | `chutes/mxfp4` | Chutes | 0% | 0% |
-| `openai/gpt-5-nano` | `azure` | Azure | 7% | 40% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 20% | n/a |
-| `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 89% | n/a |
-| `z-ai/glm-5.3-flash` | `doubleword/fp4` | Doubleword | 77% | 100% |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 60% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `moonshotai/kimi-k3` | `chutes/mxfp4` | Chutes | 0% | n/a |
+| `openai/gpt-5` | `azure` | Azure | 73% | 20% |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 14% | 0% |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 50% | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 76% | n/a |
+| `z-ai/glm-5.2` | `deepinfra/fp4/priority` | DeepInfra | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

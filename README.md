@@ -85,20 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T02:01:27+00:00 UTC)
+## Current status (2026-12-18T02:17:01+00:00 UTC)
 
-472 models polled, 1478 inference endpoints:
-up 1048, degraded 32, down 6, idle 392.
+472 models polled, 1479 inference endpoints:
+up 1045, degraded 34, down 7, idle 393.
 
-Currently down (6):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `morph/fp4` | Morph | 100% | 100% |
 | `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214` | `fireworks/us/spot` | Fireworks | 63% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 100% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `fireworks/us/spot` | Fireworks | 39% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `cohere/fp8` | Cohere | 67% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 55% | 60% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 50% | n/a |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
 | `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

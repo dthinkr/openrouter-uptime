@@ -85,23 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T14:30:49+00:00 UTC)
+## Current status (2026-12-18T14:48:36+00:00 UTC)
 
 472 models polled, 1484 inference endpoints:
-up 1080, degraded 34, down 8, idle 362.
+up 1092, degraded 29, down 11, idle 352.
 
-Currently down (8):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 70% | 80% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 6% | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 27% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 50% | n/a |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 25% | 0% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 73% | 60% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 63% | 100% |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 14% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 41% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 27% | 100% |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 29% | 0% |
+| `scaledown/toolcall-fast:free` | `scaledown/us` | ScaleDown | 63% | 100% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 47% | 40% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 57% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

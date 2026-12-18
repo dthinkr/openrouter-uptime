@@ -85,23 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T21:03:05+00:00 UTC)
+## Current status (2026-12-18T21:17:52+00:00 UTC)
 
-475 models polled, 1493 inference endpoints:
-up 1086, degraded 34, down 8, idle 365.
+475 models polled, 1492 inference endpoints:
+up 1079, degraded 40, down 8, idle 365.
 
 Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 38% | 0% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 29% | 0% |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `z-ai/glm-5.3` | `digitalocean` | DigitalOcean | 75% | n/a |
-| `z-ai/glm-5.3` | `parasail/fast` | Parasail | 33% | n/a |
-| `z-ai/glm-5.3-flash` | `dekallm` | DekaLLM | 91% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/us/spot` | Fireworks | 88% | 100% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 25% | 0% |
+| `qwen/qwen3.5-9b` | `together` | Together | 42% | 100% |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | n/a | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 97% | 100% |
+| `z-ai/glm-5.3-flash` | `dekallm` | DekaLLM | 71% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/us/spot` | Fireworks | 73% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,25 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T00:16:23+00:00 UTC)
+## Current status (2026-12-18T00:32:34+00:00 UTC)
 
 471 models polled, 1475 inference endpoints:
-up 1061, degraded 27, down 10, idle 377.
+up 1062, degraded 28, down 14, idle 371.
 
-Currently down (10):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/ergo-1.0` | `morph/fp4` | Morph | n/a | n/a |
 | `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 71% | 100% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 85% | n/a |
-| `openai/gpt-5-nano` | `azure` | Azure | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 43% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214` | `inferact-vllm/openrouter` | Inferact vLLM | 70% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 75% | 100% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 18% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 57% | n/a |
+| `moonshotai/kimi-k3` | `chutes/mxfp4` | Chutes | 0% | 0% |
+| `openai/gpt-5-nano` | `azure` | Azure | 7% | 40% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 20% | n/a |
 | `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 93% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 89% | n/a |
+| `z-ai/glm-5.3-flash` | `doubleword/fp4` | Doubleword | 77% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,18 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T05:33:32+00:00 UTC)
+## Current status (2026-12-18T05:46:11+00:00 UTC)
 
 472 models polled, 1479 inference endpoints:
-up 1066, degraded 27, down 3, idle 383.
+up 1061, degraded 28, down 7, idle 383.
 
-Currently down (3):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | 100% |
 | `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 47% | 100% |
 | `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
+| `qwen/qwen3.6-35b-a3b` | `coreweave/fp8` | CoreWeave | 43% | 20% |
 | `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 85% | 50% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

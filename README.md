@@ -85,25 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T00:00:42+00:00 UTC)
+## Current status (2026-12-18T00:16:23+00:00 UTC)
 
 471 models polled, 1475 inference endpoints:
-up 1050, degraded 23, down 10, idle 392.
+up 1061, degraded 27, down 10, idle 377.
 
 Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/ergo-1.0` | `morph/fp4` | Morph | n/a | n/a |
+| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
 | `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 53% | n/a |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 71% | 100% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 85% | n/a |
 | `openai/gpt-5-nano` | `azure` | Azure | 0% | 0% |
-| `openai/gpt-5.4` | `azure` | Azure | 50% | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 43% | 0% |
 | `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 43% | 0% |
-| `qwen/qwen3.5-9b` | `together` | Together | 83% | 100% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 89% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 93% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

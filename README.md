@@ -85,24 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T12:30:42+00:00 UTC)
+## Current status (2026-12-18T12:48:15+00:00 UTC)
 
 472 models polled, 1484 inference endpoints:
-up 1078, degraded 32, down 9, idle 365.
+up 1073, degraded 24, down 10, idle 377.
 
-Currently down (9):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 50% | 20% |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 60% | 60% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 55% | 100% |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 20% | 0% |
 | `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `minimax/minimax-m4` | `fireworks` | Fireworks | 60% | 0% |
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 29% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 29% | 0% |
-| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 50% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 3% | 20% |
+| `google/gemma-4-26b-a4b-it` | `coreweave/bf16` | CoreWeave | 37% | 0% |
+| `google/gemma-4-26b-a4b-it` | `google-vertex/global` | Google | 70% | 100% |
+| `minimax/minimax-m4` | `fireworks` | Fireworks | 70% | 100% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 44% | n/a |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 40% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

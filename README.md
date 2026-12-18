@@ -85,26 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T14:48:36+00:00 UTC)
+## Current status (2026-12-18T15:02:55+00:00 UTC)
 
 472 models polled, 1484 inference endpoints:
-up 1092, degraded 29, down 11, idle 352.
+up 1099, degraded 26, down 11, idle 348.
 
 Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 63% | 100% |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 14% | n/a |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 41% | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 27% | 100% |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 29% | 0% |
-| `scaledown/toolcall-fast:free` | `scaledown/us` | ScaleDown | 63% | 100% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 47% | 40% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 57% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 60% | 75% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 50% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 9% | 0% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 67% | 80% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 100% | n/a |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 62% | 100% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 73% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | n/a |
+| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 62% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 9% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

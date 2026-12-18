@@ -85,25 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T14:00:52+00:00 UTC)
+## Current status (2026-12-18T14:17:17+00:00 UTC)
 
-472 models polled, 1485 inference endpoints:
-up 1084, degraded 27, down 10, idle 364.
+472 models polled, 1484 inference endpoints:
+up 1086, degraded 32, down 6, idle 360.
 
-Currently down (10):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
-| `google/gemini-3.6-flash` | `google-ai-studio/flex` | Google AI Studio | 33% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 10% | 50% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | 0% |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `openai/gpt-5.6-sol` | `amazon-bedrock/global` | Amazon Bedrock | 0% | n/a |
+| `google/gemini-3.6-flash` | `google-ai-studio/flex` | Google AI Studio | 37% | 40% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 10% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 33% | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 72% | 0% |
 | `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 20% | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `z-ai/glm-5.3` | `fireworks/fast` | Fireworks | 0% | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | n/a | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

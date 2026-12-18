@@ -85,24 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T11:47:14+00:00 UTC)
+## Current status (2026-12-18T12:02:16+00:00 UTC)
 
 472 models polled, 1485 inference endpoints:
-up 1080, degraded 25, down 9, idle 371.
+up 1076, degraded 25, down 10, idle 374.
 
-Currently down (9):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 31% | 50% |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 17% | 0% |
 | `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 10% | 20% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | n/a | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 47% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 3% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `nex-agi/mxfp4` | Nex AGI | 58% | n/a |
+| `openai/gpt-5.6-sol` | `amazon-bedrock/global` | Amazon Bedrock | 40% | n/a |
+| `qwen/qwen3.5-9b` | `together` | Together | 53% | 67% |
+| `qwen/qwen3.6-35b-a3b` | `ambient/fp8` | Ambient | 33% | 50% |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 0% | 0% |
 | `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 62% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

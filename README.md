@@ -85,27 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-17T23:47:03+00:00 UTC)
+## Current status (2026-12-18T00:00:42+00:00 UTC)
 
-471 models polled, 1474 inference endpoints:
-up 1047, degraded 30, down 12, idle 385.
+471 models polled, 1475 inference endpoints:
+up 1050, degraded 23, down 10, idle 392.
 
-Currently down (12):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/ergo-1.0` | `morph/fp4` | Morph | n/a | n/a |
-| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 7% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
 | `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 56% | 100% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 73% | 100% |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 53% | n/a |
 | `openai/gpt-5-nano` | `azure` | Azure | 0% | 0% |
+| `openai/gpt-5.4` | `azure` | Azure | 50% | n/a |
 | `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `qwen/qwen3.5-9b` | `together` | Together | 33% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 92% | 100% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 43% | 0% |
+| `qwen/qwen3.5-9b` | `together` | Together | 83% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 89% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

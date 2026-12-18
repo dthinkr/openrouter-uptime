@@ -85,23 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T01:46:01+00:00 UTC)
+## Current status (2026-12-18T02:01:27+00:00 UTC)
 
 472 models polled, 1478 inference endpoints:
-up 1050, degraded 35, down 8, idle 385.
+up 1048, degraded 32, down 6, idle 392.
 
-Currently down (8):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `morph/fp4` | Morph | n/a | n/a |
+| `amazon/ergo-1.0` | `morph/fp4` | Morph | 100% | 100% |
 | `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/spot` | Fireworks | 55% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 0% | n/a |
-| `openai/gpt-5` | `azure` | Azure | 80% | 100% |
-| `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 77% | 100% |
+| `deepseek/deepseek-v4.1-flash-1214` | `fireworks/us/spot` | Fireworks | 63% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 100% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

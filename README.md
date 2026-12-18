@@ -85,21 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T20:47:52+00:00 UTC)
+## Current status (2026-12-18T21:03:05+00:00 UTC)
 
-475 models polled, 1492 inference endpoints:
-up 1077, degraded 40, down 6, idle 369.
+475 models polled, 1493 inference endpoints:
+up 1086, degraded 34, down 8, idle 365.
 
-Currently down (6):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | 50% |
-| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 33% | 100% |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 36% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 29% | 0% |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 0% | n/a |
 | `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `dekallm` | DekaLLM | 97% | 80% |
+| `z-ai/glm-5.3` | `digitalocean` | DigitalOcean | 75% | n/a |
+| `z-ai/glm-5.3` | `parasail/fast` | Parasail | 33% | n/a |
+| `z-ai/glm-5.3-flash` | `dekallm` | DekaLLM | 91% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/us/spot` | Fireworks | 88% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

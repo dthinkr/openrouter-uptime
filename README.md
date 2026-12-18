@@ -85,18 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T22:31:51+00:00 UTC)
+## Current status (2026-12-18T22:46:46+00:00 UTC)
 
-477 models polled, 1495 inference endpoints:
-up 1093, degraded 33, down 3, idle 366.
+477 models polled, 1498 inference endpoints:
+up 1077, degraded 24, down 6, idle 391.
 
-Currently down (3):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `minimax/minimax-m3` | `coreweave/fp4` | CoreWeave | 21% | 0% |
+| `google/gemma-4-26b-a4b-it` | `google-vertex/global` | Google | 81% | 60% |
+| `google/gemma-4-31b-it` | `inworld` | Inworld | 90% | 100% |
+| `minimax/minimax-m3` | `coreweave/fp4` | CoreWeave | 0% | 0% |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 40% | 100% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | n/a | n/a |
+| `qwen/qwen4-max` | `alibaba` | Alibaba | 67% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

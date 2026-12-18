@@ -85,21 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T03:00:47+00:00 UTC)
+## Current status (2026-12-18T03:17:20+00:00 UTC)
 
-472 models polled, 1480 inference endpoints:
-up 1046, degraded 26, down 6, idle 402.
+472 models polled, 1481 inference endpoints:
+up 1068, degraded 30, down 10, idle 373.
 
-Currently down (6):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 90% | 100% |
+| `deepseek/deepseek-v4-pro-0813` | `streamlake` | StreamLake | 90% | 40% |
+| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 97% | 80% |
 | `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
 | `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
+| `qwen/qwen3-coder-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
 | `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `writer/palmyra-x5` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 10% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `doubleword/fp4` | Doubleword | 58% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

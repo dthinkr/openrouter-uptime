@@ -85,29 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-19T09:16:17+00:00 UTC)
+## Current status (2026-12-19T09:30:39+00:00 UTC)
 
 479 models polled, 1501 inference endpoints:
-up 1053, degraded 26, down 14, idle 408.
+up 1060, degraded 17, down 15, idle 409.
 
-Currently down (14):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash` | `fireworks/us/spot` | Fireworks | 90% | 100% |
-| `deepseek/deepseek-v4.1-flash` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
-| `deepseek/deepseek-v4.1-flash` | `fireworks/us` | Fireworks | 71% | 100% |
-| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 68% | 20% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 57% | 100% |
-| `minimax/minimax-m4` | `fireworks` | Fireworks | 93% | 60% |
-| `minimax/minimax-m4` | `minimax` | Minimax | 87% | 60% |
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 9% | n/a |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 56% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 55% | n/a |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 67% | 100% |
+| `minimax/minimax-m4` | `fireworks` | Fireworks | 50% | 40% |
+| `minimax/minimax-m4` | `minimax` | Minimax | 40% | 20% |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 40% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 33% | 0% |
+| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 19% | 0% |
 | `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `ricursiveai/ripple-65b-preview` | `together` | Together | 20% | n/a |
+| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
+| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | 0% |
+| `ricursiveai/ripple-65b-preview` | `together` | Together | 14% | 100% |
 | `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 52% | 100% |
+| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 92% | 100% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 61% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

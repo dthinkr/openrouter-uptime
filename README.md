@@ -85,28 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-19T08:46:01+00:00 UTC)
+## Current status (2026-12-19T09:00:48+00:00 UTC)
 
 479 models polled, 1499 inference endpoints:
-up 1046, degraded 27, down 13, idle 413.
+up 1045, degraded 28, down 12, idle 414.
 
-Currently down (13):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash` | `fireworks/spot` | Fireworks | 90% | 40% |
-| `deepseek/deepseek-v4.1-flash` | `fireworks/us/spot` | Fireworks | 93% | 60% |
-| `deepseek/deepseek-v4.1-flash` | `siliconflow/fp8` | SiliconFlow | 10% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `fireworks` | Fireworks | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `fireworks/us` | Fireworks | 75% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214` | `siliconflow/fp8` | SiliconFlow | 24% | 0% |
-| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 59% | 100% |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 63% | 0% |
+| `deepseek/deepseek-v4.1-flash` | `fireworks/spot` | Fireworks | 83% | 100% |
+| `deepseek/deepseek-v4.1-flash` | `fireworks/us/spot` | Fireworks | 83% | 100% |
+| `deepseek/deepseek-v4.1-flash` | `siliconflow/fp8` | SiliconFlow | 12% | n/a |
+| `deepseek/deepseek-v4.1-flash` | `fireworks` | Fireworks | 60% | n/a |
+| `deepseek/deepseek-v4.1-flash` | `fireworks/us` | Fireworks | 20% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `siliconflow/fp8` | SiliconFlow | 48% | 100% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 63% | 100% |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 17% | 0% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 37% | 0% |
-| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/spot/flex` | Fireworks | 47% | n/a |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 61% | 100% |
+| `ricursiveai/ripple-65b-preview` | `together` | Together | 100% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | 0% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 59% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,30 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-19T04:17:03+00:00 UTC)
+## Current status (2026-12-19T04:31:15+00:00 UTC)
 
-476 models polled, 1493 inference endpoints:
-up 1038, degraded 24, down 15, idle 416.
+477 models polled, 1494 inference endpoints:
+up 1048, degraded 28, down 10, idle 408.
 
-Currently down (15):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 67% | 0% |
-| `google/gemma-4-26b-a4b-it` | `inworld` | Inworld | 90% | 40% |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 67% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `relace/prime` | Relace | 0% | n/a |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 29% | n/a |
+| `google/gemma-4-26b-a4b-it` | `inworld` | Inworld | 74% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 20% | 20% |
-| `perplexity/sonar-deep-research` | `perplexity` | Perplexity | 0% | n/a |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 20% | 0% |
 | `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/fp8` | PrimeIntellect | 67% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | n/a | n/a |
+| `qwen/qwen3.5-9b` | `together` | Together | 0% | 0% |
 | `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 20% | 0% |
-| `z-ai/glm-5.3-flash` | `wafer/nvfp4` | Wafer | 82% | 100% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 14% | n/a |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 55% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 17% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 33% | 100% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 61% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

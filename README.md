@@ -85,25 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-19T04:31:15+00:00 UTC)
+## Current status (2026-12-19T04:48:09+00:00 UTC)
 
-477 models polled, 1494 inference endpoints:
-up 1048, degraded 28, down 10, idle 408.
+477 models polled, 1495 inference endpoints:
+up 1057, degraded 23, down 13, idle 402.
 
-Currently down (10):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 29% | n/a |
-| `google/gemma-4-26b-a4b-it` | `inworld` | Inworld | 74% | n/a |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 67% | 60% |
+| `google/gemma-4-26b-a4b-it` | `inworld` | Inworld | 50% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 20% | 0% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 0% | 0% |
+| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 89% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
 | `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 0% | 0% |
+| `qwen/qwen3.5-9b` | `together` | Together | 29% | 50% |
 | `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 17% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 33% | 100% |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 61% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 7% | 0% |
+| `z-ai/glm-5.3` | `fireworks/us/spot` | Fireworks | 14% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 25% | 0% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 59% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

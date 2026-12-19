@@ -85,22 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-19T00:17:32+00:00 UTC)
+## Current status (2026-12-19T00:32:43+00:00 UTC)
 
-477 models polled, 1497 inference endpoints:
-up 1075, degraded 32, down 7, idle 383.
+478 models polled, 1498 inference endpoints:
+up 1076, degraded 34, down 6, idle 382.
 
-Currently down (7):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 57% | 100% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 40% | n/a |
 | `qwen/qwen3.6-35b-a3b` | `primeintellect/flex` | PrimeIntellect | 0% | n/a |
-| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | n/a | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 33% | 100% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 25% | 50% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `wafer/us` | Wafer | 57% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 48% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

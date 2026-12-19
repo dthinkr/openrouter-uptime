@@ -85,26 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-19T02:47:43+00:00 UTC)
+## Current status (2026-12-19T03:00:52+00:00 UTC)
 
-475 models polled, 1492 inference endpoints:
-up 1039, degraded 20, down 11, idle 422.
+475 models polled, 1491 inference endpoints:
+up 1031, degraded 24, down 10, idle 426.
 
-Currently down (11):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 83% | 0% |
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 45% | 0% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 80% | 100% |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 0% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 23% | 40% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 43% | 67% |
-| `qwen/qwen3.5-9b` | `together` | Together | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8` | DeepInfra | 14% | 100% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 42% | 33% |
-| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 0% | 0% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 30% | 40% |
+| `qwen/qwen3-30b-a3b-instruct-2507` | `nebius/fp8` | Nebius | 90% | 80% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 44% | 50% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 50% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/spot/flex` | Fireworks | 40% | 20% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 29% | 20% |
+| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 3% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,30 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-19T04:00:52+00:00 UTC)
+## Current status (2026-12-19T04:17:03+00:00 UTC)
 
-475 models polled, 1492 inference endpoints:
-up 1020, degraded 22, down 15, idle 435.
+476 models polled, 1493 inference endpoints:
+up 1038, degraded 24, down 15, idle 416.
 
 Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 44% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `relace/prime` | Relace | 25% | n/a |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 67% | 0% |
+| `google/gemma-4-26b-a4b-it` | `inworld` | Inworld | 90% | 40% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 67% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `relace/prime` | Relace | 0% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 3% | 0% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 20% | 20% |
 | `perplexity/sonar-deep-research` | `perplexity` | Perplexity | 0% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/fp8` | PrimeIntellect | 57% | 67% |
+| `qwen/qwen3.6-35b-a3b` | `primeintellect/fp8` | PrimeIntellect | 67% | n/a |
 | `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | n/a | n/a |
-| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 75% | 100% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 17% | 0% |
-| `z-ai/glm-5.3-flash` | `wafer/us` | Wafer | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `wafer/nvfp4` | Wafer | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 10% | 0% |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 54% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 20% | 0% |
+| `z-ai/glm-5.3-flash` | `wafer/nvfp4` | Wafer | 82% | 100% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 14% | n/a |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 55% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

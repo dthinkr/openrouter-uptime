@@ -85,21 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-19T00:32:43+00:00 UTC)
+## Current status (2026-12-19T00:46:59+00:00 UTC)
 
 478 models polled, 1498 inference endpoints:
-up 1076, degraded 34, down 6, idle 382.
+up 1063, degraded 30, down 9, idle 396.
 
-Currently down (6):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 57% | 100% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 80% | 100% |
+| `meta-llama/llama-3.3-70b-instruct` | `deepinfra/turbo` | DeepInfra | 7% | 0% |
+| `moonshotai/kimi-k3` | `fireworks/us` | Fireworks | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `together` | Together | 47% | 100% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/flex` | PrimeIntellect | 0% | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `wafer/us` | Wafer | 57% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 48% | 40% |
+| `qwen/qwen3.5-9b` | `together` | Together | 50% | n/a |
+| `z-ai/glm-5.3` | `fireworks/us/spot` | Fireworks | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `wafer/us` | Wafer | 57% | 100% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 71% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

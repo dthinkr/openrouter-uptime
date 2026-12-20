@@ -85,26 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-20T02:03:03+00:00 UTC)
+## Current status (2026-12-20T02:17:25+00:00 UTC)
 
 479 models polled, 1500 inference endpoints:
-up 1035, degraded 20, down 11, idle 434.
+up 1036, degraded 19, down 14, idle 431.
 
-Currently down (11):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2` | `siliconflow/fp8` | SiliconFlow | 10% | 0% |
-| `deepseek/deepseek-v3.2-exp` | `siliconflow/fp8` | SiliconFlow | 7% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `together/fast` | Together | 0% | 0% |
+| `deepseek/deepseek-v3.2` | `siliconflow/fp8` | SiliconFlow | 27% | 100% |
+| `deepseek/deepseek-v3.2-exp` | `siliconflow/fp8` | SiliconFlow | 24% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `together/fast` | Together | 0% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 50% | 0% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 80% | 100% |
 | `moonshotai/kimi-k3.1-pro` | `relace/prime` | Relace | 0% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | n/a |
 | `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 29% | 0% |
 | `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 33% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 33% | 100% |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 57% | 100% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 40% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 30% | 0% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 58% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,21 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-20T01:18:18+00:00 UTC)
+## Current status (2026-12-20T01:31:33+00:00 UTC)
 
-479 models polled, 1500 inference endpoints:
-up 1030, degraded 26, down 6, idle 438.
+479 models polled, 1499 inference endpoints:
+up 1042, degraded 19, down 10, idle 428.
 
-Currently down (6):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v3.2` | `siliconflow/fp8` | SiliconFlow | 37% | 100% |
+| `deepseek/deepseek-v3.2-exp` | `siliconflow/fp8` | SiliconFlow | 38% | 100% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 67% | 20% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | n/a |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
+| `nvidia/nemotron-3.5-lightning` | `deepinfra/fp4` | DeepInfra | 0% | n/a |
 | `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
 | `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | n/a | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 53% | 60% |
+| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 13% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

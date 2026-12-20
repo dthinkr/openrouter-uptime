@@ -85,25 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-20T19:33:22+00:00 UTC)
+## Current status (2026-12-20T19:47:14+00:00 UTC)
 
 479 models polled, 1501 inference endpoints:
-up 1072, degraded 25, down 11, idle 393.
+up 1065, degraded 24, down 12, idle 400.
 
-Currently down (11):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4.1-flash-1214` | `primalabs/mxfp4` | PrimaLabs | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
-| `moonshotai/kimi-k3` | `sail-research/fp4` | Sail Research | 20% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | 100% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us/spot` | Fireworks | 56% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | n/a |
 | `openai/gpt-5.6-luna` | `azure` | Azure | 27% | 0% |
-| `openai/gpt-6.3-astra` | `google-vertex/global` | Google | 0% | n/a |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 33% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 33% | 40% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 40% | 20% |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

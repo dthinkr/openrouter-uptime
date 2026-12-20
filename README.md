@@ -85,28 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-20T03:01:38+00:00 UTC)
+## Current status (2026-12-20T03:18:15+00:00 UTC)
 
 479 models polled, 1500 inference endpoints:
-up 1040, degraded 25, down 13, idle 422.
+up 1034, degraded 28, down 14, idle 424.
 
-Currently down (13):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1214` | `fireworks/ultrafast` | Fireworks | 33% | 20% |
-| `google/gemini-3.6-flash` | `google-ai-studio/flex` | Google AI Studio | 47% | 20% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 50% | n/a |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 80% | 100% |
+| `deepseek/deepseek-v4.1-flash-1214` | `fireworks/ultrafast` | Fireworks | 20% | 60% |
+| `google/gemini-3.6-flash` | `google-ai-studio/flex` | Google AI Studio | 37% | 100% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 73% | 0% |
+| `meta/muse-spark-open` | `fireworks` | Fireworks | 88% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 25% | 50% |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 25% | 0% |
 | `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 90% | 40% |
-| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 0% | 0% |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 50% | 100% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 20% | n/a |
+| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 90% | 100% |
+| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 40% | 100% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 56% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

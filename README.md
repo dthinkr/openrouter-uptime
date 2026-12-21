@@ -85,26 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-21T13:03:04+00:00 UTC)
+## Current status (2026-12-21T13:16:35+00:00 UTC)
 
 482 models polled, 1504 inference endpoints:
-up 1089, degraded 31, down 11, idle 373.
+up 1084, degraded 31, down 11, idle 378.
 
 Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 89% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 89% | 100% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 31% | 33% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 27% | 0% |
+| `moonshotai/kimi-k3` | `makora/fp4` | Makora | 80% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | n/a |
-| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 25% | n/a |
-| `openai/gpt-6.3-astra` | `azure` | Azure | 62% | n/a |
-| `qwen/qwen3-32b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3.8-27b` | `crusoe/bf16` | Crusoe | 10% | 20% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 33% | 0% |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
+| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 100% | n/a |
+| `qwen/qwen3.8-27b` | `crusoe/bf16` | Crusoe | 37% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | n/a |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `crusoe/fp4` | Crusoe | 63% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

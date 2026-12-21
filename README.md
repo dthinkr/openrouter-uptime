@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-21T00:02:04+00:00 UTC)
+## Current status (2026-12-21T00:16:55+00:00 UTC)
 
 479 models polled, 1501 inference endpoints:
-up 1054, degraded 25, down 16, idle 406.
+up 1055, degraded 37, down 19, idle 390.
 
-Currently down (16):
+Currently down (19):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1214:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `primalabs/mxfp4` | PrimaLabs | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214:tee` | `chutes/fp8` | Chutes | 0% | 0% |
+| `google/gemini-3-flash-preview` | `google-vertex/global/flex` | Google | 25% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `doubleword/mxfp4/eu` | Doubleword | 83% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `doubleword/mxfp4` | Doubleword | 83% | 0% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | 67% |
-| `tencent/hy4` | `tencent/fp4` | Tencent | 28% | 25% |
+| `qwen/qwen3.6-35b-a3b` | `primeintellect/flex` | PrimeIntellect | 0% | n/a |
+| `tencent/hy4` | `tencent/fp4` | Tencent | 33% | 80% |
 | `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 0% | 0% |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 87% | 80% |
-| `z-ai/glm-5.3-flash` | `fireworks/us/spot` | Fireworks | 79% | 0% |
-| `z-ai/glm-5.3-flash` | `river` | River | 44% | n/a |
-| `z-ai/glm-5.3-flash` | `inworld` | Inworld | 77% | 100% |
-| `z-ai/glm-5.3-flash` | `fireworks` | Fireworks | 97% | 100% |
-| `z-ai/glm-5.3-flash` | `ionstream/nvfp4` | Ionstream | 83% | 0% |
-| plus 1 more | | | | |
+| `z-ai/glm-5.3-flash` | `fireworks/us/spot` | Fireworks | 78% | 100% |
+| `z-ai/glm-5.3-flash` | `river` | River | 0% | n/a |
+| plus 4 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

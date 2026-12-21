@@ -85,22 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-21T23:31:40+00:00 UTC)
+## Current status (2026-12-21T23:48:15+00:00 UTC)
 
-488 models polled, 1519 inference endpoints:
-up 1084, degraded 27, down 7, idle 399.
+488 models polled, 1522 inference endpoints:
+up 1083, degraded 23, down 10, idle 404.
 
-Currently down (7):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
-| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 28% | 100% |
+| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `deepinfra/bf16` | DeepInfra | 81% | 0% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl` | `primalabs/nvfp4` | PrimaLabs | 0% | 0% |
+| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 70% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 60% | n/a |
+| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 74% | 100% |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `z-ai/glm-5.3` | `fireworks/fast` | Fireworks | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,24 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-21T16:15:57+00:00 UTC)
+## Current status (2026-12-21T16:33:10+00:00 UTC)
 
-484 models polled, 1510 inference endpoints:
-up 1104, degraded 31, down 9, idle 364.
+484 models polled, 1507 inference endpoints:
+up 1110, degraded 29, down 9, idle 357.
 
 Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-pro-0813` | `parasail/fast` | Parasail | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 67% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | 100% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | n/a | n/a |
-| `tencent/hy4-flash` | `deepinfra/fp8` | DeepInfra | 73% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | 0% |
+| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 97% | 80% |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `kt` | KT | 17% | 0% |
-| `z-ai/glm-5.4` | `amazon-bedrock/global` | Amazon Bedrock | 13% | 80% |
-| `z-ai/glm-5.4` | `amazon-bedrock/us` | Amazon Bedrock | 4% | 33% |
+| `z-ai/glm-5.3-flash` | `kt` | KT | 0% | 0% |
+| `z-ai/glm-5.4` | `amazon-bedrock/global` | Amazon Bedrock | 63% | 100% |
+| `z-ai/glm-5.4` | `amazon-bedrock/us` | Amazon Bedrock | 40% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

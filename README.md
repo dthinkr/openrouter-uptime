@@ -85,24 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-21T20:03:05+00:00 UTC)
+## Current status (2026-12-21T20:17:08+00:00 UTC)
 
-487 models polled, 1512 inference endpoints:
-up 1100, degraded 20, down 10, idle 380.
+487 models polled, 1511 inference endpoints:
+up 1075, degraded 32, down 10, idle 392.
 
 Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | n/a |
+| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
+| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | n/a | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `mistral/fp8` | Mistral | 60% | 40% |
-| `minimax/minimax-m3.1-flash` | `inference-net/fp4/us` | InferenceNet | 100% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 33% | 20% |
+| `deepseek/deepseek-v4.1-flash-1017` | `mistral/fp8` | Mistral | 30% | 20% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 37% | 40% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 40% | n/a |
 | `z-ai/glm-5.1` | `baidu/fp8` | Baidu | n/a | n/a |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
 | `z-ai/glm-5.3-flash` | `kt` | KT | 7% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

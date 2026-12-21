@@ -85,24 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-21T19:16:48+00:00 UTC)
+## Current status (2026-12-21T19:30:55+00:00 UTC)
 
 485 models polled, 1508 inference endpoints:
-up 1104, degraded 18, down 11, idle 373.
+up 1085, degraded 29, down 10, idle 382.
 
-Currently down (11):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
-| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | n/a | n/a |
+| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | n/a | n/a |
+| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `mistral/fp8` | Mistral | 47% | 100% |
+| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/flex` | DeepInfra | 69% | 100% |
+| `minimax/minimax-m3.1-flash` | `inference-net/fp4/us` | InferenceNet | 50% | 50% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `tencent/hy4` | `together` | Together | 90% | 40% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 20% | 100% |
-| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 87% | 40% |
+| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 80% | 100% |
 | `z-ai/glm-5.1` | `baidu/fp8` | Baidu | n/a | n/a |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
 

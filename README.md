@@ -85,30 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-21T10:31:52+00:00 UTC)
+## Current status (2026-12-21T10:45:55+00:00 UTC)
 
 480 models polled, 1501 inference endpoints:
-up 1086, degraded 23, down 15, idle 377.
+up 1097, degraded 22, down 14, idle 368.
 
-Currently down (15):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 8% | 0% |
-| `google/gemini-4-hydrogen` | `google-ai-studio/priority` | Google AI Studio | 0% | 0% |
-| `minimax/minimax-m3` | `minimax` | Minimax | 70% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 68% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 25% | 67% |
+| `google/gemini-4-hydrogen` | `google-ai-studio/priority` | Google AI Studio | 0% | n/a |
+| `moonshotai/kimi-k3` | `fireworks/spot` | Fireworks | 75% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 54% | 20% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | n/a |
-| `openai/gpt-6.3-astra` | `azure` | Azure | 66% | 0% |
-| `qwen/qwen3.8-27b` | `wafer/fp8` | Wafer | 94% | 100% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 93% | 100% |
-| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 93% | 100% |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
+| `openai/gpt-6.3-astra` | `azure` | Azure | 14% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 85% | 0% |
+| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 93% | 60% |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/spot/flex` | Fireworks | 46% | 60% |
-| `z-ai/glm-5.3-flash` | `kt` | KT | 40% | 60% |
+| `z-ai/glm-5.3-flash` | `fireworks/spot/flex` | Fireworks | 47% | 100% |
+| `z-ai/glm-5.3-flash` | `kt` | KT | 23% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

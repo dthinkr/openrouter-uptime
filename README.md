@@ -85,27 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-21T09:16:23+00:00 UTC)
+## Current status (2026-12-21T09:32:38+00:00 UTC)
 
 480 models polled, 1500 inference endpoints:
-up 1100, degraded 29, down 12, idle 359.
+up 1103, degraded 33, down 13, idle 351.
 
-Currently down (12):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 11% | 33% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
-| `meta/muse-spark-open` | `modal` | Modal | 67% | 20% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-4-carbon` | `google-vertex/global` | Google | 53% | 100% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
+| `meta/muse-spark-open` | `modal` | Modal | 75% | 100% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | n/a |
-| `qwen/qwen3.8-27b` | `deepinfra/fp8` | DeepInfra | 48% | 33% |
-| `tencent/hy4-flash` | `deepinfra/fp8` | DeepInfra | 87% | 100% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 75% | n/a |
+| `qwen/qwen3.8-27b` | `deepinfra/fp8` | DeepInfra | 55% | 100% |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 39% | 0% |
-| `z-ai/glm-5.3-flash` | `kt` | KT | 33% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 38% | 60% |
+| `z-ai/glm-5.3-flash` | `kt` | KT | 33% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

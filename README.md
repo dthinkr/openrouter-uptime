@@ -85,30 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-21T09:48:22+00:00 UTC)
+## Current status (2026-12-21T10:02:40+00:00 UTC)
 
 480 models polled, 1500 inference endpoints:
-up 1105, degraded 28, down 15, idle 352.
+up 1107, degraded 27, down 11, idle 355.
 
-Currently down (15):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | 100% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 27% | 40% |
-| `google/gemini-4-carbon` | `google-vertex/global` | Google | 53% | 80% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 80% | n/a |
-| `minimax/minimax-m3` | `minimax` | Minimax | 71% | 0% |
-| `minimax/minimax-m3.1-flash` | `inference-net/fp4/us` | InferenceNet | 67% | 25% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 16% | 20% |
+| `minimax/minimax-m3` | `minimax` | Minimax | 41% | 0% |
+| `minimax/minimax-m3.1-flash` | `inference-net/fp4` | InferenceNet | 0% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | n/a |
 | `perplexity/sonar-deep-research` | `perplexity` | Perplexity | 0% | n/a |
 | `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 85% | 60% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 90% | 100% |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 43% | 60% |
-| `z-ai/glm-5.3-flash` | `kt` | KT | 43% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

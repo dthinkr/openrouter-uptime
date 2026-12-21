@@ -85,25 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-21T17:33:33+00:00 UTC)
+## Current status (2026-12-21T17:46:37+00:00 UTC)
 
 484 models polled, 1510 inference endpoints:
-up 1095, degraded 29, down 10, idle 374.
+up 1088, degraded 29, down 11, idle 380.
 
-Currently down (10):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | n/a |
-| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `mistral/fp8` | Mistral | 40% | 0% |
+| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
+| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | n/a | n/a |
+| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `mistral/fp8` | Mistral | 40% | 40% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | n/a | n/a |
-| `qwen/qwen3.8-27b` | `deepinfra/fp8` | DeepInfra | 46% | 100% |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
 | `z-ai/glm-5.1` | `baidu/fp8` | Baidu | n/a | n/a |
+| `z-ai/glm-5.2` | `featherless` | Featherless | 48% | n/a |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `kt` | KT | 50% | 0% |
+| `z-ai/glm-5.3-flash` | `kt` | KT | 33% | 20% |
+| `z-ai/glm-5.3-flash` | `doubleword/fp4` | Doubleword | 48% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

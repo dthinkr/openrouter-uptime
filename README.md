@@ -85,31 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-21T00:16:55+00:00 UTC)
+## Current status (2026-12-21T00:33:16+00:00 UTC)
 
 479 models polled, 1501 inference endpoints:
-up 1055, degraded 37, down 19, idle 390.
+up 1067, degraded 36, down 15, idle 383.
 
-Currently down (19):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4.1-flash-1214` | `primalabs/mxfp4` | PrimaLabs | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214:tee` | `chutes/fp8` | Chutes | 0% | 0% |
-| `google/gemini-3-flash-preview` | `google-vertex/global/flex` | Google | 25% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `doubleword/mxfp4/eu` | Doubleword | 83% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `doubleword/mxfp4` | Doubleword | 83% | 0% |
+| `google/gemini-3-flash-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us/spot` | Fireworks | 58% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `doubleword/mxfp4/eu` | Doubleword | 64% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `doubleword/mxfp4` | Doubleword | 43% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 50% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 63% | 40% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/flex` | PrimeIntellect | 0% | n/a |
-| `tencent/hy4` | `tencent/fp4` | Tencent | 33% | 80% |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 62% | 0% |
 | `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 0% | 0% |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/us/spot` | Fireworks | 78% | 100% |
-| `z-ai/glm-5.3-flash` | `river` | River | 0% | n/a |
-| plus 4 more | | | | |
+| `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,21 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-22T07:46:13+00:00 UTC)
+## Current status (2026-12-22T08:01:22+00:00 UTC)
 
 488 models polled, 1520 inference endpoints:
-up 1108, degraded 19, down 6, idle 385.
+up 1100, degraded 23, down 5, idle 390.
 
-Currently down (6):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1214` | `makora/fp8` | Makora | 59% | 80% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 33% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 8% | 20% |
+| `deepseek/deepseek-v4-pro-0813` | `streamlake` | StreamLake | 90% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 12% | 0% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `z-ai/glm-5.2` | `wafer` | Wafer | 0% | n/a |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | n/a | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 93% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

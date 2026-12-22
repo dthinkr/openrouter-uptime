@@ -85,22 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-22T04:00:49+00:00 UTC)
+## Current status (2026-12-22T04:17:38+00:00 UTC)
 
-488 models polled, 1521 inference endpoints:
-up 1110, degraded 23, down 7, idle 379.
+488 models polled, 1520 inference endpoints:
+up 1101, degraded 25, down 9, idle 383.
 
-Currently down (7):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 53% | 60% |
-| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 30% | 0% |
+| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/flex` | DeepInfra | 62% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 60% | 100% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 25% | n/a |
-| `z-ai/glm-5.2` | `streamlake/fp8` | StreamLake | 40% | 40% |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `kt/fp8` | KT | 61% | 0% |
+| `qwen/qwen3.8-27b` | `deepinfra/fp8` | DeepInfra | 21% | 40% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 57% | 20% |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `kt/fp8` | KT | 13% | 0% |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

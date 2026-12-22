@@ -85,22 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-22T07:32:06+00:00 UTC)
+## Current status (2026-12-22T07:46:13+00:00 UTC)
 
 488 models polled, 1520 inference endpoints:
-up 1100, degraded 26, down 8, idle 384.
+up 1108, degraded 19, down 6, idle 385.
 
-Currently down (8):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 10% | 60% |
-| `deepseek/deepseek-v4.1-flash-1214` | `makora/fp8` | Makora | 45% | 60% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `meta/muse-spark-1.1` | `meta` | Meta | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `makora/fp8` | Makora | 59% | 80% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 33% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 8% | 20% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 30% | 100% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 75% | 50% |
+| `z-ai/glm-5.2` | `wafer` | Wafer | 0% | n/a |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | n/a | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

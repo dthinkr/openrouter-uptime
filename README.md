@@ -85,24 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-22T11:01:36+00:00 UTC)
+## Current status (2026-12-22T11:17:27+00:00 UTC)
 
-488 models polled, 1521 inference endpoints:
-up 1094, degraded 31, down 9, idle 385.
+488 models polled, 1522 inference endpoints:
+up 1092, degraded 33, down 15, idle 380.
 
-Currently down (9):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `siliconflow/fp8` | SiliconFlow | 33% | 0% |
+| `deepseek/deepseek-v4-flash` | `siliconflow/fp8` | SiliconFlow | 33% | 100% |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `siliconflow/fp8` | SiliconFlow | 47% | 0% |
-| `deepseek/deepseek-v4-pro-0813` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 79% | 100% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 25% | 25% |
+| `deepseek/deepseek-v4-flash-0731` | `siliconflow/fp8` | SiliconFlow | 37% | 100% |
+| `deepseek/deepseek-v4-pro-0813` | `relace/fp4` | Relace | 97% | 100% |
+| `deepseek/deepseek-v4-pro-0813` | `streamlake` | StreamLake | 80% | 100% |
+| `deepseek/deepseek-v4-pro-0813` | `pearl-research/fp8` | Pearl Research | 91% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 33% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
-| `openai/gpt-6.3-astra` | `azure` | Azure | 30% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 33% | 0% |
+| `openai/gpt-6.1-terra` | `azure` | Azure | 33% | 0% |
+| `openai/gpt-6.3-astra` | `azure` | Azure | 17% | 0% |
+| `prime-intellect/intellect-4:free` | `primeintellect/mxfp8` | PrimeIntellect | 76% | 75% |
+| `qwen/qwen3-next-80b-a3b-instruct` | `deepinfra/fp8/priority` | DeepInfra | 77% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 33% | n/a |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 55% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

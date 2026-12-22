@@ -85,27 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-22T17:16:59+00:00 UTC)
+## Current status (2026-12-22T17:32:37+00:00 UTC)
 
 487 models polled, 1519 inference endpoints:
-up 1113, degraded 22, down 12, idle 370.
+up 1121, degraded 24, down 11, idle 361.
 
-Currently down (12):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
 | `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | n/a |
-| `kt/midm-k-3.0-pro` | `kt/nvfp4` | KT | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
 | `moonshotai/kimi-k3.1-pro` | `ionstream/mxfp4` | Ionstream | 0% | 0% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 27% | n/a |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 83% | 100% |
-| `scaledown/toolcall-fast:free` | `scaledown/us` | ScaleDown | 47% | 60% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 13% | 60% |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
-| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 33% | n/a |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 0% | n/a |
+| `prism-ml/ternary-bonsai-2-9b` | `darkbloom/int4` | Darkbloom | 0% | n/a |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 47% | 80% |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

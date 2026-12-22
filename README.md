@@ -85,28 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-22T15:02:45+00:00 UTC)
+## Current status (2026-12-22T15:16:52+00:00 UTC)
 
-489 models polled, 1524 inference endpoints:
-up 1100, degraded 51, down 13, idle 358.
+489 models polled, 1522 inference endpoints:
+up 1116, degraded 38, down 13, idle 353.
 
 Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
-| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 50% | 0% |
+| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 40% | n/a |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | 0% |
-| `minimax/minimax-m4` | `minimax` | Minimax | 10% | 20% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 48% | 100% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
+| `minimax/minimax-m4` | `minimax` | Minimax | 40% | 100% |
 | `mistralai/mistral-5-flash` | `mistral/contributor` | Mistral | 93% | 100% |
 | `mistralai/mistral-5-flash` | `mistral/zdr` | Mistral | 93% | 100% |
 | `mistralai/mistral-5-nano` | `mistral/zdr` | Mistral | 90% | 100% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 17% | 0% |
-| `prime-intellect/intellect-4:free` | `primeintellect/mxfp8` | PrimeIntellect | 28% | 25% |
-| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | n/a |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 30% | 20% |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 7% | 0% |
+| `prime-intellect/intellect-4:free` | `primeintellect/mxfp8` | PrimeIntellect | 41% | 75% |
+| `qwen/qwen3.7-plus` | `alibaba/us-east-1` | Alibaba | 63% | 0% |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

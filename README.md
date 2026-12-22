@@ -85,26 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-22T16:18:02+00:00 UTC)
+## Current status (2026-12-22T16:32:50+00:00 UTC)
 
-487 models polled, 1519 inference endpoints:
-up 1127, degraded 31, down 11, idle 348.
+487 models polled, 1520 inference endpoints:
+up 1126, degraded 25, down 13, idle 354.
 
-Currently down (11):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
+| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | 0% |
 | `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 27% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 67% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 10% | 20% |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 73% | 75% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 40% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 47% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 43% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 25% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 73% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `ionstream/mxfp4` | Ionstream | 10% | 60% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 30% | 80% |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 33% | 0% |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 70% | 50% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 50% | 20% |
+| `tencent/hy4-flash` | `featherless/fp8` | Featherless | 77% | 100% |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 0% | 0% |
-| `z-ai/glm-5.4` | `amazon-bedrock/global` | Amazon Bedrock | 35% | 100% |
-| `z-ai/glm-5.4` | `amazon-bedrock/us` | Amazon Bedrock | 5% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

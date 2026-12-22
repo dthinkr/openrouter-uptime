@@ -85,24 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-22T05:47:00+00:00 UTC)
+## Current status (2026-12-22T06:03:00+00:00 UTC)
 
 488 models polled, 1520 inference endpoints:
-up 1113, degraded 24, down 9, idle 372.
+up 1109, degraded 27, down 8, idle 374.
 
-Currently down (9):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 4% | 0% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-coder-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 33% | 100% |
-| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 62% | 20% |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `qwen/qwen3-coder-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 40% | n/a |
+| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 47% | n/a |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

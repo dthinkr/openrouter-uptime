@@ -85,25 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-22T18:47:24+00:00 UTC)
+## Current status (2026-12-22T19:00:41+00:00 UTC)
 
-486 models polled, 1520 inference endpoints:
-up 1124, degraded 35, down 11, idle 348.
+489 models polled, 1523 inference endpoints:
+up 1117, degraded 29, down 12, idle 362.
 
-Currently down (11):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
-| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 87% | 20% |
+| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 87% | 100% |
 | `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | n/a | n/a |
-| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/flex` | DeepInfra | 25% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 80% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `ionstream/mxfp4` | Ionstream | 43% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 70% | 40% |
+| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/flex` | DeepInfra | 57% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `ionstream/mxfp4` | Ionstream | 0% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 82% | 100% |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 80% | n/a |
-| `qwen/qwen3-14b` | `deepinfra/fp8/priority` | DeepInfra | 82% | n/a |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 0% | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
+| `qwen/qwen3.7-plus` | `alibaba/us-east-1` | Alibaba | 60% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 89% | n/a |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
@@ -113,7 +114,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-12-05 19:00** — **3 models removed from the catalog in one poll**: `openai/gpt-3.5-turbo-0613`, `openai/gpt-3.5-turbo-16k`, `openai/gpt-4`.
 - **2026-12-05 19:16** — **5 models removed from the catalog in one poll**: `mistralai/devstral-2512`, `mistralai/mistral-large`, `mistralai/mistral-large-2407`, `mistralai/mistral-saba`, `mistralai/mixtral-8x22b-instruct`.
 - **2026-12-07 20:03** — **4 models added to the catalog in one poll**: `google/gemma-4-26b-a4b-it:tee`, `thinkingmachines/inkling-2-mini:tee`, `z-ai/glm-5.1:tee`, `z-ai/glm-5.2:tee`.
 - **2026-12-10 02:16** — provider `hyperbolic` changed its terms of service url.
@@ -125,6 +125,7 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-12-21 22:46** — provider `juice` changed its privacy policy url.
 - **2026-12-21 22:46** — provider `anyscale` changed its terms of service url.
 - **2026-12-21 22:46** — provider `anyscale` changed its privacy policy url.
+- **2026-12-22 19:00** — **3 models added to the catalog in one poll**: `anthropic/claude-opus-5.6:batch`, `anthropic/claude-sonnet-5.6:batch`, `scaledown/toolcall-fast`.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 

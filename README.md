@@ -85,25 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-22T19:17:32+00:00 UTC)
+## Current status (2026-12-22T19:33:38+00:00 UTC)
 
-488 models polled, 1522 inference endpoints:
-up 1119, degraded 17, down 10, idle 374.
+488 models polled, 1523 inference endpoints:
+up 1119, degraded 29, down 10, idle 363.
 
 Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
+| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | 0% |
 | `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | n/a | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 42% | 67% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 38% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `inference-net/fp8/us` | InferenceNet | 61% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `inference-net/fp8` | InferenceNet | 69% | n/a |
-| `qwen/qwen3.7-plus` | `alibaba/us-east-1` | Alibaba | 60% | 100% |
-| `thinkingmachines/inkling` | `modal/nvfp4` | Modal | 44% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 88% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 33% | 20% |
+| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 29% | n/a |
+| `qwen/qwen3.7-plus` | `alibaba/us-east-1` | Alibaba | 77% | 0% |
+| `thinkingmachines/inkling` | `modal/nvfp4` | Modal | 17% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | 33% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 20% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

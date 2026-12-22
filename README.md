@@ -85,22 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-22T03:45:59+00:00 UTC)
+## Current status (2026-12-22T04:00:49+00:00 UTC)
 
 488 models polled, 1521 inference endpoints:
-up 1093, degraded 30, down 7, idle 389.
+up 1110, degraded 23, down 7, idle 379.
 
 Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 27% | 100% |
-| `deepseek/deepseek-v4.1-flash-1214` | `sail-research/fp4` | Sail Research | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 75% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 53% | 60% |
+| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8` | DeepInfra | 33% | n/a |
-| `z-ai/glm-5.2` | `streamlake/fp8` | StreamLake | 23% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 25% | n/a |
+| `z-ai/glm-5.2` | `streamlake/fp8` | StreamLake | 40% | 40% |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `kt/fp8` | KT | 61% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

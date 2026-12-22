@@ -85,30 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-22T10:18:46+00:00 UTC)
+## Current status (2026-12-22T10:32:04+00:00 UTC)
 
 488 models polled, 1521 inference endpoints:
-up 1068, degraded 53, down 15, idle 383.
+up 1086, degraded 36, down 12, idle 385.
 
-Currently down (15):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4-pro-0813` | `relace/fp4` | Relace | 97% | 100% |
-| `deepseek/deepseek-v4-pro-0813` | `streamlake` | StreamLake | 70% | 100% |
-| `deepseek/deepseek-v4-pro-0813` | `pearl-research/fp8` | Pearl Research | 90% | 100% |
-| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 83% | 100% |
-| `deepseek/deepseek-v4-pro-0813` | `inworld/us` | Inworld | 70% | n/a |
-| `deepseek/deepseek-v4-pro-0813` | `deepinfra/fp8/priority` | DeepInfra | 50% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 75% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
-| `mistralai/codestral-2508` | `mistral` | Mistral | 78% | n/a |
-| `mistralai/mistral-5-flash` | `mistral/contributor` | Mistral | 93% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 58% | n/a |
+| `deepseek/deepseek-v4-pro-0813` | `streamlake` | StreamLake | 87% | 20% |
+| `deepseek/deepseek-v4-pro-0813` | `siliconflow/fp8` | SiliconFlow | 75% | 25% |
+| `deepseek/deepseek-v4-pro-0813` | `deepinfra/fp8/priority` | DeepInfra | 50% | 50% |
+| `deepseek/deepseek-v4.1-flash-1214` | `fireworks/us/spot` | Fireworks | 57% | 40% |
+| `deepseek/deepseek-v4.1-flash-1214` | `fireworks/us` | Fireworks | 50% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 55% | 80% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
+| `google/gemma-3-27b-it` | `nebius/fp8` | Nebius | 77% | 100% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `openai/gpt-6.3-astra` | `azure` | Azure | 68% | 100% |
+| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 33% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

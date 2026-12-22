@@ -85,24 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-22T14:32:12+00:00 UTC)
+## Current status (2026-12-22T14:46:24+00:00 UTC)
 
-489 models polled, 1523 inference endpoints:
-up 1132, degraded 23, down 9, idle 357.
+489 models polled, 1524 inference endpoints:
+up 1112, degraded 28, down 13, idle 369.
 
-Currently down (9):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 64% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 29% | 0% |
-| `minimax/minimax-m4` | `minimax` | Minimax | 20% | 40% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 10% | 0% |
-| `prime-intellect/intellect-4:free` | `primeintellect/mxfp8` | PrimeIntellect | 13% | 0% |
-| `qwen/qwen3.7-plus` | `alibaba/us-east-1` | Alibaba | 74% | 100% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 53% | 80% |
+| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 17% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
+| `minimax/minimax-m4` | `minimax` | Minimax | 10% | 0% |
+| `moonshotai/kimi-k3` | `alibaba` | Alibaba | 0% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 20% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 77% | 100% |
+| `prime-intellect/intellect-4:free` | `primeintellect/mxfp8` | PrimeIntellect | 3% | 0% |
+| `qwen/qwen3.7-plus` | `alibaba/us-east-1` | Alibaba | 72% | 100% |
+| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | 0% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 43% | 40% |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

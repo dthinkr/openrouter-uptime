@@ -85,30 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-22T11:17:27+00:00 UTC)
+## Current status (2026-12-22T11:33:26+00:00 UTC)
 
 488 models polled, 1522 inference endpoints:
-up 1092, degraded 33, down 15, idle 380.
+up 1093, degraded 35, down 12, idle 380.
 
-Currently down (15):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `siliconflow/fp8` | SiliconFlow | 33% | 100% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `siliconflow/fp8` | SiliconFlow | 37% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 4% | 0% |
 | `deepseek/deepseek-v4-pro-0813` | `relace/fp4` | Relace | 97% | 100% |
-| `deepseek/deepseek-v4-pro-0813` | `streamlake` | StreamLake | 80% | 100% |
-| `deepseek/deepseek-v4-pro-0813` | `pearl-research/fp8` | Pearl Research | 91% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 33% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
-| `openai/gpt-6.1-terra` | `azure` | Azure | 33% | 0% |
-| `openai/gpt-6.3-astra` | `azure` | Azure | 17% | 0% |
-| `prime-intellect/intellect-4:free` | `primeintellect/mxfp8` | PrimeIntellect | 76% | 75% |
-| `qwen/qwen3-next-80b-a3b-instruct` | `deepinfra/fp8/priority` | DeepInfra | 77% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 33% | n/a |
+| `deepseek/deepseek-v4-pro-0813` | `streamlake` | StreamLake | 87% | 100% |
+| `deepseek/deepseek-v4-pro-0813` | `pearl-research/fp8` | Pearl Research | 86% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 29% | 67% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
+| `openai/gpt-6.1-terra` | `azure` | Azure | 0% | 0% |
+| `openai/gpt-6.3-astra` | `azure` | Azure | 20% | 0% |
+| `prime-intellect/intellect-4:free` | `primeintellect/mxfp8` | PrimeIntellect | 60% | 60% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 43% | 40% |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 55% | 0% |
+| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

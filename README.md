@@ -85,24 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T00:31:34+00:00 UTC)
+## Current status (2026-12-23T00:48:37+00:00 UTC)
 
-487 models polled, 1526 inference endpoints:
-up 1108, degraded 37, down 9, idle 370.
+487 models polled, 1525 inference endpoints:
+up 1116, degraded 27, down 6, idle 374.
 
-Currently down (9):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
-| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 32% | 80% |
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 50% | 60% |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 70% | n/a |
-| `prime-intellect/intellect-4:free` | `primeintellect/mxfp8` | PrimeIntellect | 46% | 67% |
-| `qwen/qwen4-35b-a3b` | `inference-net/fp8` | InferenceNet | 86% | 100% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 33% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 80% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 53% | 40% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 50% | 40% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 60% | 100% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 20% | 20% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 78% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

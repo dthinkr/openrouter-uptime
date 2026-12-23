@@ -85,28 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T11:30:49+00:00 UTC)
+## Current status (2026-12-23T11:48:11+00:00 UTC)
 
-488 models polled, 1532 inference endpoints:
-up 1136, degraded 24, down 13, idle 357.
+488 models polled, 1533 inference endpoints:
+up 1146, degraded 19, down 9, idle 357.
 
-Currently down (13):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 27% | 40% |
-| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 33% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 90% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 19% | 0% |
-| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | n/a | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 7% | 0% |
-| `openai/gpt-6.3-astra` | `azure` | Azure | 63% | 60% |
-| `qwen/qwen4-35b-a3b:tee` | `cohere/fp8` | Cohere | 30% | n/a |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 71% | 100% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 60% | 100% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 60% | 100% |
+| `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 39% | 80% |
+| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 33% | 80% |
+| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 30% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 12% | 0% |
+| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
+| `qwen/qwen3.5-397b-a17b` | `streamlake` | StreamLake | 67% | 0% |
+| `qwen/qwen4-35b-a3b:tee` | `cohere/fp8` | Cohere | 12% | 33% |
+| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,21 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T21:47:09+00:00 UTC)
+## Current status (2026-12-23T22:02:05+00:00 UTC)
 
 489 models polled, 1533 inference endpoints:
-up 1130, degraded 22, down 7, idle 372.
+up 1109, degraded 44, down 6, idle 372.
 
-Currently down (7):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
-| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | n/a | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 56% | 60% |
-| `google/gemma-4-26b-a4b-it` | `inference-net/fp8/us` | InferenceNet | n/a | n/a |
-| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 50% | 100% |
+| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 64% | 100% |
+| `google/gemma-4-26b-a4b-it` | `inference-net/fp8/us` | InferenceNet | 0% | n/a |
+| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | n/a |
 | `qwen/qwen3.6-35b-a3b` | `inference-net/fp8/us` | InferenceNet | n/a | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

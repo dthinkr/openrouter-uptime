@@ -85,21 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T00:48:37+00:00 UTC)
+## Current status (2026-12-23T01:05:27+00:00 UTC)
 
 487 models polled, 1525 inference endpoints:
-up 1116, degraded 27, down 6, idle 374.
+up 1116, degraded 18, down 9, idle 380.
 
-Currently down (6):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 53% | 40% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 47% | 80% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 50% | 40% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 60% | 100% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 20% | 20% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 78% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 43% | 40% |
+| `nvidia/nemotron-3.5-lightning` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 40% | 100% |
+| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | n/a | n/a |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 47% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | 33% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

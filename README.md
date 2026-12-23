@@ -85,22 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T23:02:49+00:00 UTC)
+## Current status (2026-12-23T23:17:56+00:00 UTC)
 
 489 models polled, 1535 inference endpoints:
-up 1085, degraded 53, down 7, idle 388.
+up 1091, degraded 51, down 9, idle 382.
 
-Currently down (7):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | n/a | n/a |
 | `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 77% | 75% |
-| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 50% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 83% | 100% |
 | `ibm-granite/granite-4.2-8b` | `coreweave/bf16` | CoreWeave | 90% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
+| `nvidia/nemotron-3.5-super-vl` | `primalabs/nvfp4` | PrimaLabs | 67% | n/a |
 | `openai/gpt-oss-120b` | `coreweave/fp4` | CoreWeave | 90% | 100% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 43% | 0% |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 74% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

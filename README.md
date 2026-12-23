@@ -85,31 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T08:17:25+00:00 UTC)
+## Current status (2026-12-23T08:32:49+00:00 UTC)
 
 488 models polled, 1530 inference endpoints:
-up 1116, degraded 32, down 24, idle 356.
+up 1125, degraded 43, down 13, idle 347.
 
-Currently down (24):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 60% | 80% |
-| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 57% | 80% |
-| `deepseek/deepseek-v4.1-flash` | `crusoe/fp8` | Crusoe | 27% | 100% |
-| `deepseek/deepseek-v4.1-flash` | `crusoe/fp8/fast` | Crusoe | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 60% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017` | `crusoe/fp8` | Crusoe | 27% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017` | `crusoe/fp8/fast` | Crusoe | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1214` | `crusoe/fp8` | Crusoe | 27% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 29% | n/a |
-| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | 0% |
-| `google/gemma-4-31b-it` | `crusoe` | Crusoe | 22% | 100% |
-| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 28% | 100% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 27% | 20% |
-| `nvidia/nemotron-3.5-super-vl` | `crusoe/bf16` | Crusoe | 75% | 100% |
-| `openai/gpt-oss-120b` | `crusoe/bf16` | Crusoe | 27% | 100% |
-| plus 9 more | | | | |
+| `deepseek/deepseek-v4.1-flash` | `crusoe/fp8/fast` | Crusoe | 22% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 80% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `crusoe/fp8/fast` | Crusoe | 12% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 13% | 0% |
+| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 37% | 20% |
+| `nvidia/nemotron-3.5-super-vl` | `crusoe/bf16` | Crusoe | 83% | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 67% | n/a |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,28 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T04:02:55+00:00 UTC)
+## Current status (2026-12-23T04:16:50+00:00 UTC)
 
 488 models polled, 1526 inference endpoints:
-up 1127, degraded 22, down 13, idle 362.
+up 1127, degraded 22, down 10, idle 365.
 
-Currently down (13):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 63% | 80% |
-| `google/gemini-3.8-flash` | `google-ai-studio/priority` | Google AI Studio | 0% | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 33% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 73% | 80% |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 10% | 0% |
 | `moonshotai/kimi-k3.1-pro` | `moonshotai/highspeed` | Moonshot AI | 0% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 20% | 20% |
-| `openai/gpt-6.3-astra` | `google-vertex/global` | Google | 0% | n/a |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 81% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 56% | 100% |
-| `radixark/daisyrose-27b` | `deepinfra/fp8` | DeepInfra | 11% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 40% | 40% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8` | DeepInfra | 62% | 0% |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 29% | 0% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 7% | 0% |
-| `thinkingmachines/inkling` | `modal/nvfp4` | Modal | 33% | n/a |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
+| `thinkingmachines/inkling` | `modal/nvfp4` | Modal | 33% | 100% |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,26 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T02:32:34+00:00 UTC)
+## Current status (2026-12-23T02:47:17+00:00 UTC)
 
-488 models polled, 1526 inference endpoints:
-up 1095, degraded 34, down 11, idle 384.
+488 models polled, 1525 inference endpoints:
+up 1088, degraded 30, down 6, idle 399.
 
-Currently down (11):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 33% | 40% |
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 70% | 100% |
-| `google/gemma-4-31b-it:tee` | `cohere/bf16` | Cohere | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 63% | 100% |
 | `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 76% | n/a |
-| `prime-intellect/intellect-4:free` | `primeintellect/mxfp8` | PrimeIntellect | 63% | 100% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 17% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 100% | n/a |
-| `z-ai/glm-5.3-flash` | `sail-research/us` | Sail Research | n/a | n/a |
-| `z-ai/glm-5.3-flash` | `sail-research/fp4` | Sail Research | n/a | n/a |
+| `moonshotai/kimi-k3.1-pro` | `moonshotai/highspeed` | Moonshot AI | 50% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 20% |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 70% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 50% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,28 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T06:02:08+00:00 UTC)
+## Current status (2026-12-23T06:15:55+00:00 UTC)
 
-488 models polled, 1529 inference endpoints:
-up 1116, degraded 37, down 13, idle 361.
+488 models polled, 1528 inference endpoints:
+up 1111, degraded 35, down 16, idle 364.
 
-Currently down (13):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 73% | 100% |
-| `deepseek/deepseek-v4.1-flash` | `river` | River | 70% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `together/fast` | Together | 93% | 60% |
-| `deepseek/deepseek-v4.1-flash-1214` | `ornn/fp8` | Ornn | 81% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | n/a |
-| `qwen/qwen3.8-27b` | `river` | River | 77% | 40% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 60% | 60% |
+| `deepseek/deepseek-v4.1-flash` | `river` | River | 60% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `river` | River | 64% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `together/fast` | Together | 90% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `river` | River | 67% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 67% | 20% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 50% | 20% |
+| `nvidia/nemotron-3.5-super-vl` | `river` | River | 64% | 100% |
+| `qwen/qwen3.8-27b` | `river` | River | 67% | 100% |
+| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | 0% |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 33% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `inworld` | Inworld | 73% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 56% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `inworld` | Inworld | 83% | 100% |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

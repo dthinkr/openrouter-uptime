@@ -85,28 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T11:03:27+00:00 UTC)
+## Current status (2026-12-23T11:16:31+00:00 UTC)
 
 488 models polled, 1532 inference endpoints:
-up 1136, degraded 24, down 13, idle 357.
+up 1135, degraded 24, down 14, idle 357.
 
-Currently down (13):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 7% | 0% |
-| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 10% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 23% | 60% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 33% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 26% | 50% |
+| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 20% | 80% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 47% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 30% | 25% |
 | `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | n/a | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 7% | 20% |
-| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 25% | 100% |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `z-ai/glm-5.2` | `deepinfra/fp4/flex` | DeepInfra | 67% | 100% |
-| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 40% | 100% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 7% | 0% |
+| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 33% | n/a |
+| `prime-intellect/intellect-4:free` | `primeintellect/mxfp8` | PrimeIntellect | 59% | 60% |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 15% | 100% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 13% | 80% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 13% | 80% |
+| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 40% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

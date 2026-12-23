@@ -85,28 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T03:46:11+00:00 UTC)
+## Current status (2026-12-23T04:02:55+00:00 UTC)
 
-488 models polled, 1527 inference endpoints:
-up 1111, degraded 22, down 13, idle 379.
+488 models polled, 1526 inference endpoints:
+up 1127, degraded 22, down 13, idle 362.
 
 Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 47% | 60% |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 63% | 80% |
 | `google/gemini-3.8-flash` | `google-ai-studio/priority` | Google AI Studio | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `moonshotai/highspeed` | Moonshot AI | 50% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 7% | 20% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 33% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `moonshotai/highspeed` | Moonshot AI | 0% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 20% | 20% |
 | `openai/gpt-6.3-astra` | `google-vertex/global` | Google | 0% | n/a |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 79% | 100% |
-| `qwen/qwen3-32b` | `deepinfra/fp8/flex` | DeepInfra | 56% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 28% | 50% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8` | DeepInfra | 69% | 100% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | n/a | n/a |
-| `radixark/daisyrose-27b` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
-| `z-ai/glm-5.2` | `deepinfra/fp4` | DeepInfra | 0% | n/a |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 81% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 56% | 100% |
+| `radixark/daisyrose-27b` | `deepinfra/fp8` | DeepInfra | 11% | n/a |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 29% | 0% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 7% | 0% |
+| `thinkingmachines/inkling` | `modal/nvfp4` | Modal | 33% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

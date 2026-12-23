@@ -85,25 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T19:31:52+00:00 UTC)
+## Current status (2026-12-23T19:47:42+00:00 UTC)
 
 489 models polled, 1533 inference endpoints:
-up 1140, degraded 28, down 11, idle 352.
+up 1130, degraded 37, down 8, idle 356.
 
-Currently down (11):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
-| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | n/a | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 35% | 80% |
-| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | 0% |
-| `liquid/lfm-2.5-24b-a2b` | `liquid` | Liquid | 64% | n/a |
-| `liquid/lfm-3-1.7b` | `liquid` | Liquid | 47% | 75% |
-| `openai/gpt-5.6-sol` | `amazon-bedrock/global` | Amazon Bedrock | 0% | n/a |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 43% | n/a |
-| `tencent/hy4` | `deepinfra/fp8` | DeepInfra | 80% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | 33% |
+| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | n/a | n/a |
+| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | n/a |
+| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | n/a |
+| `liquid/lfm-2.5-24b-a2b` | `liquid` | Liquid | 67% | n/a |
+| `liquid/lfm-3-1.7b` | `liquid` | Liquid | 50% | n/a |
+| `tencent/hy4` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | n/a |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

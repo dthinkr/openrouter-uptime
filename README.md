@@ -85,23 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T22:46:45+00:00 UTC)
+## Current status (2026-12-23T23:02:49+00:00 UTC)
 
-489 models polled, 1533 inference endpoints:
-up 1112, degraded 34, down 8, idle 377.
+489 models polled, 1535 inference endpoints:
+up 1085, degraded 53, down 7, idle 388.
 
-Currently down (8):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
-| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | n/a |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 43% | n/a |
+| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | n/a | n/a |
+| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 77% | 75% |
+| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 50% | n/a |
+| `ibm-granite/granite-4.2-8b` | `coreweave/bf16` | CoreWeave | 90% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 80% | 100% |
-| `z-ai/glm-5.4` | `parasail/fp8` | Parasail | 50% | n/a |
-| `z-ai/glm-5.4` | `alibaba` | Alibaba | 0% | n/a |
+| `openai/gpt-oss-120b` | `coreweave/fp4` | CoreWeave | 90% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

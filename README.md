@@ -85,24 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T19:16:20+00:00 UTC)
+## Current status (2026-12-23T19:31:52+00:00 UTC)
 
 489 models polled, 1533 inference endpoints:
-up 1146, degraded 23, down 9, idle 353.
+up 1140, degraded 28, down 11, idle 352.
 
-Currently down (9):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
 | `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | n/a | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 59% | 0% |
-| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 35% | 80% |
+| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | 0% |
+| `liquid/lfm-2.5-24b-a2b` | `liquid` | Liquid | 64% | n/a |
+| `liquid/lfm-3-1.7b` | `liquid` | Liquid | 47% | 75% |
 | `openai/gpt-5.6-sol` | `amazon-bedrock/global` | Amazon Bedrock | 0% | n/a |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 50% | n/a |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 23% | 100% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 80% | 100% |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 43% | n/a |
+| `tencent/hy4` | `deepinfra/fp8` | DeepInfra | 80% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | 33% |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,23 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T20:02:30+00:00 UTC)
+## Current status (2026-12-23T20:18:25+00:00 UTC)
 
-489 models polled, 1532 inference endpoints:
-up 1133, degraded 19, down 9, idle 369.
+489 models polled, 1535 inference endpoints:
+up 1128, degraded 21, down 7, idle 377.
 
-Currently down (9):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | n/a | n/a |
-| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | n/a | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 86% | 80% |
+| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
+| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 64% | 60% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
 | `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | n/a |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 46% | 33% |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 43% | n/a |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 25% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 50% | 40% |
+| `minimax/minimax-m2.5` | `digitalocean` | DigitalOcean | 73% | 0% |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
@@ -111,9 +109,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-12-21 22:46** — provider `juice` changed its terms of service url.
-- **2026-12-21 22:46** — provider `juice` changed its privacy policy url.
-- **2026-12-21 22:46** — provider `anyscale` changed its terms of service url.
 - **2026-12-21 22:46** — provider `anyscale` changed its privacy policy url.
 - **2026-12-22 19:00** — **3 models added to the catalog in one poll**: `anthropic/claude-opus-5.6:batch`, `anthropic/claude-sonnet-5.6:batch`, `scaledown/toolcall-fast`.
 - **2026-12-22 21:03** — provider `thinkingmachines` changed its terms of service url.
@@ -123,6 +118,9 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-12-23 17:45** — provider `z-ai` changed its terms of service url.
 - **2026-12-23 17:45** — provider `z-ai` changed its privacy policy url.
 - **2026-12-23 17:45** — provider `dekallm` changed its privacy policy url.
+- **2026-12-23 20:18** — provider `makora` changed its terms of service url.
+- **2026-12-23 20:18** — provider `makora` changed its privacy policy url.
+- **2026-12-23 20:18** — provider `stepfun` changed its privacy policy url.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 

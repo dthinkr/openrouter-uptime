@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T08:02:55+00:00 UTC)
+## Current status (2026-12-23T08:17:25+00:00 UTC)
 
 488 models polled, 1530 inference endpoints:
-up 1114, degraded 30, down 30, idle 354.
+up 1116, degraded 32, down 24, idle 356.
 
-Currently down (30):
+Currently down (24):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `cohere/command-r-08-2024` | `cohere` | Cohere | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash` | `crusoe/fp8` | Crusoe | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `crusoe/fp8/fast` | Crusoe | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `river` | River | 50% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017` | `crusoe/fp8` | Crusoe | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `crusoe/fp8/fast` | Crusoe | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214` | `crusoe/fp8` | Crusoe | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 30% | 50% |
-| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | n/a |
-| `google/gemma-4-31b-it` | `crusoe` | Crusoe | 0% | 0% |
-| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 17% | 20% |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 78% | 100% |
-| `nvidia/nemotron-3.5-super-vl` | `river` | River | 70% | 100% |
-| `openai/gpt-oss-120b` | `crusoe/bf16` | Crusoe | 0% | 0% |
-| plus 15 more | | | | |
+| `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 60% | 80% |
+| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 57% | 80% |
+| `deepseek/deepseek-v4.1-flash` | `crusoe/fp8` | Crusoe | 27% | 100% |
+| `deepseek/deepseek-v4.1-flash` | `crusoe/fp8/fast` | Crusoe | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 60% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `crusoe/fp8` | Crusoe | 27% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `crusoe/fp8/fast` | Crusoe | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `crusoe/fp8` | Crusoe | 27% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 29% | n/a |
+| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | 0% |
+| `google/gemma-4-31b-it` | `crusoe` | Crusoe | 22% | 100% |
+| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 28% | 100% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 27% | 20% |
+| `nvidia/nemotron-3.5-super-vl` | `crusoe/bf16` | Crusoe | 75% | 100% |
+| `openai/gpt-oss-120b` | `crusoe/bf16` | Crusoe | 27% | 100% |
+| plus 9 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,19 +85,18 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T12:32:05+00:00 UTC)
+## Current status (2026-12-23T12:46:28+00:00 UTC)
 
-488 models polled, 1533 inference endpoints:
-up 1141, degraded 24, down 4, idle 362.
+488 models polled, 1532 inference endpoints:
+up 1143, degraded 19, down 3, idle 365.
 
-Currently down (4):
+Currently down (3):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 20% | 0% |
-| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | n/a | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
-| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 21% | 50% |
+| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

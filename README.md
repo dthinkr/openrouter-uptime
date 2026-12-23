@@ -85,24 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T16:46:40+00:00 UTC)
+## Current status (2026-12-23T17:01:09+00:00 UTC)
 
 489 models polled, 1530 inference endpoints:
-up 1145, degraded 33, down 9, idle 341.
+up 1142, degraded 27, down 12, idle 347.
 
-Currently down (9):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
+| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | n/a | n/a |
 | `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/flex` | DeepInfra | 83% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 100% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 42% | 67% |
+| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/flex` | DeepInfra | 67% | 60% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | n/a | n/a |
 | `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 90% | 25% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 60% | 60% |
+| `minimax/minimax-m3.1-flash` | `minimax` | Minimax | 67% | 100% |
+| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 47% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 47% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 47% | 20% |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 47% | 0% |
+| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 20% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

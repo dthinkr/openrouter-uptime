@@ -85,20 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T22:02:05+00:00 UTC)
+## Current status (2026-12-23T22:17:10+00:00 UTC)
 
-489 models polled, 1533 inference endpoints:
-up 1109, degraded 44, down 6, idle 372.
+489 models polled, 1535 inference endpoints:
+up 1136, degraded 36, down 7, idle 354.
 
-Currently down (6):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
+| `cohere/command-r-08-2024` | `cohere` | Cohere | 40% | n/a |
+| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | n/a | n/a |
 | `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 64% | 100% |
-| `google/gemma-4-26b-a4b-it` | `inference-net/fp8/us` | InferenceNet | 0% | n/a |
-| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 65% | 50% |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 50% | 0% |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 60% | n/a |
 | `qwen/qwen3.6-35b-a3b` | `inference-net/fp8/us` | InferenceNet | n/a | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

@@ -85,22 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T22:17:10+00:00 UTC)
+## Current status (2026-12-23T22:32:45+00:00 UTC)
 
-489 models polled, 1535 inference endpoints:
-up 1136, degraded 36, down 7, idle 354.
+489 models polled, 1532 inference endpoints:
+up 1132, degraded 26, down 10, idle 362.
 
-Currently down (7):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `cohere/command-r-08-2024` | `cohere` | Cohere | 40% | n/a |
-| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | n/a | n/a |
-| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 65% | 50% |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 50% | 0% |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 60% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `inference-net/fp8/us` | InferenceNet | n/a | n/a |
+| `cohere/command-r-08-2024` | `cohere` | Cohere | 60% | 100% |
+| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
+| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 57% | 100% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 17% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 80% | 100% |
+| `z-ai/glm-5.4` | `parasail/fp8` | Parasail | 75% | n/a |
+| `z-ai/glm-5.4` | `alibaba` | Alibaba | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

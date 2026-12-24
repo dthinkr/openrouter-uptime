@@ -85,24 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-24T13:32:22+00:00 UTC)
+## Current status (2026-12-24T13:46:00+00:00 UTC)
 
 489 models polled, 1535 inference endpoints:
-up 1139, degraded 21, down 9, idle 364.
+up 1130, degraded 26, down 7, idle 370.
 
-Currently down (9):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `inworld/us` | Inworld | 96% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 50% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `inworld/us` | Inworld | 91% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `minimax/minimax-m3` | `deepinfra/fp8/flex` | DeepInfra | 68% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `prime-intellect/intellect-4:free` | `primeintellect/mxfp8` | PrimeIntellect | 52% | 100% |
-| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | n/a | n/a |
-| `tencent/hy4-flash` | `deepinfra/fp8` | DeepInfra | 43% | 60% |
-| `z-ai/glm-5.2` | `streamlake/fp8` | StreamLake | 43% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | 100% |
+| `z-ai/glm-5.2` | `streamlake/fp8` | StreamLake | 47% | 100% |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

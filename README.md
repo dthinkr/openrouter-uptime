@@ -85,23 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-24T09:03:30+00:00 UTC)
+## Current status (2026-12-24T09:17:36+00:00 UTC)
 
 490 models polled, 1534 inference endpoints:
-up 1124, degraded 21, down 8, idle 379.
+up 1112, degraded 18, down 7, idle 395.
 
-Currently down (8):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-pro` | `siliconflow/fp8` | SiliconFlow | 47% | 100% |
-| `google/gemma-3-4b-it` | `deepinfra/bf16/priority` | DeepInfra | 0% | n/a |
+| `deepseek/deepseek-v4-pro` | `siliconflow/fp8` | SiliconFlow | 60% | 0% |
 | `moonshotai/kimi-k2.6` | `deepinfra/fp4/priority` | DeepInfra | 11% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 60% | 100% |
-| `openai/gpt-6.2-astra` | `google-vertex/global` | Google | 0% | 0% |
-| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 36% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | n/a |
+| `openai/gpt-6.2-astra` | `google-vertex/global` | Google | 0% | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 29% | n/a |
+| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 50% | n/a |
+| `z-ai/glm-5.4` | `crusoe` | Crusoe | 50% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

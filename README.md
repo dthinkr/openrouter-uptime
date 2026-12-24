@@ -85,24 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-24T16:03:26+00:00 UTC)
+## Current status (2026-12-24T16:18:14+00:00 UTC)
 
 489 models polled, 1533 inference endpoints:
-up 1117, degraded 22, down 9, idle 383.
+up 1130, degraded 23, down 11, idle 367.
 
-Currently down (9):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | n/a |
-| `deepseek/deepseek-v4-pro-0813` | `deepinfra/fp8/flex` | DeepInfra | 85% | 67% |
-| `moonshotai/kimi-k3` | `fireworks/spot` | Fireworks | 80% | n/a |
-| `moonshotai/kimi-k3` | `fireworks` | Fireworks | 20% | n/a |
+| `deepseek/deepseek-v4-pro-0813` | `deepinfra/fp8/flex` | DeepInfra | 75% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
+| `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 71% | 0% |
+| `meta/muse-spark-1.3` | `azure` | Azure | 46% | n/a |
+| `moonshotai/kimi-k3` | `fireworks` | Fireworks | 0% | n/a |
+| `nvidia/nemotron-3-super-120b-a12b` | `deepinfra/bf16/flex` | DeepInfra | 78% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 30% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8` | DeepInfra | 75% | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `qwen/qwen3-32b` | `deepinfra/fp8/flex` | DeepInfra | 80% | 100% |
+| `qwen/qwen3.6-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
 | `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 0% | 0% |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

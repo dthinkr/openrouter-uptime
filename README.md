@@ -85,24 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-24T13:01:28+00:00 UTC)
+## Current status (2026-12-24T13:16:37+00:00 UTC)
 
-490 models polled, 1536 inference endpoints:
-up 1125, degraded 25, down 9, idle 375.
+489 models polled, 1535 inference endpoints:
+up 1128, degraded 25, down 8, idle 372.
 
-Currently down (9):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `meta/muse-spark-1.3` | `azure` | Azure | 50% | n/a |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 6% | 20% |
+| `meta/muse-spark-1.3` | `azure` | Azure | 0% | n/a |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 52% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `prime-intellect/intellect-4:free` | `primeintellect/mxfp8` | PrimeIntellect | 23% | 0% |
+| `prime-intellect/intellect-4:free` | `primeintellect/mxfp8` | PrimeIntellect | 20% | 0% |
 | `reflection/beam-1.0-501b-a23b` | `together/us` | Together | n/a | n/a |
-| `tencent/hy4-flash` | `deepinfra/fp8` | DeepInfra | 27% | 0% |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | n/a | n/a |
-| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 71% | 25% |
+| `tencent/hy4-flash` | `deepinfra/fp8` | DeepInfra | 7% | 40% |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 64% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

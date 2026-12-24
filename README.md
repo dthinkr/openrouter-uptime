@@ -85,23 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-24T14:01:10+00:00 UTC)
+## Current status (2026-12-24T14:16:12+00:00 UTC)
 
 489 models polled, 1535 inference endpoints:
-up 1111, degraded 19, down 8, idle 395.
+up 1124, degraded 19, down 9, idle 381.
 
-Currently down (8):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1214:tee` | `chutes/fp8` | Chutes | 33% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `minimax/minimax-m3` | `deepinfra/fp8/flex` | DeepInfra | 54% | 100% |
+| `amazon/ergo-1.0` | `doubleword/mxfp4/eu` | Doubleword | 42% | 0% |
+| `amazon/ergo-1.0` | `doubleword/mxfp4` | Doubleword | 33% | 0% |
+| `moonshotai/kimi-k3` | `fireworks` | Fireworks | 57% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
+| `perplexity/sonar-deep-research` | `perplexity` | Perplexity | 0% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
 | `reflection/beam-1.0-501b-a23b` | `together/us` | Together | n/a | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | n/a |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 57% | n/a |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | n/a | n/a |
+| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 67% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

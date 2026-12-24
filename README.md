@@ -85,23 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-24T17:16:11+00:00 UTC)
+## Current status (2026-12-24T17:31:25+00:00 UTC)
 
-489 models polled, 1531 inference endpoints:
-up 1105, degraded 27, down 8, idle 389.
+489 models polled, 1530 inference endpoints:
+up 1104, degraded 28, down 9, idle 387.
 
-Currently down (8):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `mistralai/mistral-large-2512` | `mistral/eu` | Mistral | 25% | 0% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 53% | 0% |
+| `mistralai/mistral-large-2512` | `mistral/eu` | Mistral | 44% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 50% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 11% | 0% |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 12% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 4% | 0% |
 | `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 80% | n/a |
 | `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 0% | 0% |
-| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 25% | n/a |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

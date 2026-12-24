@@ -85,20 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-24T18:01:27+00:00 UTC)
+## Current status (2026-12-24T18:17:24+00:00 UTC)
 
-489 models polled, 1530 inference endpoints:
-up 1116, degraded 21, down 7, idle 384.
+489 models polled, 1531 inference endpoints:
+up 1123, degraded 25, down 7, idle 374.
 
 Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 67% | 100% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `moonshotai/highspeed` | Moonshot AI | 0% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 60% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 50% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `moonshotai/highspeed` | Moonshot AI | 14% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | n/a | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 40% | 20% |
 | `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 0% | 0% |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
 

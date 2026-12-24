@@ -85,19 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-24T15:48:30+00:00 UTC)
+## Current status (2026-12-24T16:03:26+00:00 UTC)
 
-489 models polled, 1535 inference endpoints:
-up 1100, degraded 25, down 5, idle 403.
+489 models polled, 1533 inference endpoints:
+up 1117, degraded 22, down 9, idle 383.
 
-Currently down (5):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | n/a |
+| `deepseek/deepseek-v4-pro-0813` | `deepinfra/fp8/flex` | DeepInfra | 85% | 67% |
+| `moonshotai/kimi-k3` | `fireworks/spot` | Fireworks | 80% | n/a |
+| `moonshotai/kimi-k3` | `fireworks` | Fireworks | 20% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `z-ai/glm-5.2` | `streamlake/fp8` | StreamLake | 50% | 100% |
-| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 30% | 0% |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 30% | 0% |
+| `qwen/qwen3-14b` | `deepinfra/fp8` | DeepInfra | 75% | n/a |
+| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 0% | 0% |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

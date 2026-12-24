@@ -85,24 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-24T01:15:58+00:00 UTC)
+## Current status (2026-12-24T01:30:57+00:00 UTC)
 
 489 models polled, 1534 inference endpoints:
-up 1123, degraded 30, down 9, idle 370.
+up 1107, degraded 37, down 7, idle 381.
 
-Currently down (9):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 60% | 60% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 60% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
 | `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | 0% |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 87% | n/a |
-| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 33% | n/a |
-| `z-ai/glm-5.3` | `sambanova` | SambaNova | 0% | n/a |
+| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 86% | 100% |
 | `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks` | Fireworks | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

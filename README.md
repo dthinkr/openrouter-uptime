@@ -85,19 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-24T16:47:43+00:00 UTC)
+## Current status (2026-12-24T17:03:07+00:00 UTC)
 
-489 models polled, 1534 inference endpoints:
-up 1131, degraded 18, down 5, idle 378.
+489 models polled, 1533 inference endpoints:
+up 1137, degraded 20, down 6, idle 368.
 
-Currently down (5):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 77% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 10% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 57% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 11% | 0% |
+| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | n/a |
 | `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

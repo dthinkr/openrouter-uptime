@@ -85,23 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-24T01:47:53+00:00 UTC)
+## Current status (2026-12-24T02:01:03+00:00 UTC)
 
-489 models polled, 1535 inference endpoints:
-up 1123, degraded 30, down 10, idle 370.
+489 models polled, 1536 inference endpoints:
+up 1113, degraded 26, down 9, idle 386.
 
-Currently down (10):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot/flex` | Fireworks | 86% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/flex` | Fireworks | 86% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `confidential-ai/fp8` | Confidential AI | 50% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-6.3-astra` | `google-vertex/global` | Google | 55% | 100% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `openai/gpt-6.3-astra` | `google-vertex/global` | Google | 44% | n/a |
 | `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | n/a | n/a |
-| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 7% | 40% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 78% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 54% | 0% |
+| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 20% | 20% |
 | `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 0% | 0% |
 | `z-ai/glm-5.3-flash` | `fireworks` | Fireworks | 0% | n/a |
 
@@ -112,9 +111,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-12-21 22:46** — provider `anyscale` changed its privacy policy url.
-- **2026-12-22 19:00** — **3 models added to the catalog in one poll**: `anthropic/claude-opus-5.6:batch`, `anthropic/claude-sonnet-5.6:batch`, `scaledown/toolcall-fast`.
-- **2026-12-22 21:03** — provider `thinkingmachines` changed its terms of service url.
 - **2026-12-22 21:03** — provider `thinkingmachines` changed its privacy policy url.
 - **2026-12-23 17:45** — provider `aion-labs` changed its privacy policy url.
 - **2026-12-23 17:45** — provider `nebius` changed its privacy policy url.
@@ -124,6 +120,9 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-12-23 20:18** — provider `makora` changed its terms of service url.
 - **2026-12-23 20:18** — provider `makora` changed its privacy policy url.
 - **2026-12-23 20:18** — provider `stepfun` changed its privacy policy url.
+- **2026-12-24 02:01** — provider `alchemy` changed its terms of service url.
+- **2026-12-24 02:01** — provider `alchemy` changed its privacy policy url.
+- **2026-12-24 02:01** — provider `alchemy` changed its status page.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 

@@ -85,25 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-24T00:45:52+00:00 UTC)
+## Current status (2026-12-24T01:00:56+00:00 UTC)
 
 489 models polled, 1534 inference endpoints:
-up 1110, degraded 34, down 10, idle 378.
+up 1112, degraded 27, down 14, idle 379.
 
-Currently down (10):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 60% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017` | `mistral/contributor` | Mistral | 0% | n/a |
-| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | n/a | n/a |
-| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 80% | 80% |
+| `cohere/command-r-08-2024` | `cohere` | Cohere | 80% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 80% | 80% |
+| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 100% | 100% |
+| `meta-llama/llama-guard-4-12b` | `deepinfra/bf16/priority` | DeepInfra | 52% | 20% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
+| `nvidia/nemotron-3.5-lightning` | `darkbloom/int4` | Darkbloom | 0% | n/a |
 | `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `qwen/qwen3.5-9b` | `deepinfra/bf16/priority` | DeepInfra | 91% | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
 | `qwen/qwen3.7-plus` | `alibaba/us-east-1` | Alibaba | 93% | 100% |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 94% | 100% |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 0% | 0% |
+| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 20% | n/a |
+| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 13% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

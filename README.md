@@ -85,22 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-25T03:32:24+00:00 UTC)
+## Current status (2026-12-25T03:46:19+00:00 UTC)
 
 489 models polled, 1525 inference endpoints:
-up 1103, degraded 18, down 7, idle 395.
+up 1093, degraded 24, down 7, idle 399.
 
 Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
 | `meta/muse-ember-1.1` | `azure` | Azure | 0% | 0% |
-| `meta/muse-wonder` | `azure` | Azure | 29% | 0% |
+| `meta/muse-wonder` | `azure` | Azure | 24% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 33% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8` | DeepInfra | 62% | 50% |
-| `qwen/qwen3.7-plus` | `alibaba/us-east-1` | Alibaba | 76% | 100% |
+| `perplexity/sonar-deep-research` | `perplexity` | Perplexity | 0% | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 33% | 0% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 20% | 0% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8` | DeepInfra | 33% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

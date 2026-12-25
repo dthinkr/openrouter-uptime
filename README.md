@@ -85,21 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-25T11:01:00+00:00 UTC)
+## Current status (2026-12-25T11:16:00+00:00 UTC)
 
-489 models polled, 1524 inference endpoints:
-up 1072, degraded 23, down 6, idle 421.
+489 models polled, 1525 inference endpoints:
+up 1066, degraded 23, down 11, idle 423.
 
-Currently down (6):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `meta/muse-ember-1.1` | `azure` | Azure | 17% | 0% |
-| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 48% | 80% |
-| `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 10% | 40% |
+| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 71% | 100% |
+| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 34% | 100% |
+| `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | 0% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 65% | 50% |
-| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 30% | n/a |
+| `nvidia/nemotron-3.5-super-vl` | `darkbloom/nvfp4` | Darkbloom | 94% | 75% |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 20% | n/a |
+| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 0% | n/a |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 33% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

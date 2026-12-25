@@ -85,19 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-25T14:31:00+00:00 UTC)
+## Current status (2026-12-25T14:45:58+00:00 UTC)
 
-489 models polled, 1525 inference endpoints:
-up 1099, degraded 23, down 4, idle 397.
+490 models polled, 1526 inference endpoints:
+up 1090, degraded 17, down 9, idle 408.
 
-Currently down (4):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `meta/muse-ember-1.1` | `azure` | Azure | 50% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 53% | 100% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | 0% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 43% | 60% |
 | `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 50% | 25% |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 21% | 0% |
+| `qwen/qwen3-14b` | `deepinfra/fp8` | DeepInfra | 71% | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8/priority` | DeepInfra | 36% | 33% |
+| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 37% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

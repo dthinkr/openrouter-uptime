@@ -85,18 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-25T20:45:57+00:00 UTC)
+## Current status (2026-12-25T21:00:51+00:00 UTC)
 
 490 models polled, 1522 inference endpoints:
-up 1073, degraded 14, down 8, idle 425.
+up 1064, degraded 12, down 10, idle 434.
 
-Currently down (8):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/ergo-1.0:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 52% | 0% |
-| `meta/muse-ember-1.1` | `azure` | Azure | 17% | 0% |
+| `google/gemini-3-flash-preview` | `google-vertex/global/flex` | Google | 83% | 100% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 57% | 100% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 7% | 0% |
+| `meta/muse-wonder` | `azure` | Azure | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
 | `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
 | `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |

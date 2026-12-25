@@ -85,22 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-25T10:02:30+00:00 UTC)
+## Current status (2026-12-25T10:17:09+00:00 UTC)
 
 489 models polled, 1524 inference endpoints:
-up 1083, degraded 28, down 7, idle 404.
+up 1071, degraded 27, down 9, idle 415.
 
-Currently down (7):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 50% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 23% | 0% |
+| `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | 0% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
 | `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 0% | n/a |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | n/a | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 97% | 100% |
-| `z-ai/glm-5.3-flash` | `doubleword/fp4` | Doubleword | 65% | n/a |
+| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | n/a | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 96% | 100% |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

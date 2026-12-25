@@ -85,20 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-25T07:30:54+00:00 UTC)
+## Current status (2026-12-25T07:48:08+00:00 UTC)
 
-488 models polled, 1523 inference endpoints:
-up 1076, degraded 15, down 5, idle 425.
+489 models polled, 1524 inference endpoints:
+up 1076, degraded 18, down 9, idle 419.
 
-Currently down (5):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 50% | n/a |
-| `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | 0% | 0% |
+| `deepseek/deepseek-r1-0528` | `deepinfra/fp4/flex` | DeepInfra | 71% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 17% | 20% |
+| `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `radixark/daisyrose-27b` | `deepinfra/fp8` | DeepInfra | 31% | 0% |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | n/a | n/a |
+| `qwen/qwen4-35b-a3b` | `dekallm` | DekaLLM | 0% | n/a |
+| `radixark/daisyrose-27b` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
+| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,21 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-25T01:01:42+00:00 UTC)
+## Current status (2026-12-25T01:16:51+00:00 UTC)
 
 489 models polled, 1523 inference endpoints:
-up 1080, degraded 15, down 6, idle 420.
+up 1094, degraded 19, down 6, idle 402.
 
 Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1214` | `inferact-vllm/fast` | Inferact vLLM | 60% | 100% |
-| `meta/muse-ember-1.1` | `azure` | Azure | 25% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 28% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 78% | 0% |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 40% | 0% |
 | `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 88% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 80% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

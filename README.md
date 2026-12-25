@@ -85,25 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-25T02:03:27+00:00 UTC)
+## Current status (2026-12-25T02:18:25+00:00 UTC)
 
 489 models polled, 1524 inference endpoints:
-up 1072, degraded 21, down 10, idle 419.
+up 1067, degraded 25, down 12, idle 418.
 
-Currently down (10):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 61% | 0% |
-| `meta/muse-spark-1.3` | `azure` | Azure | 35% | 40% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 20% | 0% |
+| `meta/muse-spark-1.3` | `azure` | Azure | 48% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 77% | 0% |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 29% | 0% |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 12% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 50% | n/a |
-| `z-ai/glm-5.4` | `alibaba` | Alibaba | 0% | n/a |
+| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 76% | 0% |
+| `nvidia/nemotron-3.5-super-vl` | `together/us` | Together | 0% | n/a |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 77% | 100% |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 25% | n/a |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 11% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks` | Fireworks | 33% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 33% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

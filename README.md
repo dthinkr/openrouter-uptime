@@ -85,20 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-25T09:03:24+00:00 UTC)
+## Current status (2026-12-25T09:16:09+00:00 UTC)
 
 489 models polled, 1526 inference endpoints:
-up 1086, degraded 17, down 5, idle 416.
+up 1076, degraded 25, down 7, idle 416.
 
-Currently down (5):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `meta/muse-ember-1.1` | `azure` | Azure | 33% | 20% |
-| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 77% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 17% | 0% |
+| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 65% | 75% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 83% | 40% |
+| `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | n/a | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 50% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

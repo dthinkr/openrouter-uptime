@@ -85,17 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-25T22:31:35+00:00 UTC)
+## Current status (2026-12-25T22:45:40+00:00 UTC)
 
 490 models polled, 1520 inference endpoints:
-up 1089, degraded 20, down 2, idle 407.
+up 1094, degraded 20, down 7, idle 397.
 
-Currently down (2):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | 0% | 0% |
+| `cohere/command-r-08-2024` | `cohere` | Cohere | 40% | n/a |
+| `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
+| `qwen/qwen3-14b` | `deepinfra/fp8/priority` | DeepInfra | 67% | n/a |
+| `qwen/qwen4-35b-a3b` | `dekallm` | DekaLLM | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | n/a |
+| `z-ai/glm-5.4` | `ornn` | Ornn | 47% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

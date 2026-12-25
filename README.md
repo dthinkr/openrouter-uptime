@@ -85,20 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-25T15:31:56+00:00 UTC)
+## Current status (2026-12-25T15:47:13+00:00 UTC)
 
 490 models polled, 1526 inference endpoints:
-up 1100, degraded 16, down 5, idle 403.
+up 1087, degraded 18, down 6, idle 413.
 
-Currently down (5):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `meta/muse-ember-1.1` | `azure` | Azure | 27% | 40% |
-| `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | 0% | 0% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 13% | 0% |
+| `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 31% | 0% |
-| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | n/a | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `qwen/qwen3-14b` | `deepinfra/fp8/priority` | DeepInfra | 71% | n/a |
+| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,31 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-26T09:02:14+00:00 UTC)
+## Current status (2026-12-26T09:15:52+00:00 UTC)
 
-491 models polled, 1521 inference endpoints:
-up 1064, degraded 16, down 23, idle 416.
+491 models polled, 1520 inference endpoints:
+up 1068, degraded 25, down 5, idle 420.
 
-Currently down (23):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `amazon-bedrock/global` | Amazon Bedrock | 62% | 100% |
-| `amazon/ergo-1.0` | `amazon-bedrock/us` | Amazon Bedrock | 40% | 100% |
-| `cohere/command-r-08-2024` | `cohere` | Cohere | 33% | n/a |
-| `google/gemma-4-26b-a4b-it` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 0% | n/a |
-| `google/gemma-4-31b-it` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 60% | 100% |
-| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 0% | n/a |
-| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 0% | n/a |
-| `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
+| `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | n/a | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 37% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 20% | 20% |
-| `openai/gpt-5.6-luna` | `amazon-bedrock/global` | Amazon Bedrock | 60% | 100% |
-| `openai/gpt-6-luna` | `amazon-bedrock/global` | Amazon Bedrock | 57% | 100% |
-| plus 8 more | | | | |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
+| `z-ai/glm-5.4` | `nex-agi/mxfp8` | Nex AGI | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

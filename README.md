@@ -85,22 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-26T07:00:43+00:00 UTC)
+## Current status (2026-12-26T07:18:02+00:00 UTC)
 
-491 models polled, 1534 inference endpoints:
-up 1076, degraded 20, down 7, idle 429.
+491 models polled, 1533 inference endpoints:
+up 1087, degraded 18, down 5, idle 421.
 
-Currently down (7):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 70% | 80% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `mistralai/mistral-large-2512` | `mistral/eu` | Mistral | 45% | 20% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 43% | 100% |
+| `google/gemma-4-26b-a4b-it` | `google-vertex/global` | Google | 89% | 100% |
 | `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | 0% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `tencent/hy4-flash` | `fireworks` | Fireworks | 75% | n/a |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

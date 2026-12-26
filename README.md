@@ -85,22 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-26T08:33:16+00:00 UTC)
+## Current status (2026-12-26T08:48:20+00:00 UTC)
 
 491 models polled, 1522 inference endpoints:
-up 1066, degraded 32, down 7, idle 415.
+up 1068, degraded 17, down 25, idle 410.
 
-Currently down (7):
+Currently down (25):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 57% | 0% |
+| `amazon/ergo-1.0` | `amazon-bedrock/global` | Amazon Bedrock | 57% | 60% |
+| `amazon/ergo-1.0` | `amazon-bedrock/us` | Amazon Bedrock | 52% | 0% |
+| `cohere/command-r-08-2024` | `cohere` | Cohere | 25% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 60% | 100% |
+| `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 50% | n/a |
+| `google/gemma-4-26b-a4b-it` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 54% | n/a |
+| `google/gemma-4-31b-it` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 50% | 60% |
+| `mistralai/mistral-large-2512` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 53% | 100% |
+| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 62% | n/a |
+| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 50% | n/a |
 | `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 70% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 23% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 0% | n/a |
-| `z-ai/glm-5.2` | `streamlake/fp8` | StreamLake | 57% | 100% |
-| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 0% | 0% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 30% | 0% |
+| plus 10 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

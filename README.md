@@ -85,27 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-26T20:01:40+00:00 UTC)
+## Current status (2026-12-26T20:17:49+00:00 UTC)
 
 493 models polled, 1532 inference endpoints:
-up 1052, degraded 21, down 12, idle 445.
+up 1047, degraded 22, down 8, idle 453.
 
-Currently down (12):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | n/a | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 59% | 20% |
-| `deepseek/deepseek-v4.1-flash-1214` | `nex-agi` | Nex AGI | 42% | n/a |
-| `deepseek/deepseek-v4.1-flash-1214:tee` | `tinfoil` | Tinfoil | 80% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 21% | 0% |
 | `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro:tee` | `tinfoil` | Tinfoil | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 59% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `chutes/fp4` | Chutes | 61% | 100% |
+| `openai/gpt-6.3-astra` | `azure` | Azure | 44% | 100% |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
+| `scaledown/toolcall-fast` | `scaledown/us` | ScaleDown | n/a | n/a |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `sail-research/fp4` | Sail Research | n/a | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

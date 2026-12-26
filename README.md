@@ -85,23 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-26T05:30:47+00:00 UTC)
+## Current status (2026-12-26T05:45:52+00:00 UTC)
 
-491 models polled, 1532 inference endpoints:
-up 1104, degraded 13, down 8, idle 405.
+491 models polled, 1531 inference endpoints:
+up 1076, degraded 18, down 8, idle 427.
 
 Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 39% | 0% |
-| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/flex` | DeepInfra | 87% | 80% |
-| `meta/muse-wonder` | `azure` | Azure | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 46% | 75% |
+| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/flex` | DeepInfra | 58% | n/a |
 | `mistralai/mistral-large-2512` | `mistral/zdr` | Mistral | 0% | n/a |
-| `mistralai/mistral-large-2512` | `mistral/eu` | Mistral | 0% | 0% |
-| `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
+| `mistralai/mistral-large-2512` | `mistral/eu` | Mistral | 0% | n/a |
+| `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | 0% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `xiaomi/mimo-v2.6-flash-mopd` | `featherless/fp8` | Featherless | 100% | 100% |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 20% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

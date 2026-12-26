@@ -85,26 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-26T10:46:25+00:00 UTC)
+## Current status (2026-12-26T11:01:49+00:00 UTC)
 
 491 models polled, 1523 inference endpoints:
-up 1073, degraded 25, down 12, idle 411.
+up 1069, degraded 25, down 6, idle 421.
 
-Currently down (12):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 43% | 100% |
-| `meta-llama/llama-guard-4-12b` | `deepinfra/bf16/priority` | DeepInfra | 0% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 48% | 0% |
 | `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
 | `qwen/qwen3.5-35b-a3b` | `deepinfra/fp8` | DeepInfra | 20% | n/a |
-| `qwen/qwen3.5-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
-| `qwen/qwen3.6-27b` | `deepinfra/fp8/flex` | DeepInfra | 67% | n/a |
-| `qwen/qwen3.6-27b` | `chutes/fp8` | Chutes | 41% | 100% |
-| `qwen/qwen3.6-27b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 80% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 83% | 100% |
 | `z-ai/glm-5.4` | `nex-agi/mxfp8` | Nex AGI | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

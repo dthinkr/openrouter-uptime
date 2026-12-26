@@ -85,26 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-26T00:45:43+00:00 UTC)
+## Current status (2026-12-26T01:01:00+00:00 UTC)
 
-490 models polled, 1523 inference endpoints:
-up 1084, degraded 19, down 11, idle 407.
+490 models polled, 1522 inference endpoints:
+up 1088, degraded 15, down 10, idle 407.
 
-Currently down (11):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 7% | 40% |
-| `deepseek/deepseek-v4-flash-0731` | `parasail/fp8` | Parasail | 73% | 100% |
-| `mistralai/mistral-large-2512` | `mistral/zdr` | Mistral | 23% | 0% |
-| `mistralai/mistral-large-2512` | `mistral/eu` | Mistral | 20% | 0% |
-| `mistralai/mistral-small-2603` | `mistral/zdr` | Mistral | 20% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 47% | 80% |
+| `deepseek/deepseek-v4.1-flash-1214` | `relace/fp8` | Relace | 52% | 0% |
+| `mistralai/mistral-large-2512` | `mistral/zdr` | Mistral | 0% | 0% |
+| `mistralai/mistral-large-2512` | `mistral/eu` | Mistral | 0% | 0% |
+| `mistralai/mistral-small-2603` | `mistral/zdr` | Mistral | 0% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 40% | n/a |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 33% | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 33% | n/a |
 | `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 33% | n/a |
-| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 17% | 0% |
+| `xiaomi/mimo-v2.6-flash-mopd` | `featherless/fp8` | Featherless | 100% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

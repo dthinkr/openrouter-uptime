@@ -85,20 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-26T00:16:52+00:00 UTC)
+## Current status (2026-12-26T00:31:43+00:00 UTC)
 
 490 models polled, 1523 inference endpoints:
-up 1073, degraded 23, down 5, idle 420.
+up 1068, degraded 24, down 13, idle 416.
 
-Currently down (5):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 20% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `parasail/fp8` | Parasail | 63% | 100% |
 | `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `mistralai/mistral-large-2512` | `mistral/zdr` | Mistral | 69% | 0% |
+| `mistralai/mistral-large-2512` | `mistral/eu` | Mistral | 66% | 0% |
+| `mistralai/mistral-small-2603` | `mistral/zdr` | Mistral | 67% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.7-plus` | `alibaba/us-east-1` | Alibaba | 93% | 60% |
-| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 20% | 20% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 33% | n/a |
+| `qwen/qwen3.7-plus` | `alibaba/us-east-1` | Alibaba | 93% | 100% |
+| `z-ai/glm-5.1` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
+| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 6% | n/a |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 40% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,28 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-27T16:48:01+00:00 UTC)
+## Current status (2026-12-27T17:03:16+00:00 UTC)
 
 496 models polled, 1537 inference endpoints:
-up 1096, degraded 26, down 13, idle 400.
+up 1085, degraded 26, down 14, idle 410.
 
-Currently down (13):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 30% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 42% | 100% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `meta/muse-glimmer-1.5:tee` | `chutes/fp4` | Chutes | 25% | 50% |
-| `meta/muse-wonder` | `azure` | Azure | 25% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 13% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 23% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 50% | 0% |
+| `meta/muse-glimmer-1.5:tee` | `chutes/fp4` | Chutes | 27% | n/a |
+| `meta/muse-wonder` | `azure` | Azure | 0% | n/a |
+| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.8-2.4t-a95b` | `fireworks` | Fireworks | 39% | 100% |
-| `reflection/beam-1.0-501b-a23b` | `reflection` | Reflection | 0% | n/a |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | n/a | n/a |
+| `openai/gpt-oss-120b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `qwen/qwen3.8-2.4t-a95b` | `fireworks` | Fireworks | 43% | 100% |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | n/a |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

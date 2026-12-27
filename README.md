@@ -85,26 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-27T08:31:38+00:00 UTC)
+## Current status (2026-12-27T08:45:57+00:00 UTC)
 
 496 models polled, 1536 inference endpoints:
-up 1090, degraded 19, down 11, idle 414.
+up 1072, degraded 19, down 11, idle 432.
 
 Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 62% | 100% |
-| `meta/muse-wonder` | `azure` | Azure | 78% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 70% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
+| `meta/muse-wonder` | `azure` | Azure | 71% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `dekallm` | DekaLLM | 67% | n/a |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | n/a | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 50% | 0% |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/flex` | DeepInfra | 80% | n/a |
+| `qwen/qwen4-35b-a3b` | `dekallm` | DekaLLM | 0% | n/a |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 89% | 40% |
-| `z-ai/glm-5.2` | `deepinfra/fp4/flex` | DeepInfra | 67% | 100% |
-| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 86% | 100% |
+| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,29 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-27T10:33:00+00:00 UTC)
+## Current status (2026-12-27T10:46:38+00:00 UTC)
 
 496 models polled, 1535 inference endpoints:
-up 1068, degraded 33, down 14, idle 418.
+up 1066, degraded 20, down 17, idle 430.
 
-Currently down (14):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1214` | `friendli` | Friendli | n/a | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 50% | 20% |
+| `deepseek/deepseek-v4.1-flash` | `crusoe/fp8/fast` | Crusoe | 50% | n/a |
 | `google/gemma-4-31b-it` | `friendli` | Friendli | 0% | 0% |
-| `nvidia/nemotron-3-super-120b-a12b` | `deepinfra/bf16/flex` | DeepInfra | 50% | 50% |
+| `nvidia/nemotron-3-super-120b-a12b` | `deepinfra/bf16/flex` | DeepInfra | 6% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 50% | n/a |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/flex` | DeepInfra | 18% | 0% |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8` | DeepInfra | 17% | 0% |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | n/a | n/a |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 0% | n/a |
-| `z-ai/glm-5.2` | `friendli` | Friendli | 0% | 0% |
-| `z-ai/glm-5.3` | `friendli` | Friendli | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/spot/flex` | Fireworks | 70% | 100% |
-| `z-ai/glm-5.3-flash` | `friendli` | Friendli | 0% | 0% |
-| `z-ai/glm-5.4` | `friendli` | Friendli | n/a | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 13% | 0% |
+| `z-ai/glm-5.2` | `friendli` | Friendli | 10% | 60% |
+| `z-ai/glm-5.3` | `friendli` | Friendli | 3% | 20% |
+| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 73% | 100% |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

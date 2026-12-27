@@ -85,28 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-27T09:46:08+00:00 UTC)
+## Current status (2026-12-27T10:01:00+00:00 UTC)
 
 496 models polled, 1535 inference endpoints:
-up 1072, degraded 23, down 13, idle 425.
+up 1067, degraded 28, down 15, idle 423.
 
-Currently down (13):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `google/gemma-4-31b-it` | `friendli` | Friendli | 20% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 43% | 20% |
+| `deepseek/deepseek-v4.1-flash-1214` | `friendli` | Friendli | 50% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `google/gemma-4-31b-it` | `friendli` | Friendli | 0% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 56% | n/a |
+| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 50% | 100% |
+| `qwen/qwen4-35b-a3b` | `dekallm` | DekaLLM | 87% | 100% |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | n/a | n/a |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `z-ai/glm-5.2` | `friendli` | Friendli | 33% | 0% |
-| `z-ai/glm-5.3` | `friendli` | Friendli | 70% | 0% |
-| `z-ai/glm-5.3-flash` | `friendli` | Friendli | 33% | 0% |
-| `z-ai/glm-5.4` | `nex-agi/mxfp8` | Nex AGI | 0% | n/a |
-| `z-ai/glm-5.4` | `friendli` | Friendli | n/a | n/a |
+| `z-ai/glm-5.2` | `friendli` | Friendli | 0% | 0% |
+| `z-ai/glm-5.3` | `friendli` | Friendli | 27% | 0% |
+| `z-ai/glm-5.3-flash` | `friendli` | Friendli | 0% | 0% |
+| `z-ai/glm-5.4` | `friendli` | Friendli | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,26 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-27T19:17:17+00:00 UTC)
+## Current status (2026-12-27T19:31:47+00:00 UTC)
 
 496 models polled, 1537 inference endpoints:
-up 1093, degraded 18, down 11, idle 413.
+up 1093, degraded 19, down 10, idle 413.
 
-Currently down (11):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 30% | 80% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 40% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 57% | 20% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 37% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
 | `openai/gpt-6-luna` | `openai` | OpenAI | 23% | 60% |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 63% | 40% |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | n/a | n/a |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 40% | n/a |
+| `reflection/beam-1.0-501b-a23b` | `reflection` | Reflection | 35% | 75% |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 62% | 100% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 27% | 40% |
-| `z-ai/glm-5.4` | `pearl-research/fp8` | Pearl Research | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 73% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 53% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

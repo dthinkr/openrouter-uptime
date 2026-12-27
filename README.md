@@ -85,27 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-27T22:31:00+00:00 UTC)
+## Current status (2026-12-27T22:47:13+00:00 UTC)
 
-496 models polled, 1536 inference endpoints:
-up 1080, degraded 14, down 12, idle 428.
+496 models polled, 1535 inference endpoints:
+up 1078, degraded 20, down 6, idle 429.
 
-Currently down (12):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `cohere/command-r-08-2024` | `cohere` | Cohere | 33% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 29% | 100% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 33% | n/a |
 | `meta/muse-wonder` | `azure` | Azure | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 73% | 100% |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | n/a | n/a |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `scaledown/toolcall-fast` | `scaledown/us` | ScaleDown | n/a | n/a |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 30% | 40% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 23% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

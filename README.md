@@ -85,29 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-27T11:00:53+00:00 UTC)
+## Current status (2026-12-27T11:15:58+00:00 UTC)
 
 496 models polled, 1535 inference endpoints:
-up 1068, degraded 18, down 14, idle 433.
+up 1064, degraded 31, down 11, idle 427.
 
-Currently down (14):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 63% | 100% |
-| `google/gemma-4-31b-it` | `friendli` | Friendli | 50% | 100% |
-| `nvidia/nemotron-3-super-120b-a12b` | `deepinfra/bf16/flex` | DeepInfra | 11% | 100% |
+| `meta/muse-wonder` | `azure` | Azure | 33% | 0% |
+| `nvidia/nemotron-3-super-120b-a12b` | `deepinfra/bf16/flex` | DeepInfra | 33% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-30b-a3b-instruct-2507:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/flex` | DeepInfra | 14% | n/a |
-| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
+| `qwen/qwen3-30b-a3b-instruct-2507:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/flex` | DeepInfra | 38% | n/a |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8` | DeepInfra | 21% | n/a |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | n/a |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 3% | 0% |
-| `z-ai/glm-5.2` | `friendli` | Friendli | 57% | 100% |
-| `z-ai/glm-5.3` | `friendli` | Friendli | 53% | 100% |
-| `z-ai/glm-5.3-flash` | `friendli` | Friendli | 57% | 100% |
-| `z-ai/glm-5.4` | `friendli` | Friendli | n/a | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

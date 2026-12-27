@@ -85,27 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-27T02:46:59+00:00 UTC)
+## Current status (2026-12-27T03:01:23+00:00 UTC)
 
 495 models polled, 1531 inference endpoints:
-up 1043, degraded 27, down 12, idle 447.
+up 1055, degraded 24, down 10, idle 440.
 
-Currently down (12):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-r1-0528` | `siliconflow/fp8` | SiliconFlow | n/a | n/a |
-| `mistralai/mistral-nemo:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
+| `moonshotai/kimi-k3.1-pro:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-6-luna` | `openai` | OpenAI | 13% | 20% |
-| `openai/gpt-oss-120b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3.5-9b` | `siliconflow/fp8` | SiliconFlow | 34% | 80% |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | n/a | n/a |
+| `openai/gpt-6-luna` | `openai` | OpenAI | 30% | 100% |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall-fast` | `scaledown/us` | ScaleDown | n/a | n/a |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | 0% |
-| `z-ai/glm-5.2` | `streamlake/fp8` | StreamLake | 3% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 25% | n/a |
+| `z-ai/glm-5.2` | `streamlake/fp8` | StreamLake | 37% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

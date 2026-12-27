@@ -85,28 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-27T12:33:24+00:00 UTC)
+## Current status (2026-12-27T12:46:31+00:00 UTC)
 
 496 models polled, 1537 inference endpoints:
-up 1072, degraded 25, down 13, idle 425.
+up 1068, degraded 24, down 10, idle 433.
 
-Currently down (13):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 67% | 80% |
-| `deepseek/deepseek-v4.1-flash-1214` | `tenstorrent/fp8` | Tenstorrent | 83% | 100% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 80% | 100% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 50% | 100% |
 | `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | n/a |
-| `mistralai/mistral-large-2512` | `mistral/zdr` | Mistral | 25% | n/a |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `kt/nvfp4` | KT | 0% | 0% |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `kt/nvfp4` | KT | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
 | `openai/gpt-6-luna` | `openai` | OpenAI | 0% | 0% |
-| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 33% | n/a |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | n/a | n/a |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 47% | 20% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 43% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

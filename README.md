@@ -85,26 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-27T21:30:59+00:00 UTC)
+## Current status (2026-12-27T21:46:23+00:00 UTC)
 
 496 models polled, 1536 inference endpoints:
-up 1083, degraded 17, down 11, idle 423.
+up 1078, degraded 18, down 9, idle 429.
 
-Currently down (11):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 90% | 100% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 83% | 60% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
 | `openai/gpt-6-luna` | `openai` | OpenAI | 0% | 0% |
-| `openai/gpt-6.3-astra` | `google-vertex/global` | Google | 69% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 20% | n/a |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 74% | 100% |
-| `openai/gpt-oss-20b` | `coreweave/fp4` | CoreWeave | 93% | 60% |
+| `openai/gpt-6.3-astra` | `google-vertex/global` | Google | 0% | 0% |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 50% | n/a |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | n/a | n/a |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 13% | 20% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 7% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

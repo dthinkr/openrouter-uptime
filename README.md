@@ -85,25 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-27T21:17:39+00:00 UTC)
+## Current status (2026-12-27T21:30:59+00:00 UTC)
 
 496 models polled, 1536 inference endpoints:
-up 1076, degraded 13, down 10, idle 435.
+up 1083, degraded 17, down 11, idle 423.
 
-Currently down (10):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 83% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 90% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
 | `openai/gpt-6-luna` | `openai` | OpenAI | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 77% | 80% |
+| `openai/gpt-6.3-astra` | `google-vertex/global` | Google | 69% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 20% | n/a |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 74% | 100% |
+| `openai/gpt-oss-20b` | `coreweave/fp4` | CoreWeave | 93% | 60% |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | n/a | n/a |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 10% | 20% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 13% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

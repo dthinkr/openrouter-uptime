@@ -85,24 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-28T20:47:55+00:00 UTC)
+## Current status (2026-12-28T21:01:14+00:00 UTC)
 
 491 models polled, 1527 inference endpoints:
-up 1133, degraded 13, down 9, idle 371.
+up 1121, degraded 15, down 6, idle 384.
 
-Currently down (9):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 12% | 0% |
-| `google/gemma-4-31b-it:tee` | `cohere/bf16` | Cohere | 50% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 25% | 80% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 73% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 80% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 50% | 100% |
-| `z-ai/glm-5.3-flash` | `open-inference/fp4` | OpenInference | 14% | n/a |
-| `z-ai/glm-5.4` | `amazon-bedrock/global` | Amazon Bedrock | 50% | 50% |
-| `z-ai/glm-5.4` | `amazon-bedrock/us` | Amazon Bedrock | 50% | 50% |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 67% | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8/priority` | DeepInfra | 61% | 100% |
+| `z-ai/glm-5.4` | `amazon-bedrock/global` | Amazon Bedrock | 50% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

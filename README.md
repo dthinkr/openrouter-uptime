@@ -85,19 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-28T16:02:09+00:00 UTC)
+## Current status (2026-12-28T16:17:31+00:00 UTC)
 
 491 models polled, 1525 inference endpoints:
-up 1135, degraded 20, down 4, idle 365.
+up 1111, degraded 31, down 7, idle 375.
 
-Currently down (4):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 33% | 80% |
-| `meta/muse-wonder` | `azure` | Azure | 71% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 73% | 40% |
+| `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 0% | 0% |
+| `meta/muse-wonder` | `azure` | Azure | 0% | 0% |
+| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 31% | n/a |
+| `moonshotai/kimi-k2.6` | `deepinfra/fp4/priority` | DeepInfra | 59% | 40% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `qwen/qwen3.8-27b` | `doubleword/fp8` | Doubleword | 71% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

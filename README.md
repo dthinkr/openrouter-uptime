@@ -85,24 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-28T22:17:01+00:00 UTC)
+## Current status (2026-12-28T22:31:36+00:00 UTC)
 
-491 models polled, 1526 inference endpoints:
-up 1106, degraded 20, down 9, idle 390.
+491 models polled, 1527 inference endpoints:
+up 1100, degraded 30, down 7, idle 389.
 
-Currently down (9):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 47% | 0% |
-| `google/gemma-4-31b-it` | `deepinfra/fp8/flex` | DeepInfra | 67% | 100% |
-| `mistralai/mistral-nemo` | `io-net/fp8` | Io Net | 96% | 75% |
-| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 0% | n/a |
-| `moonshotai/kimi-k2.6` | `deepinfra/fp4/priority` | DeepInfra | 70% | 40% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 43% | 60% |
+| `mistralai/mistral-nemo` | `io-net/fp8` | Io Net | 92% | n/a |
+| `moonshotai/kimi-k2.6` | `deepinfra/fp4/priority` | DeepInfra | 70% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 64% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 33% | 20% |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 40% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 60% | 100% |
+| `qwen/qwen3.6-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 25% | n/a |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,31 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-28T13:03:19+00:00 UTC)
+## Current status (2026-12-28T13:16:11+00:00 UTC)
 
-496 models polled, 1535 inference endpoints:
-up 1115, degraded 29, down 18, idle 371.
+491 models polled, 1527 inference endpoints:
+up 1107, degraded 31, down 15, idle 373.
 
-Currently down (18):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 31% | 50% |
+| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 50% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 50% | n/a |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 57% | 25% |
 | `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 72% | 100% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 33% | n/a |
+| `meta/muse-glimmer-1.5` | `nextbit/fp4` | NextBit | 75% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
-| `qwen/qwen3-30b-a3b-instruct-2507:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.8-27b` | `primeintellect/flex` | PrimeIntellect | 15% | 0% |
-| `qwen/qwen3.8-27b` | `primeintellect/fp8` | PrimeIntellect | 5% | 0% |
-| `qwen/qwen3.8-27b` | `primeintellect/fast` | PrimeIntellect | 0% | 0% |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| plus 3 more | | | | |
+| `qwen/qwen3.8-27b` | `primeintellect/flex` | PrimeIntellect | 25% | n/a |
+| `qwen/qwen3.8-27b` | `primeintellect/fp8` | PrimeIntellect | 0% | n/a |
+| `qwen/qwen3.8-27b` | `primeintellect/fast` | PrimeIntellect | 0% | n/a |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 33% | 100% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 27% | 100% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 27% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 75% | n/a |
+| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -118,7 +117,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-12-22 21:03** — provider `thinkingmachines` changed its privacy policy url.
 - **2026-12-23 17:45** — provider `aion-labs` changed its privacy policy url.
 - **2026-12-23 17:45** — provider `nebius` changed its privacy policy url.
 - **2026-12-23 17:45** — provider `z-ai` changed its terms of service url.
@@ -130,6 +128,7 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-12-24 02:01** — provider `alchemy` changed its terms of service url.
 - **2026-12-24 02:01** — provider `alchemy` changed its privacy policy url.
 - **2026-12-24 02:01** — provider `alchemy` changed its status page.
+- **2026-12-28 13:16** — **5 models removed from the catalog in one poll**: `anthropic/claude-opus-4.1:batch`, `google/gemini-2.5-pro-preview`, `google/gemini-3-pro-image-preview`, `google/gemini-3.1-flash-image-preview`, `google/gemini-3.1-flash-lite-preview`.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 

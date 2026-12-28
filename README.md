@@ -85,24 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-28T03:16:46+00:00 UTC)
+## Current status (2026-12-28T03:32:13+00:00 UTC)
 
-496 models polled, 1532 inference endpoints:
-up 1088, degraded 24, down 9, idle 409.
+496 models polled, 1531 inference endpoints:
+up 1094, degraded 25, down 12, idle 398.
 
-Currently down (9):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 10% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 10% | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 77% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
 | `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
+| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen3.8-2.4t-a95b` | `fireworks` | Fireworks | 100% | 100% |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | n/a |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall-fast` | `scaledown/us` | ScaleDown | n/a | n/a |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 50% | n/a |
+| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 0% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 37% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,30 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-28T11:31:37+00:00 UTC)
+## Current status (2026-12-28T11:48:31+00:00 UTC)
 
-496 models polled, 1533 inference endpoints:
-up 1099, degraded 26, down 15, idle 391.
+496 models polled, 1534 inference endpoints:
+up 1097, degraded 17, down 16, idle 402.
 
-Currently down (15):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v3.2:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 13% | 0% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 40% | n/a |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | 30% | 20% |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 65% | 100% |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 0% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `meta/muse-wonder` | `azure` | Azure | 25% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | 13% | 80% |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 67% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 50% | n/a |
-| `qwen/qwen3-14b` | `deepinfra/fp8/priority` | DeepInfra | 64% | n/a |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `radixark/daisyrose-27b` | `deepinfra/fp8` | DeepInfra | 50% | n/a |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 57% | 0% |
+| `qwen/qwen3-14b` | `deepinfra/fp8/priority` | DeepInfra | 50% | 0% |
+| `qwen/qwen3.8-27b` | `primeintellect/flex` | PrimeIntellect | 72% | 20% |
+| `qwen/qwen3.8-27b` | `primeintellect/fp8` | PrimeIntellect | 11% | 0% |
+| `qwen/qwen3.8-27b` | `primeintellect/fast` | PrimeIntellect | 0% | 0% |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | n/a |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

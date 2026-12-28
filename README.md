@@ -85,10 +85,10 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-28T07:17:46+00:00 UTC)
+## Current status (2026-12-28T07:30:56+00:00 UTC)
 
 496 models polled, 1530 inference endpoints:
-up 1093, degraded 31, down 6, idle 398.
+up 1091, degraded 30, down 6, idle 401.
 
 Currently down (6):
 
@@ -98,8 +98,8 @@ Currently down (6):
 | `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 67% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 97% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 3% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

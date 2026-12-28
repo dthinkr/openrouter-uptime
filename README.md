@@ -85,19 +85,19 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-28T15:33:01+00:00 UTC)
+## Current status (2026-12-28T15:46:35+00:00 UTC)
 
 491 models polled, 1525 inference endpoints:
-up 1132, degraded 28, down 4, idle 360.
+up 1134, degraded 23, down 4, idle 363.
 
 Currently down (4):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 37% | 0% |
-| `moonshotai/kimi-k2.7-code` | `coreweave/int4` | CoreWeave | 71% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 13% | 0% |
+| `moonshotai/kimi-k2.7-code` | `coreweave/int4` | CoreWeave | 79% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 3% | 0% |
+| `qwen/qwen3.6-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

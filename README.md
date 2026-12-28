@@ -85,30 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-28T13:16:11+00:00 UTC)
+## Current status (2026-12-28T13:32:42+00:00 UTC)
 
 491 models polled, 1527 inference endpoints:
-up 1107, degraded 31, down 15, idle 373.
+up 1087, degraded 42, down 11, idle 386.
 
-Currently down (15):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 50% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 50% | n/a |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 57% | 25% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `amazon/ergo-1.0:tee` | `chutes/mxfp4` | Chutes | 50% | 0% |
+| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 53% | 0% |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 44% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 3% | 0% |
 | `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 33% | n/a |
-| `meta/muse-glimmer-1.5` | `nextbit/fp4` | NextBit | 75% | n/a |
+| `meta/muse-glimmer-1.5` | `nextbit/fp4` | NextBit | 33% | n/a |
+| `meta/muse-glimmer-1.5:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `meta/muse-wonder` | `azure` | Azure | 0% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.8-27b` | `primeintellect/flex` | PrimeIntellect | 25% | n/a |
-| `qwen/qwen3.8-27b` | `primeintellect/fp8` | PrimeIntellect | 0% | n/a |
-| `qwen/qwen3.8-27b` | `primeintellect/fast` | PrimeIntellect | 0% | n/a |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 33% | 100% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 27% | 100% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 27% | 100% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 75% | n/a |
-| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 0% | n/a |
+| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 75% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

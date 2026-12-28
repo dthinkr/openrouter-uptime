@@ -85,27 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-28T05:31:24+00:00 UTC)
+## Current status (2026-12-28T05:45:57+00:00 UTC)
 
 496 models polled, 1530 inference endpoints:
-up 1085, degraded 18, down 12, idle 413.
+up 1088, degraded 23, down 11, idle 406.
 
-Currently down (12):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `siliconflow/fp8` | SiliconFlow | 57% | 100% |
-| `deepseek/deepseek-v4-flash-0731` | `siliconflow/fp8` | SiliconFlow | 66% | 100% |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 33% | 50% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 20% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
 | `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 43% | 60% |
-| `meta/muse-wonder` | `azure` | Azure | 57% | n/a |
+| `meta/muse-wonder` | `azure` | Azure | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 10% | 0% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 61% | 40% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 13% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

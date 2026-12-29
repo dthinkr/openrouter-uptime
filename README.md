@@ -85,22 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T15:17:20+00:00 UTC)
+## Current status (2026-12-29T15:30:49+00:00 UTC)
 
 491 models polled, 1528 inference endpoints:
-up 1129, degraded 29, down 7, idle 362.
+up 1121, degraded 26, down 12, idle 368.
 
-Currently down (7):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v3.2:tee` | `chutes/fp8` | Chutes | 0% | 0% |
-| `meta/muse-glimmer-1.5:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `minimax/minimax-m3` | `deepinfra/fp8/flex` | DeepInfra | 67% | n/a |
-| `mistralai/mistral-nemo:tee` | `chutes/fp8` | Chutes | 30% | 33% |
-| `moonshotai/kimi-k2.7-code` | `coreweave/int4` | CoreWeave | 83% | 40% |
+| `deepseek/deepseek-v4.1-flash-1214` | `ornn/fp8` | Ornn | 32% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | 100% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 86% | n/a |
+| `mistralai/mistral-nemo:tee` | `chutes/fp8` | Chutes | 42% | 50% |
+| `moonshotai/kimi-k2.7-code` | `coreweave/int4` | CoreWeave | 83% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 73% | 100% |
 | `qwen/qwen3-coder-next:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `qwen/qwen3.5-9b` | `together` | Together | 57% | 100% |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 38% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

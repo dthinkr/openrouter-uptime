@@ -85,18 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T01:01:39+00:00 UTC)
+## Current status (2026-12-29T01:16:16+00:00 UTC)
 
 491 models polled, 1526 inference endpoints:
-up 1077, degraded 33, down 3, idle 412.
+up 1091, degraded 23, down 5, idle 406.
 
-Currently down (3):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `meta/muse-ember-1.1` | `azure` | Azure | 47% | 0% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 7% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 57% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 21% | 100% |
+| `qwen/qwen3.5-9b` | `primeintellect/bf16` | PrimeIntellect | 33% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,20 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T15:02:54+00:00 UTC)
+## Current status (2026-12-29T15:17:20+00:00 UTC)
 
 491 models polled, 1528 inference endpoints:
-up 1124, degraded 29, down 5, idle 369.
+up 1129, degraded 29, down 7, idle 362.
 
-Currently down (5):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 31% | 100% |
+| `deepseek/deepseek-v3.2:tee` | `chutes/fp8` | Chutes | 0% | 0% |
 | `meta/muse-glimmer-1.5:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `minimax/minimax-m3` | `deepinfra/fp8/flex` | DeepInfra | 83% | n/a |
+| `minimax/minimax-m3` | `deepinfra/fp8/flex` | DeepInfra | 67% | n/a |
+| `mistralai/mistral-nemo:tee` | `chutes/fp8` | Chutes | 30% | 33% |
+| `moonshotai/kimi-k2.7-code` | `coreweave/int4` | CoreWeave | 83% | 40% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 38% | n/a |
+| `qwen/qwen3-coder-next:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

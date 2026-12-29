@@ -85,28 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T20:46:13+00:00 UTC)
+## Current status (2026-12-29T21:00:49+00:00 UTC)
 
 491 models polled, 1535 inference endpoints:
-up 1101, degraded 28, down 14, idle 391.
+up 1116, degraded 24, down 11, idle 383.
 
-Currently down (14):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 78% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 43% | 0% |
-| `qwen/qwen3.5-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 50% | n/a |
-| `qwen/qwen3.5-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 20% | n/a |
-| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/flex` | DeepInfra | 78% | 0% |
-| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 89% | 33% |
+| `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 57% | 40% |
+| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 57% | 40% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 56% | 0% |
+| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 4% | 0% |
+| `qwen/qwen3.5-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 67% | 100% |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/flex` | DeepInfra | 29% | n/a |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 53% | 0% |
 | `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 83% | 100% |
-| `qwen/qwen3.5-9b` | `siliconflow/fp8` | SiliconFlow | 42% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `ambient/fp8` | Ambient | 0% | n/a |
 | `qwen/qwen3.7-plus` | `alibaba/us-east-1` | Alibaba | 93% | 100% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 7% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 77% | n/a |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 10% | 0% |
 | `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

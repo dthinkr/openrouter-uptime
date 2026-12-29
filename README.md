@@ -85,22 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T08:46:58+00:00 UTC)
+## Current status (2026-12-29T09:00:38+00:00 UTC)
 
 491 models polled, 1527 inference endpoints:
-up 1116, degraded 25, down 8, idle 377.
+up 1097, degraded 31, down 7, idle 391.
 
-Currently down (8):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 50% | 100% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 40% | n/a |
+| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 57% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 61% | 100% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `chutes/fp4` | Chutes | 0% | n/a |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 60% | 0% |
-| `tencent/hy4` | `tencent/fp4` | Tencent | 0% | n/a |
+| `openai/gpt-6.1-sol` | `openai/flex` | OpenAI | 40% | 60% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 27% | 20% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 63% | 80% |
 | `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 94% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

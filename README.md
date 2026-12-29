@@ -85,26 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T14:15:40+00:00 UTC)
+## Current status (2026-12-29T14:33:13+00:00 UTC)
 
 491 models polled, 1528 inference endpoints:
-up 1111, degraded 24, down 11, idle 381.
+up 1128, degraded 25, down 11, idle 363.
 
 Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 32% | 0% |
+| `cohere/command-r-08-2024` | `cohere` | Cohere | 33% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 50% | 60% |
-| `moonshotai/kimi-k3.1-pro` | `moonshotai/highspeed` | Moonshot AI | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 75% | 100% |
-| `openai/gpt-6.3-astra` | `azure` | Azure | 38% | n/a |
-| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 93% | 100% |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 54% | 20% |
+| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 56% | 75% |
+| `openai/gpt-6.3-astra` | `azure` | Azure | 33% | n/a |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 0% | 0% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 30% | 60% |
+| `z-ai/glm-5.3` | `parasail/fp4` | Parasail | 67% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,17 +85,18 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T16:02:59+00:00 UTC)
+## Current status (2026-12-29T16:17:19+00:00 UTC)
 
 491 models polled, 1527 inference endpoints:
-up 1112, degraded 38, down 2, idle 374.
+up 1138, degraded 24, down 3, idle 361.
 
-Currently down (2):
+Currently down (3):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 67% | 33% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 63% | 60% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 69% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

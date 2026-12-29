@@ -85,26 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T04:32:34+00:00 UTC)
+## Current status (2026-12-29T04:47:20+00:00 UTC)
 
-491 models polled, 1525 inference endpoints:
-up 1085, degraded 22, down 11, idle 406.
+491 models polled, 1526 inference endpoints:
+up 1078, degraded 29, down 8, idle 410.
 
-Currently down (11):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 60% | 80% |
+| `meta/muse-wonder` | `azure` | Azure | 64% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
 | `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
-| `qwen/qwen3.5-122b-a10b` | `alibaba` | Alibaba | 3% | 0% |
-| `qwen/qwen3.5-35b-a3b` | `alibaba` | Alibaba | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 60% | 0% |
+| `qwen/qwen3.5-122b-a10b` | `alibaba` | Alibaba | 0% | 0% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 67% | 100% |
 | `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 43% | n/a |
+| `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

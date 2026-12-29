@@ -85,22 +85,19 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T00:33:07+00:00 UTC)
+## Current status (2026-12-29T00:47:49+00:00 UTC)
 
 491 models polled, 1526 inference endpoints:
-up 1106, degraded 23, down 7, idle 389.
+up 1087, degraded 33, down 4, idle 401.
 
-Currently down (7):
+Currently down (4):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `cohere/command-r-08-2024` | `cohere` | Cohere | 100% | 100% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 40% | 40% |
-| `deepseek/deepseek-v4.1-flash-1214` | `fireworks/flex` | Fireworks | 23% | 0% |
-| `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 67% | n/a |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 57% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214` | `fireworks/flex` | Fireworks | 30% | 100% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 44% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.5-9b` | `primeintellect/flex` | PrimeIntellect | 46% | 0% |
+| `qwen/qwen3.5-9b` | `primeintellect/flex` | PrimeIntellect | 12% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

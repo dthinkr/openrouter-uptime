@@ -85,21 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T02:05:01+00:00 UTC)
+## Current status (2026-12-29T02:17:16+00:00 UTC)
 
 491 models polled, 1526 inference endpoints:
-up 1106, degraded 17, down 6, idle 396.
+up 1105, degraded 22, down 5, idle 393.
 
-Currently down (6):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 70% | 100% |
-| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 48% | 100% |
+| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 77% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 73% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `z-ai/glm-5.2` | `alibaba/us-east-1` | Alibaba | 0% | n/a |
-| `z-ai/glm-5.3` | `doubleword/nvfp4/eu` | Doubleword | 52% | 40% |
-| `z-ai/glm-5.3` | `doubleword/nvfp4` | Doubleword | 50% | 100% |
+| `z-ai/glm-5.3` | `doubleword/nvfp4/eu` | Doubleword | 32% | 80% |
+| `z-ai/glm-5.3` | `doubleword/nvfp4` | Doubleword | 36% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

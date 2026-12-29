@@ -85,22 +85,19 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T12:32:54+00:00 UTC)
+## Current status (2026-12-29T12:46:37+00:00 UTC)
 
 491 models polled, 1527 inference endpoints:
-up 1108, degraded 29, down 7, idle 382.
+up 1125, degraded 25, down 4, idle 372.
 
-Currently down (7):
+Currently down (4):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 47% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 40% | 50% |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 50% | 40% |
-| `moonshotai/kimi-k3.1-pro` | `morph/fp8` | Morph | 71% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 60% | 100% |
+| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 53% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `morph/fp8` | Morph | 67% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 57% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

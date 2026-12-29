@@ -85,20 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T18:32:20+00:00 UTC)
+## Current status (2026-12-29T18:47:34+00:00 UTC)
 
 491 models polled, 1532 inference endpoints:
-up 1114, degraded 25, down 5, idle 387.
+up 1111, degraded 25, down 7, idle 388.
 
-Currently down (5):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-r1-0528` | `deepinfra/fp4/flex` | DeepInfra | 44% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 27% | 0% |
+| `cohere/command-r-08-2024` | `cohere` | Cohere | 55% | 50% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 13% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 82% | 0% |
-| `qwen/qwen4-35b-a3b` | `dekallm` | DekaLLM | 72% | 60% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 70% | 100% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 30% | 20% |
+| `qwen/qwen4-35b-a3b` | `dekallm` | DekaLLM | 74% | 100% |
+| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

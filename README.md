@@ -85,24 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T13:47:54+00:00 UTC)
+## Current status (2026-12-29T14:00:27+00:00 UTC)
 
 491 models polled, 1528 inference endpoints:
-up 1124, degraded 20, down 9, idle 374.
+up 1122, degraded 21, down 8, idle 376.
 
-Currently down (9):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 23% | 40% |
+| `deepseek/deepseek-v4-pro-0813` | `deepinfra/fp8/flex` | DeepInfra | 64% | 100% |
 | `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 50% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 30% | 75% |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 36% | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 47% | 40% |
 | `meta/muse-glimmer-1.5:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-30b-a3b-instruct-2507:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 61% | n/a |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 44% | 67% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 22% | n/a |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 67% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

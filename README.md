@@ -85,23 +85,17 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T15:47:36+00:00 UTC)
+## Current status (2026-12-29T16:02:59+00:00 UTC)
 
-491 models polled, 1528 inference endpoints:
-up 1119, degraded 31, down 8, idle 369.
+491 models polled, 1527 inference endpoints:
+up 1112, degraded 38, down 2, idle 374.
 
-Currently down (8):
+Currently down (2):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2:tee` | `chutes/fp8` | Chutes | 44% | 100% |
-| `deepseek/deepseek-v4.1-flash-1214` | `ornn/fp8` | Ornn | 35% | 100% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 100% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 76% | 100% |
-| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 50% | 100% |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 39% | 80% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 63% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,25 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T22:16:21+00:00 UTC)
+## Current status (2026-12-30T22:31:34+00:00 UTC)
 
 491 models polled, 1532 inference endpoints:
-up 1082, degraded 28, down 10, idle 411.
+up 1107, degraded 26, down 13, idle 385.
 
-Currently down (10):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-sonnet-5.6` | `azure/global` | Azure | 67% | n/a |
 | `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 33% | 80% |
 | `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 57% | 40% |
 | `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 0% | 0% |
-| `qwen/qwen3.5-9b` | `together` | Together | 47% | 40% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 7% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 53% | 0% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 6% | n/a |
+| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 33% | 0% |
+| `qwen/qwen3.5-9b` | `together` | Together | 17% | 20% |
+| `qwen/qwen3.8-27b` | `deepinfra/fp8` | DeepInfra | 39% | 100% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 3% | 0% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 43% | 60% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 50% | 60% |
 | `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 86% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

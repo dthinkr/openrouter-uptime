@@ -85,24 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T20:00:42+00:00 UTC)
+## Current status (2026-12-30T20:16:13+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1113, degraded 34, down 9, idle 376.
+up 1113, degraded 29, down 10, idle 380.
 
-Currently down (9):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/ergo-1.0` | `morph/fp4` | Morph | 0% | 0% |
 | `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 10% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 62% | n/a |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `deepinfra/fp4/flex` | DeepInfra | 37% | 100% |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 45% | 100% |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 44% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 27% | 40% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `deepinfra/fp4/flex` | DeepInfra | 70% | 100% |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 79% | 100% |
+| `qwen/qwen3.5-9b` | `together` | Together | 67% | 80% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 47% | 20% |
+| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 83% | 100% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 38% | 80% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 33% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

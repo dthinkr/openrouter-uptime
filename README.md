@@ -85,19 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T23:47:26+00:00 UTC)
+## Current status (2026-12-30T00:03:24+00:00 UTC)
 
-491 models polled, 1535 inference endpoints:
-up 1116, degraded 29, down 4, idle 385.
+491 models polled, 1534 inference endpoints:
+up 1117, degraded 31, down 6, idle 379.
 
-Currently down (4):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 47% | 40% |
-| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 47% | 40% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 0% | 0% |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 60% | 40% |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 71% | 60% |
+| `qwen/qwen3.5-9b` | `siliconflow/fp8` | SiliconFlow | 64% | 100% |
+| `qwen/qwen3.8-max-0902` | `alibaba/us-east-1` | Alibaba | 96% | 100% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 20% | 20% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 33% | 40% |
+| `z-ai/glm-5.4` | `doubleword/nvfp4` | Doubleword | 20% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

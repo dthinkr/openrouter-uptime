@@ -85,29 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T18:01:36+00:00 UTC)
+## Current status (2026-12-30T18:16:34+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1125, degraded 24, down 14, idle 369.
+up 1129, degraded 24, down 10, idle 369.
 
-Currently down (14):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `mistralai/mistral-nemo:tee` | `chutes/fp8` | Chutes | 33% | n/a |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 63% | 0% |
-| `openai/gpt-oss-120b` | `deepinfra/bf16` | DeepInfra | 78% | 100% |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 50% | 100% |
-| `qwen/qwen4-35b-a3b` | `nextbit/fp4` | NextBit | 63% | 100% |
-| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 57% | 100% |
-| `qwen/qwen4-35b-a3b` | `modal/fp8` | Modal | 80% | 100% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 36% | 100% |
-| `qwen/qwen4-35b-a3b` | `akashml/fp8` | AkashML | 63% | 100% |
-| `x-ai/grok-4.20` | `xai/zdr` | xAI | 73% | 100% |
-| `x-ai/grok-4.20` | `xai` | xAI | 73% | 100% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 3% | 0% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 43% | 80% |
+| `qwen/qwen3-32b` | `deepinfra/fp8/flex` | DeepInfra | 80% | 20% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 60% | 0% |
+| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 73% | 80% |
+| `qwen/qwen4-35b-a3b` | `modal/fp8` | Modal | 77% | 40% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 91% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 7% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

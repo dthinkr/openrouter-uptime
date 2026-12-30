@@ -85,26 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T16:02:31+00:00 UTC)
+## Current status (2026-12-30T16:17:21+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1109, degraded 32, down 11, idle 380.
+up 1127, degraded 33, down 5, idle 367.
 
-Currently down (11):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 100% | 100% |
 | `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 57% | 60% |
-| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 52% | 100% |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 53% | 80% |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 23% | 0% |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 50% | n/a |
-| `x-ai/grok-4.20` | `xai/zdr` | xAI | 93% | 100% |
-| `x-ai/grok-4.3` | `xai/zdr` | xAI | 97% | 100% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 57% | 100% |
+| `nvidia/nemotron-3.5-lightning` | `darkbloom/int4` | Darkbloom | 33% | 0% |
+| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 30% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

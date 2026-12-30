@@ -85,24 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T04:45:39+00:00 UTC)
+## Current status (2026-12-30T05:03:02+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1099, degraded 26, down 9, idle 398.
+up 1092, degraded 24, down 11, idle 405.
 
-Currently down (9):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 33% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 92% | 100% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 20% | 40% |
-| `qwen/qwen3-coder-next:tee` | `chutes/fp4` | Chutes | 50% | 0% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 10% | 0% |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 3% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
+| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 27% | 20% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 91% | 100% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 50% | 0% |
+| `meta/muse-wonder` | `azure` | Azure | 25% | 33% |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 64% | 100% |
+| `openai/gpt-6-sol` | `openai` | OpenAI | 57% | 100% |
+| `qwen/qwen3-coder-next:tee` | `chutes/fp4` | Chutes | 37% | 25% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 17% | 60% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 10% | 40% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 3% | 0% |
 | `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 55% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

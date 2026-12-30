@@ -85,27 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T13:17:40+00:00 UTC)
+## Current status (2026-12-30T13:30:30+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1120, degraded 34, down 12, idle 367.
+up 1113, degraded 33, down 14, idle 373.
 
-Currently down (12):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v3.2:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 37% | 0% |
 | `deepseek/deepseek-v4.1-flash-1214:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `meta/muse-wonder` | `meta` | Meta | 41% | 0% |
-| `mistralai/mistral-nemo:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 14% | n/a |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 13% | 20% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 71% | 0% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `meta/muse-wonder` | `meta` | Meta | 3% | 0% |
+| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 33% | 0% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 33% | 20% |
 | `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 3% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 73% | 100% |
-| `qwen/qwen4-35b-a3b` | `nextbit/fp4` | NextBit | 80% | 100% |
-| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 80% | 20% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 31% | 25% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 43% | 40% |
+| `qwen/qwen4-35b-a3b` | `nextbit/fp4` | NextBit | 64% | n/a |
+| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 73% | 100% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 50% | 60% |
+| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 20% | n/a |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 38% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

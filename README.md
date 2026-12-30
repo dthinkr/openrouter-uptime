@@ -85,31 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T23:03:17+00:00 UTC)
+## Current status (2026-12-30T23:17:36+00:00 UTC)
 
-491 models polled, 1532 inference endpoints:
-up 1120, degraded 22, down 16, idle 373.
+491 models polled, 1533 inference endpoints:
+up 1112, degraded 23, down 14, idle 383.
 
-Currently down (16):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 70% | 100% |
-| `meta-llama/llama-3.3-70b-instruct` | `akashml/fp8` | AkashML | 48% | 0% |
-| `meta/muse-ember-1.1` | `azure` | Azure | 90% | 40% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `meta-llama/llama-3.3-70b-instruct` | `akashml/fp8` | AkashML | 0% | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 83% | 100% |
 | `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-oss-20b` | `akashml/fp4` | AkashML | 63% | 0% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 35% | 100% |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 47% | 20% |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `akashml/fp8` | AkashML | 50% | 0% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 13% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 20% | 100% |
-| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 73% | 100% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 23% | 80% |
-| plus 1 more | | | | |
+| `openai/gpt-6.3-astra` | `google-vertex/global` | Google | 30% | n/a |
+| `openai/gpt-oss-20b` | `akashml/fp4` | AkashML | 7% | 0% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 40% | n/a |
+| `qwen/qwen3.5-9b` | `together` | Together | 43% | 100% |
+| `qwen/qwen3.6-35b-a3b` | `akashml/fp8` | AkashML | 7% | 0% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 10% | 0% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 57% | 40% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 52% | 100% |
+| `tencent/hy4` | `tencent/fp4` | Tencent | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,26 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T14:02:57+00:00 UTC)
+## Current status (2026-12-30T14:16:09+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1107, degraded 35, down 11, idle 380.
+up 1115, degraded 30, down 10, idle 378.
 
-Currently down (11):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `meta/muse-spark-open` | `together/us` | Together | 40% | n/a |
-| `meta/muse-wonder` | `azure` | Azure | 17% | n/a |
-| `meta/muse-wonder` | `meta` | Meta | 37% | 80% |
-| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 63% | 0% |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 10% | 20% |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 10% | 20% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 63% | 60% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 40% | 40% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 57% | 40% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `meta/muse-wonder` | `azure` | Azure | 11% | n/a |
+| `meta/muse-wonder` | `meta` | Meta | 53% | 20% |
+| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 17% | n/a |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 13% | 20% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 27% | 40% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 67% | 100% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 48% | 75% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 37% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

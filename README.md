@@ -85,24 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T01:32:28+00:00 UTC)
+## Current status (2026-12-30T01:45:29+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1125, degraded 25, down 9, idle 373.
+up 1122, degraded 20, down 14, idle 376.
 
-Currently down (9):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `mistralai/mistral-nemo:tee` | `chutes/fp8` | Chutes | 33% | 0% |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 33% | 0% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 33% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 73% | 100% |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 40% | n/a |
+| `deepseek/deepseek-v3.2:tee` | `chutes/fp8` | Chutes | 0% | 0% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | 0% |
+| `mistralai/mistral-nemo:tee` | `chutes/fp8` | Chutes | 25% | n/a |
+| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 20% | n/a |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 3% | 0% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 37% | 20% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 63% | 60% |
+| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 33% | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | 0% |
 | `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 7% | 0% |
+| `z-ai/glm-5.3` | `doubleword/nvfp4/eu` | Doubleword | 47% | 100% |
+| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 3% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,29 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T13:46:32+00:00 UTC)
+## Current status (2026-12-30T14:02:57+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1110, degraded 37, down 14, idle 372.
+up 1107, degraded 35, down 11, idle 380.
 
-Currently down (14):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 30% | 80% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 33% | n/a |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
 | `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `meta/muse-spark-open` | `together/us` | Together | 57% | n/a |
-| `meta/muse-wonder` | `azure` | Azure | 57% | 0% |
-| `meta/muse-wonder` | `meta` | Meta | 3% | 20% |
-| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 0% | n/a |
+| `meta/muse-spark-open` | `together/us` | Together | 40% | n/a |
+| `meta/muse-wonder` | `azure` | Azure | 17% | n/a |
+| `meta/muse-wonder` | `meta` | Meta | 37% | 80% |
+| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 63% | 0% |
 | `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 27% | 0% |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 3% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 53% | 100% |
-| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 20% | n/a |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 10% | 20% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 10% | 20% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 63% | 60% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 40% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

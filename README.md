@@ -85,26 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T02:32:36+00:00 UTC)
+## Current status (2026-12-30T02:45:54+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1099, degraded 32, down 11, idle 391.
+up 1099, degraded 33, down 7, idle 394.
 
-Currently down (11):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 60% | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 54% | 80% |
-| `qwen/qwen3-coder-next:tee` | `chutes/fp4` | Chutes | 50% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `ambient/fp8` | Ambient | 0% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `qwen/qwen3-coder-next:tee` | `chutes/fp4` | Chutes | 40% | n/a |
 | `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 3% | 0% |
 | `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 23% | 20% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 70% | 60% |
-| `qwen/qwen4-35b-a3b` | `nextbit/fp4` | NextBit | 81% | 100% |
+| `qwen/qwen4-35b-a3b` | `nextbit/fp4` | NextBit | 83% | 75% |
 | `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 45% | 67% |
-| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 23% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 50% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

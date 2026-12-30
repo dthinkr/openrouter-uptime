@@ -85,23 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T21:17:13+00:00 UTC)
+## Current status (2026-12-30T21:30:40+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1118, degraded 20, down 8, idle 386.
+up 1129, degraded 20, down 11, idle 372.
 
-Currently down (8):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `morph/fp4` | Morph | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 13% | 40% |
-| `meta/muse-ember-1.1` | `azure` | Azure | 77% | 100% |
+| `amazon/ergo-1.0` | `morph/fp4` | Morph | 3% | 20% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 20% | 20% |
 | `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 25% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 60% | 20% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 83% | 100% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 36% | 0% |
+| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | n/a | n/a |
+| `qwen/qwen3.5-9b` | `together` | Together | 47% | 0% |
+| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | n/a | n/a |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 67% | 100% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 87% | 100% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 17% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

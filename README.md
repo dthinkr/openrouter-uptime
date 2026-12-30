@@ -85,26 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T21:30:40+00:00 UTC)
+## Current status (2026-12-30T21:47:58+00:00 UTC)
 
-491 models polled, 1533 inference endpoints:
-up 1129, degraded 20, down 11, idle 372.
+491 models polled, 1532 inference endpoints:
+up 1119, degraded 25, down 12, idle 375.
 
-Currently down (11):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `morph/fp4` | Morph | 3% | 20% |
+| `amazon/ergo-1.0` | `morph/fp4` | Morph | 6% | n/a |
 | `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 20% | 20% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 7% | 0% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `meta/muse-wonder` | `azure` | Azure | 73% | n/a |
 | `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 36% | 0% |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | n/a | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 47% | 0% |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | n/a | n/a |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 67% | 100% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 87% | 100% |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 17% | 20% |
+| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 38% | n/a |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 29% | 100% |
+| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen3.5-9b` | `together` | Together | 14% | 25% |
+| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 44% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

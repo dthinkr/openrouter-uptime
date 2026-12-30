@@ -85,22 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T00:18:03+00:00 UTC)
+## Current status (2026-12-30T00:30:26+00:00 UTC)
 
 491 models polled, 1531 inference endpoints:
-up 1116, degraded 34, down 7, idle 373.
+up 1117, degraded 34, down 8, idle 371.
 
-Currently down (7):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 67% | 80% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 60% | n/a |
-| `qwen/qwen3.5-9b` | `siliconflow/fp8` | SiliconFlow | 64% | 100% |
-| `qwen/qwen3.8-max-0902` | `alibaba/us-east-1` | Alibaba | 94% | n/a |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 20% | 20% |
-| `z-ai/glm-5.4` | `doubleword/nvfp4` | Doubleword | 0% | n/a |
-| `z-ai/glm-5.4` | `doubleword/nvfp4/eu` | Doubleword | 62% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 69% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 57% | 100% |
+| `meta/muse-wonder` | `azure` | Azure | 33% | 100% |
+| `qwen/qwen3.8-max-0902` | `alibaba/us-east-1` | Alibaba | 86% | n/a |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 7% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 62% | n/a |
+| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 37% | 0% |
+| `z-ai/glm-5.4` | `doubleword/nvfp4/eu` | Doubleword | 79% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,26 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T05:03:02+00:00 UTC)
+## Current status (2026-12-30T05:16:35+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1092, degraded 24, down 11, idle 405.
+up 1090, degraded 27, down 12, idle 403.
 
-Currently down (11):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 27% | 20% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 91% | 100% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 50% | 0% |
-| `meta/muse-wonder` | `azure` | Azure | 25% | 33% |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 64% | 100% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 57% | 100% |
-| `qwen/qwen3-coder-next:tee` | `chutes/fp4` | Chutes | 37% | 25% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 17% | 60% |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 10% | 40% |
+| `amazon/ergo-1.0:tee` | `chutes/mxfp4` | Chutes | 50% | 100% |
+| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 33% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 50% | 40% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 20% | 40% |
+| `meta/muse-wonder` | `azure` | Azure | 25% | n/a |
+| `mistralai/mistral-nemo:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen3-coder-next:tee` | `chutes/fp4` | Chutes | 25% | 0% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 17% | 0% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 20% | 0% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 80% | 20% |
 | `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 3% | 0% |
-| `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 29% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

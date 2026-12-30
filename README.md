@@ -85,31 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T21:01:05+00:00 UTC)
+## Current status (2026-12-30T21:17:13+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1115, degraded 21, down 16, idle 380.
+up 1118, degraded 20, down 8, idle 386.
 
-Currently down (16):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/ergo-1.0` | `morph/fp4` | Morph | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
-| `deepseek/deepseek-v4.1-flash-1214` | `nex-agi` | Nex AGI | 33% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | 100% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | 0% |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 74% | 80% |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 30% | 20% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 27% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 31% | n/a |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 29% | 0% |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 28% | 100% |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| plus 1 more | | | | |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 13% | 40% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 77% | 100% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 0% | 0% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 25% | 0% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 60% | 20% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 83% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

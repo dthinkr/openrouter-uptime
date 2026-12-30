@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T09:46:56+00:00 UTC)
+## Current status (2026-12-30T10:01:00+00:00 UTC)
 
-491 models polled, 1532 inference endpoints:
-up 1109, degraded 39, down 17, idle 366.
+491 models polled, 1533 inference endpoints:
+up 1100, degraded 37, down 19, idle 376.
 
-Currently down (17):
+Currently down (19):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `meta/muse-ember-1.1` | `azure` | Azure | 53% | 100% |
-| `meta/muse-glimmer-1.5:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `meta/muse-wonder` | `azure` | Azure | 0% | n/a |
-| `openai/gpt-5.6-sol` | `azure` | Azure | 72% | 0% |
-| `openai/gpt-6.3-astra` | `azure` | Azure | 38% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `amazon/ergo-1.0:tee` | `chutes/mxfp4` | Chutes | 67% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 86% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 43% | 0% |
+| `moonshotai/kimi-k2.7-code` | `coreweave/int4` | CoreWeave | 73% | 20% |
+| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 52% | 0% |
+| `openai/gpt-5.6-sol` | `azure` | Azure | 20% | 0% |
+| `openai/gpt-6.3-astra` | `azure` | Azure | 33% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 37% | 0% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 37% | 20% |
 | `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 17% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 60% | 100% |
-| `qwen/qwen4-35b-a3b` | `nextbit/fp4` | NextBit | 47% | 0% |
-| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 23% | 20% |
-| `qwen/qwen4-35b-a3b` | `akashml/fp8` | AkashML | 40% | 0% |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| plus 2 more | | | | |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 80% | 20% |
+| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 40% | 100% |
+| `qwen/qwen4-35b-a3b` | `akashml/fp8` | AkashML | 43% | 60% |
+| plus 4 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

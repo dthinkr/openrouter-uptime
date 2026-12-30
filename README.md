@@ -85,30 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T11:17:53+00:00 UTC)
+## Current status (2026-12-30T11:31:18+00:00 UTC)
 
-491 models polled, 1533 inference endpoints:
-up 1122, degraded 25, down 16, idle 369.
+491 models polled, 1534 inference endpoints:
+up 1102, degraded 42, down 16, idle 373.
 
 Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 17% | 0% |
-| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 27% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 70% | 0% |
+| `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 30% | 60% |
+| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 37% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 57% | 60% |
 | `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 30% | 100% |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 33% | 20% |
-| `mistralai/mistral-large-2512` | `mistral/zdr` | Mistral | 83% | 100% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 27% | 20% |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 23% | 40% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 67% | 20% |
-| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 50% | 80% |
-| `qwen/qwen4-35b-a3b` | `akashml/fp8` | AkashML | 77% | 100% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 66% | 75% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 3% | 0% |
+| `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 0% | 0% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 30% | 80% |
+| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 73% | 0% |
+| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 87% | 100% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 20% | 0% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 30% | 0% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 47% | 80% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 57% | 80% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 10% | 60% |
 | plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

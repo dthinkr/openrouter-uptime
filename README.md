@@ -85,31 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T10:01:00+00:00 UTC)
+## Current status (2026-12-30T10:17:06+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1100, degraded 37, down 19, idle 376.
+up 1102, degraded 36, down 12, idle 382.
 
-Currently down (19):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0:tee` | `chutes/mxfp4` | Chutes | 67% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 86% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 43% | 0% |
-| `moonshotai/kimi-k2.7-code` | `coreweave/int4` | CoreWeave | 73% | 20% |
-| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 52% | 0% |
-| `openai/gpt-5.6-sol` | `azure` | Azure | 20% | 0% |
-| `openai/gpt-6.3-astra` | `azure` | Azure | 33% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 37% | 20% |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 17% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 80% | 20% |
-| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 40% | 100% |
-| `qwen/qwen4-35b-a3b` | `akashml/fp8` | AkashML | 43% | 60% |
-| plus 4 more | | | | |
+| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 73% | 20% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 27% | 100% |
+| `moonshotai/kimi-k2.7-code` | `coreweave/int4` | CoreWeave | 73% | 100% |
+| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 30% | 60% |
+| `openai/gpt-5.6-sol` | `azure` | Azure | 0% | 0% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 37% | 40% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 20% | 20% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 57% | 100% |
+| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 43% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 10% | 0% |
+| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

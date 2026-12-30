@@ -85,26 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T20:32:16+00:00 UTC)
+## Current status (2026-12-30T20:46:17+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1117, degraded 24, down 11, idle 380.
+up 1108, degraded 24, down 15, idle 385.
 
-Currently down (11):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/ergo-1.0` | `morph/fp4` | Morph | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 63% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214` | `nex-agi` | Nex AGI | 90% | 40% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 54% | 20% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.5-9b` | `together` | Together | 17% | 0% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 43% | 40% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 47% | 0% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 60% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 37% | 40% |
+| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 60% | 40% |
+| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `nex-agi` | Nex AGI | 71% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 23% | 0% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 33% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 20% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 77% | 0% |
+| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
+| `qwen/qwen3.5-9b` | `together` | Together | 3% | 0% |
+| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 45% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 33% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

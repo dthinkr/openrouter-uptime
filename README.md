@@ -85,25 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T17:01:59+00:00 UTC)
+## Current status (2026-12-30T17:16:37+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1117, degraded 30, down 10, idle 376.
+up 1117, degraded 21, down 9, idle 386.
 
-Currently down (10):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `google/gemma-4-31b-it` | `deepinfra/fp8/flex` | DeepInfra | 90% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `doubleword/fp8` | Doubleword | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 63% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | n/a | n/a |
 | `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.5-35b-a3b` | `darkbloom/fp4` | Darkbloom | 60% | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 43% | 40% |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 50% | 0% |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 20% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 67% | 100% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 40% | 100% |
+| `qwen/qwen3.5-9b` | `together` | Together | 55% | 100% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 43% | 100% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 17% | 20% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 17% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

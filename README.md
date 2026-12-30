@@ -85,28 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T11:47:07+00:00 UTC)
+## Current status (2026-12-30T12:00:26+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1093, degraded 46, down 13, idle 381.
+up 1113, degraded 30, down 7, idle 383.
 
-Currently down (13):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 17% | 100% |
 | `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 57% | 100% |
-| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 42% | 100% |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 89% | 100% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 23% | 0% |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 20% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 37% | 20% |
-| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 47% | 60% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 33% | 60% |
-| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 71% | 33% |
-| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 23% | 40% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 13% | 20% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 60% | 100% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 57% | 60% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 40% | 0% |
+| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 71% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

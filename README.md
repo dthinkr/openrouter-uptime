@@ -85,30 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T05:46:24+00:00 UTC)
+## Current status (2026-12-30T06:01:08+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1081, degraded 24, down 15, idle 412.
+up 1099, degraded 22, down 8, idle 403.
 
-Currently down (15):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 80% | 100% |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 12% | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 47% | 100% |
-| `mistralai/mistral-nemo` | `chutes/fp8` | Chutes | 71% | n/a |
-| `qwen/qwen3-coder-next:tee` | `chutes/fp4` | Chutes | 55% | 40% |
-| `qwen/qwen3-vl-30b-a3b-instruct:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 3% | 0% |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 13% | 40% |
+| `qwen/qwen3-coder-next:tee` | `chutes/fp4` | Chutes | 52% | 25% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 7% | 0% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 13% | 0% |
 | `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling-2-mini` | `primeintellect/fast` | PrimeIntellect | 0% | n/a |
 | `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 86% | 100% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 22% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 13% | 20% |
+| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 40% | n/a |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 19% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

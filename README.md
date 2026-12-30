@@ -85,26 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T10:17:06+00:00 UTC)
+## Current status (2026-12-30T10:32:14+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1102, degraded 36, down 12, idle 382.
+up 1118, degraded 31, down 15, idle 368.
 
-Currently down (12):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 73% | 20% |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `meta/muse-ember-1.1` | `azure` | Azure | 27% | 100% |
-| `moonshotai/kimi-k2.7-code` | `coreweave/int4` | CoreWeave | 73% | 100% |
-| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 30% | 60% |
+| `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 71% | 80% |
+| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 40% | 40% |
+| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 17% | 0% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 50% | n/a |
+| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 20% | 20% |
 | `openai/gpt-5.6-sol` | `azure` | Azure | 0% | 0% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 37% | 40% |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 20% | 20% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 57% | 100% |
-| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 43% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 10% | 0% |
+| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
+| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 43% | 20% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 13% | 0% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 87% | 100% |
+| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 33% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 17% | 0% |
 | `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).

@@ -85,22 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T19:01:22+00:00 UTC)
+## Current status (2026-12-30T19:16:58+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1125, degraded 30, down 7, idle 370.
+up 1118, degraded 33, down 7, idle 374.
 
 Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 83% | 100% |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 53% | 0% |
-| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 67% | 60% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 47% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 23% | 40% |
+| `google/gemma-4-31b-it` | `akashml/fp4` | AkashML | 0% | n/a |
+| `mistralai/mistral-nemo:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 30% | 60% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 27% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 27% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 67% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

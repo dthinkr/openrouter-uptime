@@ -85,21 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T16:45:45+00:00 UTC)
+## Current status (2026-12-30T17:01:59+00:00 UTC)
 
-491 models polled, 1533 inference endpoints:
-up 1122, degraded 33, down 6, idle 371.
+491 models polled, 1534 inference endpoints:
+up 1117, degraded 30, down 10, idle 376.
 
-Currently down (6):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 100% | n/a |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `google/gemma-4-31b-it` | `deepinfra/fp8/flex` | DeepInfra | 90% | 100% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 40% | 80% |
+| `qwen/qwen3.5-35b-a3b` | `darkbloom/fp4` | Darkbloom | 60% | n/a |
+| `qwen/qwen3.5-9b` | `together` | Together | 43% | 40% |
 | `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 27% | 0% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 50% | 0% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 20% | 0% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 67% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

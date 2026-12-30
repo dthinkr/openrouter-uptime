@@ -85,22 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T19:16:58+00:00 UTC)
+## Current status (2026-12-30T19:30:41+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1118, degraded 33, down 7, idle 374.
+up 1101, degraded 35, down 7, idle 389.
 
 Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `google/gemma-4-31b-it` | `akashml/fp4` | AkashML | 0% | n/a |
+| `amazon/ergo-1.0` | `morph/fp4` | Morph | 57% | 0% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `mistralai/mistral-nemo:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 30% | 60% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 27% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 27% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 67% | 40% |
+| `nvidia/nemotron-3.5-super-vl` | `crusoe/bf16` | Crusoe | 54% | n/a |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 37% | 40% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 21% | 20% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 23% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,26 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T05:17:06+00:00 UTC)
+## Current status (2026-12-31T05:31:33+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1079, degraded 32, down 11, idle 410.
+up 1074, degraded 32, down 10, idle 416.
 
-Currently down (11):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 20% | 20% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 31% | 20% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 27% | 0% |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `meta/muse-wonder` | `azure` | Azure | 0% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `meta/muse-wonder` | `azure` | Azure | 0% | n/a |
 | `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 17% | n/a |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 77% | 40% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 63% | 80% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 96% | 100% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 40% | 100% |
+| `qwen/qwen3.8-27b` | `inferact-vllm/nvfp4` | Inferact vLLM | 97% | 80% |
+| `qwen/qwen3.8-27b` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 77% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 95% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,30 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T01:48:11+00:00 UTC)
+## Current status (2026-12-31T02:00:26+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1114, degraded 21, down 15, idle 382.
+up 1104, degraded 14, down 15, idle 399.
 
 Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 3% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 3% | 20% |
+| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 100% | n/a |
 | `google/gemma-4-26b-a4b-it:tee` | `cohere/bf16` | Cohere | 0% | 0% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
 | `google/gemma-4-31b-it:tee` | `cohere/bf16` | Cohere | 0% | 0% |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 47% | 100% |
-| `openai/gpt-5.4-nano` | `openai/flex` | OpenAI | 0% | n/a |
-| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 71% | 100% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 60% | 60% |
+| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 70% | 100% |
 | `qwen/qwen3.8-27b:tee` | `cohere/bf16` | Cohere | 0% | 0% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 23% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 57% | 0% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 83% | 20% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 13% | 0% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 30% | 40% |
+| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 43% | 40% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 59% | 60% |
 | `qwen/qwen4-35b-a3b:tee` | `cohere/fp8` | Cohere | 0% | 0% |
-| `z-ai/glm-5.3` | `doubleword/nvfp4/eu` | Doubleword | 27% | 100% |
-| `z-ai/glm-5.3` | `doubleword/nvfp4` | Doubleword | 30% | 0% |
+| `z-ai/glm-5.3` | `doubleword/nvfp4/eu` | Doubleword | 74% | 100% |
+| `z-ai/glm-5.3` | `doubleword/nvfp4` | Doubleword | 63% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

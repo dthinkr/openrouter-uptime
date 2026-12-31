@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T02:46:55+00:00 UTC)
+## Current status (2026-12-31T03:01:53+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1099, degraded 25, down 17, idle 391.
+up 1099, degraded 16, down 22, idle 395.
 
-Currently down (17):
+Currently down (22):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 7% | 20% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 7% | 0% |
+| `deepseek/deepseek-v4.1-flash` | `relace/fp8` | Relace | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `together/fast` | Together | 0% | n/a |
 | `google/gemma-4-26b-a4b-it:tee` | `cohere/bf16` | Cohere | 0% | 0% |
 | `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
 | `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `google/gemma-4-31b-it:tee` | `cohere/bf16` | Cohere | 0% | n/a |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 36% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 30% | 40% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 33% | 40% |
+| `meta/muse-wonder` | `azure` | Azure | 83% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 37% | 40% |
 | `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
 | `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.8-27b:tee` | `cohere/bf16` | Cohere | 0% | 0% |
+| `qwen/qwen3.8-27b` | `deepinfra/fp8` | DeepInfra | 29% | 0% |
+| `qwen/qwen3.8-27b:tee` | `cohere/bf16` | Cohere | 0% | n/a |
 | `qwen/qwen3.8-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 13% | 20% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 47% | 40% |
-| plus 2 more | | | | |
+| plus 7 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

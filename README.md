@@ -85,31 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T00:47:44+00:00 UTC)
+## Current status (2026-12-31T01:02:59+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1111, degraded 28, down 16, idle 378.
+up 1092, degraded 33, down 14, idle 394.
 
-Currently down (16):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 3% | 0% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
 | `google/gemma-4-26b-a4b-it:tee` | `cohere/bf16` | Cohere | 0% | 0% |
 | `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `google/gemma-4-31b-it:tee` | `cohere/bf16` | Cohere | 0% | 0% |
-| `meta/muse-ember-1.1` | `azure` | Azure | 63% | 80% |
-| `qwen/qwen3.5-9b` | `together` | Together | 23% | 0% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 63% | 100% |
+| `qwen/qwen3.5-9b` | `together` | Together | 48% | 100% |
 | `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
 | `qwen/qwen3.8-27b:tee` | `cohere/bf16` | Cohere | 0% | 0% |
-| `qwen/qwen3.8-27b:tee` | `chutes/fp8` | Chutes | 50% | n/a |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 53% | 40% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 55% | 100% |
+| `qwen/qwen3.8-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
 | `qwen/qwen4-35b-a3b:tee` | `cohere/fp8` | Cohere | 0% | n/a |
-| plus 1 more | | | | |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 93% | 80% |
+| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

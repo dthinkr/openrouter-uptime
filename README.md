@@ -85,27 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T00:33:12+00:00 UTC)
+## Current status (2026-12-31T00:47:44+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1117, degraded 24, down 12, idle 380.
+up 1111, degraded 28, down 16, idle 378.
 
-Currently down (12):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 80% | n/a |
-| `google/gemma-4-26b-a4b-it:tee` | `cohere/bf16` | Cohere | 20% | 0% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `cohere/bf16` | Cohere | 0% | 0% |
 | `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `google/gemma-4-31b-it:tee` | `cohere/bf16` | Cohere | 10% | 0% |
-| `mistralai/mistral-nemo:tee` | `chutes/fp8` | Chutes | 33% | n/a |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 20% | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 37% | 40% |
-| `qwen/qwen3.8-27b:tee` | `cohere/bf16` | Cohere | 8% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 50% | 100% |
-| `qwen/qwen4-35b-a3b:tee` | `cohere/fp8` | Cohere | 4% | 0% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `google/gemma-4-31b-it:tee` | `cohere/bf16` | Cohere | 0% | 0% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 63% | 80% |
+| `qwen/qwen3.5-9b` | `together` | Together | 23% | 0% |
+| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen3.8-27b:tee` | `cohere/bf16` | Cohere | 0% | 0% |
+| `qwen/qwen3.8-27b:tee` | `chutes/fp8` | Chutes | 50% | n/a |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 53% | 40% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 55% | 100% |
+| `qwen/qwen4-35b-a3b:tee` | `cohere/fp8` | Cohere | 0% | n/a |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

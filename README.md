@@ -85,29 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T23:31:21+00:00 UTC)
+## Current status (2026-12-31T23:47:48+00:00 UTC)
 
 489 models polled, 1538 inference endpoints:
-up 1095, degraded 20, down 14, idle 408.
+up 1094, degraded 12, down 15, idle 416.
 
-Currently down (14):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 21% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | 0% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k3` | `fireworks/spot` | Fireworks | 75% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/ultrafast` | Fireworks | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro:tee` | `chutes/mxfp4` | Chutes | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 17% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 38% | n/a |
+| `moonshotai/kimi-k3.1-pro:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 13% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 9% | n/a |
 | `qwen/qwen3-vl-235b-a22b-instruct` | `doubleword/fp8/us` | Doubleword | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 40% | 60% |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | n/a |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 40% | 40% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 32% | 20% |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 33% | n/a |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 60% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

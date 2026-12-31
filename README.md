@@ -85,29 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T05:02:41+00:00 UTC)
+## Current status (2026-12-31T05:17:06+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1084, degraded 23, down 14, idle 411.
+up 1079, degraded 32, down 11, idle 410.
 
-Currently down (14):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 23% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214` | `nex-agi` | Nex AGI | 88% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 67% | 0% |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 10% | 20% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 47% | 80% |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 80% | 100% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 47% | 60% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 95% | 80% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 40% | 20% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 20% | 20% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 27% | 0% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `meta/muse-wonder` | `azure` | Azure | 0% | 0% |
+| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 17% | n/a |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 77% | 40% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 63% | 80% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 96% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 40% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

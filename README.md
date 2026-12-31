@@ -85,25 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T08:48:12+00:00 UTC)
+## Current status (2026-12-31T09:02:44+00:00 UTC)
 
 491 models polled, 1535 inference endpoints:
-up 1090, degraded 26, down 10, idle 408.
+up 1089, degraded 22, down 8, idle 415.
 
-Currently down (10):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 73% | 80% |
-| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 34% | 40% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 47% | 20% |
-| `openai/gpt-6.3-astra` | `azure` | Azure | n/a | n/a |
-| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 23% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 57% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 25% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 53% | 40% |
 | `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 63% | 80% |
-| `z-ai/glm-5.2` | `deepinfra/fp4/flex` | DeepInfra | 67% | 100% |
-| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 0% | n/a |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 40% | 0% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 50% | 20% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 83% | 100% |
+| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

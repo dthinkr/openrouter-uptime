@@ -85,29 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T11:02:01+00:00 UTC)
+## Current status (2026-12-31T11:15:54+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1090, degraded 23, down 14, idle 406.
+up 1110, degraded 12, down 13, idle 398.
 
-Currently down (14):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2` | `deepinfra/fp4` | DeepInfra | 13% | 20% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 62% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | 0% |
+| `deepseek/deepseek-v3.2` | `deepinfra/fp4` | DeepInfra | 43% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 30% | 0% |
 | `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 23% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 23% | 20% |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 0% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 33% | 20% |
+| `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 13% | 0% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 27% | 100% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 30% | 60% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 70% | 100% |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 7% | 0% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 10% | 0% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `z-ai/glm-5.3` | `sambanova` | SambaNova | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 30% | 25% |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

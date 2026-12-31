@@ -85,24 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T14:47:17+00:00 UTC)
+## Current status (2026-12-31T15:00:42+00:00 UTC)
 
 488 models polled, 1531 inference endpoints:
-up 1119, degraded 27, down 9, idle 375.
+up 1102, degraded 25, down 11, idle 392.
 
-Currently down (9):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 100% | 100% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
 | `moonshotai/kimi-k2.7-code` | `moonshotai` | Moonshot AI | n/a | n/a |
 | `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | n/a | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 10% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 47% | 60% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 20% | 0% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 60% | 20% |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `z-ai/glm-5.4` | `river` | River | 0% | 0% |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 53% | 0% |
+| `z-ai/glm-5.4` | `river` | River | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

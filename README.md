@@ -85,25 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T19:47:16+00:00 UTC)
+## Current status (2026-12-31T20:00:34+00:00 UTC)
 
 489 models polled, 1537 inference endpoints:
-up 1096, degraded 23, down 10, idle 407.
+up 1084, degraded 23, down 10, idle 419.
 
 Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4.1-flash-1017` | `inference-net/fp8` | InferenceNet | 33% | 33% |
 | `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
 | `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 10% | 20% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 47% | 40% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 47% | 0% |
+| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | n/a | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 20% | 20% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 43% | 60% |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `thinkingmachines/inkling-2-mini` | `primeintellect/fast` | PrimeIntellect | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

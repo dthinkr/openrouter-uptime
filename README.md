@@ -85,27 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T23:46:54+00:00 UTC)
+## Current status (2026-12-31T00:02:21+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1094, degraded 21, down 12, idle 406.
+up 1091, degraded 23, down 14, idle 405.
 
-Currently down (12):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 38% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash` | `relace/fp8` | Relace | 0% | n/a |
 | `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 70% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `tenstorrent/fp8` | Tenstorrent | 50% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 40% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 57% | 100% |
-| `openai/gpt-oss-20b` | `akashml/fp4` | AkashML | 67% | 100% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 67% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `tenstorrent/fp8` | Tenstorrent | 0% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 30% | 0% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 50% | 0% |
 | `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.5-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 40% | n/a |
 | `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `akashml/fp8` | AkashML | 0% | 0% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 10% | 0% |
+| `qwen/qwen3.6-35b-a3b` | `akashml/fp8` | AkashML | 50% | 100% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 7% | 20% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 60% | 60% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 55% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

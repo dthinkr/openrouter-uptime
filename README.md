@@ -85,26 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T18:32:09+00:00 UTC)
+## Current status (2026-12-31T18:48:15+00:00 UTC)
 
-489 models polled, 1536 inference endpoints:
-up 1119, degraded 26, down 11, idle 379.
+489 models polled, 1537 inference endpoints:
+up 1093, degraded 23, down 10, idle 410.
 
-Currently down (11):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 50% | n/a |
+| `google/gemma-4-31b-it` | `deepinfra/fp8/flex` | DeepInfra | 70% | 20% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | 0% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | n/a | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.5-9b` | `together` | Together | 67% | 100% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 10% | 40% |
 | `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 47% | 0% |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `z-ai/glm-5.1` | `streamlake/fp8` | StreamLake | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 79% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

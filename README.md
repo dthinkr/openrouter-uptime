@@ -85,28 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T04:17:01+00:00 UTC)
+## Current status (2026-12-31T04:30:36+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1071, degraded 30, down 13, idle 418.
+up 1066, degraded 27, down 11, idle 428.
 
-Currently down (13):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 27% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot/flex` | Fireworks | 25% | 25% |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/flex` | Fireworks | 76% | 40% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 17% | 40% |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot/flex` | Fireworks | 25% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/flex` | Fireworks | 67% | n/a |
 | `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 80% | 0% |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 33% | 20% |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 77% | 60% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 47% | 40% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 47% | 0% |
-| `z-ai/glm-5.3` | `sambanova` | SambaNova | 0% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 36% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 17% | 20% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 43% | 60% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 80% | 100% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 23% | 60% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 27% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

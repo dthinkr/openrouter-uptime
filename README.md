@@ -85,28 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T23:00:42+00:00 UTC)
+## Current status (2026-12-31T23:15:35+00:00 UTC)
 
 489 models polled, 1537 inference endpoints:
-up 1074, degraded 29, down 13, idle 420.
+up 1087, degraded 25, down 15, idle 409.
 
-Currently down (13):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | 0% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 21% | 100% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 77% | 100% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 36% | 50% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 57% | 60% |
+| `moonshotai/kimi-k3` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/ultrafast` | Fireworks | 0% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 17% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 41% | 100% |
+| `qwen/qwen3-vl-235b-a22b-instruct` | `doubleword/fp8/us` | Doubleword | 50% | n/a |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 43% | 80% |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 46% | 40% |
+| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

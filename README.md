@@ -85,29 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T07:31:11+00:00 UTC)
+## Current status (2026-12-31T07:45:29+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1104, degraded 18, down 14, idle 397.
+up 1101, degraded 20, down 17, idle 395.
 
-Currently down (14):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 90% | 100% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 13% | 80% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 27% | 0% |
 | `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `google/gemma-4-31b-it:tee` | `cohere/bf16` | Cohere | 8% | 20% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 73% | 100% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 30% | 0% |
-| `qwen/qwen3.8-27b` | `river` | River | 88% | n/a |
-| `qwen/qwen3.8-27b` | `inferact-vllm/nvfp4` | Inferact vLLM | 92% | 100% |
+| `google/gemma-4-31b-it:tee` | `cohere/bf16` | Cohere | 39% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 53% | 80% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 27% | 40% |
+| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen3.8-27b` | `river` | River | 67% | n/a |
+| `qwen/qwen3.8-27b` | `inferact-vllm/nvfp4` | Inferact vLLM | 88% | n/a |
+| `qwen/qwen3.8-27b` | `inworld/us` | Inworld | 73% | n/a |
 | `qwen/qwen3.8-27b` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 7% | 20% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 80% | 80% |
-| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 0% | n/a |
-| `z-ai/glm-5.4` | `river` | River | 46% | n/a |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 20% | 20% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 83% | 100% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 78% | 100% |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

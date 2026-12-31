@@ -85,25 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T01:15:27+00:00 UTC)
+## Current status (2026-12-31T01:32:50+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1104, degraded 24, down 10, idle 395.
+up 1107, degraded 26, down 11, idle 389.
 
-Currently down (10):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 3% | 0% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
 | `google/gemma-4-26b-a4b-it:tee` | `cohere/bf16` | Cohere | 0% | 0% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
 | `google/gemma-4-31b-it:tee` | `cohere/bf16` | Cohere | 0% | 0% |
+| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 57% | 0% |
 | `qwen/qwen3.8-27b:tee` | `cohere/bf16` | Cohere | 0% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 63% | 80% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 73% | 80% |
 | `qwen/qwen4-35b-a3b:tee` | `cohere/fp8` | Cohere | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 97% | 100% |
-| `z-ai/glm-5.3` | `doubleword/nvfp4` | Doubleword | 87% | 20% |
+| `z-ai/glm-5.3` | `doubleword/nvfp4/eu` | Doubleword | 40% | 0% |
+| `z-ai/glm-5.3` | `doubleword/nvfp4` | Doubleword | 50% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

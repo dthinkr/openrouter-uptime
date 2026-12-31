@@ -85,29 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T13:01:05+00:00 UTC)
+## Current status (2026-12-31T13:17:35+00:00 UTC)
 
-491 models polled, 1535 inference endpoints:
-up 1084, degraded 24, down 14, idle 412.
+488 models polled, 1530 inference endpoints:
+up 1101, degraded 26, down 14, idle 388.
 
 Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | n/a |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 42% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 26% | 67% |
 | `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k2.7-code` | `moonshotai` | Moonshot AI | 0% | n/a |
+| `moonshotai/kimi-k2.7-code` | `moonshotai` | Moonshot AI | n/a | n/a |
 | `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | 0% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 17% | 0% |
-| `qwen/qwen3.5-9b` | `together` | Together | 57% | 40% |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
+| `scaledown/toolcall-fast` | `scaledown/us` | ScaleDown | n/a | n/a |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `z-ai/glm-5.3` | `friendli` | Friendli | 34% | 75% |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 52% | 33% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -116,7 +116,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-12-23 17:45** — provider `aion-labs` changed its privacy policy url.
 - **2026-12-23 17:45** — provider `nebius` changed its privacy policy url.
 - **2026-12-23 17:45** — provider `z-ai` changed its terms of service url.
 - **2026-12-23 17:45** — provider `z-ai` changed its privacy policy url.
@@ -128,6 +127,7 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-12-24 02:01** — provider `alchemy` changed its privacy policy url.
 - **2026-12-24 02:01** — provider `alchemy` changed its status page.
 - **2026-12-28 13:16** — **5 models removed from the catalog in one poll**: `anthropic/claude-opus-4.1:batch`, `google/gemini-2.5-pro-preview`, `google/gemini-3-pro-image-preview`, `google/gemini-3.1-flash-image-preview`, `google/gemini-3.1-flash-lite-preview`.
+- **2026-12-31 13:17** — **3 models removed from the catalog in one poll**: `microsoft/phi-4`, `mistralai/codestral-2508`, `mistralai/codestral-2508:batch`.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 

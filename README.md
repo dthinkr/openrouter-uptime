@@ -85,20 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T09:16:37+00:00 UTC)
+## Current status (2026-12-31T09:30:46+00:00 UTC)
 
 491 models polled, 1535 inference endpoints:
-up 1095, degraded 27, down 5, idle 407.
+up 1110, degraded 27, down 8, idle 389.
 
-Currently down (5):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 37% | 20% |
-| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 6% | 0% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 47% | 60% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 43% | 20% |
-| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 40% | 80% |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 27% | 100% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 90% | 40% |
+| `moonshotai/kimi-k3` | `wafer/fast` | Wafer | 70% | n/a |
+| `moonshotai/kimi-k3` | `wafer` | Wafer | 62% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 33% | 0% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 67% | 100% |
+| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

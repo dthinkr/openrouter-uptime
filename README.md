@@ -85,27 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T10:00:38+00:00 UTC)
+## Current status (2026-12-31T10:16:25+00:00 UTC)
 
 491 models polled, 1535 inference endpoints:
-up 1109, degraded 29, down 12, idle 384.
+up 1098, degraded 22, down 13, idle 401.
 
-Currently down (12):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 79% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 60% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 75% | 100% |
 | `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 50% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 47% | 40% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 10% | 0% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 77% | 20% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 17% | 0% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 37% | 20% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 7% | 20% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 73% | 100% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 37% | 60% |
 | `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks` | Fireworks | 8% | 0% |
-| `z-ai/glm-5.3-flash` | `morph/turbo` | Morph | 31% | 0% |
+| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks` | Fireworks | 25% | 20% |
+| `z-ai/glm-5.3-flash` | `morph/turbo` | Morph | 26% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

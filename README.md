@@ -85,29 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T00:02:21+00:00 UTC)
+## Current status (2026-12-31T00:15:32+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1091, degraded 23, down 14, idle 405.
+up 1112, degraded 22, down 13, idle 386.
 
-Currently down (14):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `relace/fp8` | Relace | 0% | n/a |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 67% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `tenstorrent/fp8` | Tenstorrent | 0% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 30% | 0% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 50% | 0% |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `akashml/fp8` | AkashML | 50% | 100% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 7% | 20% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 60% | 60% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 55% | 0% |
+| `google/gemma-4-26b-a4b-it:tee` | `cohere/bf16` | Cohere | 73% | 20% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `google/gemma-4-31b-it:tee` | `cohere/bf16` | Cohere | 52% | 20% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 32% | 0% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 36% | n/a |
+| `qwen/qwen3.5-9b` | `together` | Together | 43% | 20% |
+| `qwen/qwen3.8-27b:tee` | `cohere/bf16` | Cohere | 55% | 25% |
+| `qwen/qwen3.8-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 23% | 40% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 63% | 80% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 53% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

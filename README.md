@@ -85,23 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T09:30:46+00:00 UTC)
+## Current status (2026-12-31T09:45:48+00:00 UTC)
 
 491 models polled, 1535 inference endpoints:
-up 1110, degraded 27, down 8, idle 389.
+up 1110, degraded 35, down 11, idle 378.
 
-Currently down (8):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 40% | 80% |
-| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 27% | 100% |
-| `meta/muse-ember-1.1` | `azure` | Azure | 90% | 40% |
-| `moonshotai/kimi-k3` | `wafer/fast` | Wafer | 70% | n/a |
-| `moonshotai/kimi-k3` | `wafer` | Wafer | 62% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 33% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 67% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 57% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 50% | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 60% | 100% |
+| `moonshotai/kimi-k3` | `wafer/fast` | Wafer | 40% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 30% | 40% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 40% | 0% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 33% | 0% |
 | `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 50% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks` | Fireworks | 42% | 25% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

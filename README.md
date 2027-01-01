@@ -85,29 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T19:48:13+00:00 UTC)
+## Current status (2027-01-01T20:01:46+00:00 UTC)
 
-490 models polled, 1528 inference endpoints:
-up 1081, degraded 23, down 14, idle 409.
+490 models polled, 1529 inference endpoints:
+up 1073, degraded 21, down 14, idle 420.
 
 Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/flex` | DeepInfra | 40% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 63% | 80% |
+| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/flex` | DeepInfra | 67% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | 0% | 0% |
 | `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `meta/muse-ember-1.1` | `azure` | Azure | 30% | 60% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 43% | 80% |
+| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 37% | 0% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `tenstorrent/fp8` | Tenstorrent | 12% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 30% | 20% |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 22% | n/a |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 69% | n/a |
-| `qwen/qwen4-35b-a3b` | `doubleword/fp8` | Doubleword | 34% | 0% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 7% | 40% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 3% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 27% | 0% |
+| `qwen/qwen4-35b-a3b` | `doubleword/fp8` | Doubleword | 0% | 0% |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 100% | n/a |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 47% | 80% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 7% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

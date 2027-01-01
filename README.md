@@ -85,31 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T02:16:40+00:00 UTC)
+## Current status (2027-01-01T02:31:34+00:00 UTC)
 
 489 models polled, 1538 inference endpoints:
-up 1083, degraded 22, down 16, idle 416.
+up 1076, degraded 22, down 12, idle 427.
 
-Currently down (16):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 37% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 20% | 40% |
 | `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | 0% |
 | `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `mistralai/mistral-nemo:tee` | `chutes/fp8` | Chutes | 0% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | 0% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 47% | 60% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 17% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 28% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 77% | 0% |
-| `qwen/qwen4-35b-a3b` | `modal/fp8` | Modal | 80% | 0% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 77% | 0% |
-| `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| plus 1 more | | | | |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 20% | 0% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 3% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 25% | 100% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 37% | 20% |
+| `qwen/qwen4-35b-a3b` | `modal/fp8` | Modal | 80% | 100% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 72% | 100% |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 17% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

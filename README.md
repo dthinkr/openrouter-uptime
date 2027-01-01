@@ -85,23 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T12:31:55+00:00 UTC)
+## Current status (2027-01-01T12:47:38+00:00 UTC)
 
 489 models polled, 1535 inference endpoints:
-up 1068, degraded 23, down 8, idle 435.
+up 1058, degraded 17, down 12, idle 447.
 
-Currently down (8):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 43% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 21% | 60% |
+| `cohere/command-r-08-2024` | `cohere` | Cohere | 33% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 23% | 0% |
 | `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `mistralai/mistral-nemo` | `io-net/fp8` | Io Net | 79% | 100% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k3` | `fireworks/spot` | Fireworks | 50% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 20% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 13% | 60% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 20% | 40% |
+| `qwen/qwen3.5-9b` | `together` | Together | 47% | 40% |
+| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 67% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | 50% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 37% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

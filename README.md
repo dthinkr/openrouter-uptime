@@ -85,20 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T16:16:25+00:00 UTC)
+## Current status (2027-01-01T16:31:55+00:00 UTC)
 
 490 models polled, 1539 inference endpoints:
-up 1093, degraded 23, down 5, idle 417.
+up 1090, degraded 24, down 8, idle 416.
 
-Currently down (5):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1214` | `baidu` | Baidu | 33% | 100% |
+| `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 50% | n/a |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 69% | 100% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 13% | 40% |
-| `qwen/qwen3.5-9b` | `together` | Together | 30% | 40% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 10% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/spot` | Fireworks | 74% | 100% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 10% | 0% |
+| `qwen/qwen3.5-9b` | `together` | Together | 47% | 100% |
+| `reflection/beam-1.0-501b-a23b` | `reflection` | Reflection | 56% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 17% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

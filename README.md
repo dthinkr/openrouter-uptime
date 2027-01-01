@@ -85,20 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T04:16:13+00:00 UTC)
+## Current status (2027-01-01T04:32:06+00:00 UTC)
 
 489 models polled, 1537 inference endpoints:
-up 1079, degraded 15, down 5, idle 437.
+up 1074, degraded 15, down 7, idle 440.
 
-Currently down (5):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-fable-5` | `anthropic` | Anthropic | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | n/a | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 47% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 13% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 12% | 0% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 23% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 11% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 92% | 60% |
+| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 86% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

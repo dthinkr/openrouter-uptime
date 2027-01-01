@@ -85,24 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T23:31:44+00:00 UTC)
+## Current status (2027-01-01T23:48:17+00:00 UTC)
 
 490 models polled, 1532 inference endpoints:
-up 1112, degraded 23, down 9, idle 387.
+up 1105, degraded 20, down 13, idle 393.
 
-Currently down (9):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
 | `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 13% | 0% |
-| `meta/muse-wonder` | `azure` | Azure | 67% | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 0% | 0% |
+| `meta/muse-wonder` | `azure` | Azure | 0% | n/a |
+| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 74% | 0% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `tenstorrent/fp8` | Tenstorrent | 0% | n/a |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 33% | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 50% | 20% |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 50% | 100% |
+| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | n/a | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/spot` | Fireworks | 50% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 43% | 20% |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 76% | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 36% | 0% |
+| `qwen/qwen3.5-9b` | `together` | Together | 28% | 40% |
+| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

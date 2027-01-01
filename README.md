@@ -85,28 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T00:15:40+00:00 UTC)
+## Current status (2027-01-01T00:33:00+00:00 UTC)
 
 489 models polled, 1538 inference endpoints:
-up 1100, degraded 16, down 13, idle 408.
+up 1092, degraded 31, down 11, idle 403.
 
-Currently down (13):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
-| `meta/muse-ember-1.1` | `azure` | Azure | 70% | 20% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 40% | 20% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 40% | 100% |
-| `qwen/qwen3-vl-235b-a22b-instruct` | `doubleword/fp8/us` | Doubleword | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 50% | 20% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 31% | 0% |
+| `qwen/qwen3.5-9b` | `together` | Together | 43% | 80% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 57% | 40% |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | n/a |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 43% | 100% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 27% | 100% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 83% | 80% |
 | `z-ai/glm-5.3` | `alibaba` | Alibaba | 0% | n/a |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 21% | 20% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 73% | n/a |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 27% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

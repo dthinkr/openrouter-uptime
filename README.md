@@ -85,23 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T09:01:03+00:00 UTC)
+## Current status (2027-01-01T09:17:01+00:00 UTC)
 
 489 models polled, 1537 inference endpoints:
-up 1072, degraded 27, down 8, idle 429.
+up 1089, degraded 35, down 7, idle 405.
 
-Currently down (8):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | n/a | n/a |
+| `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 0% | 0% |
+| `google/gemma-3-4b-it` | `deepinfra/bf16/priority` | DeepInfra | 0% | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 37% | 20% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `openai/gpt-6.1-terra` | `google-vertex/global` | Google | 85% | n/a |
-| `qwen/qwen3-32b` | `siliconflow/fp8` | SiliconFlow | 76% | 100% |
+| `perplexity/sonar-deep-research` | `perplexity` | Perplexity | 0% | n/a |
 | `qwen/qwen3-coder-next:tee` | `chutes/fp4` | Chutes | 40% | n/a |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

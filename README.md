@@ -85,28 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T10:17:52+00:00 UTC)
+## Current status (2027-01-01T10:32:25+00:00 UTC)
 
 489 models polled, 1536 inference endpoints:
-up 1105, degraded 22, down 13, idle 395.
+up 1101, degraded 22, down 14, idle 398.
 
-Currently down (13):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | n/a | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 57% | 20% |
-| `mistralai/mistral-nemo` | `io-net/fp8` | Io Net | 56% | n/a |
+| `google/gemma-3-4b-it` | `deepinfra/bf16/priority` | DeepInfra | 0% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | 0% |
+| `meta/muse-glimmer-1.5:tee` | `chutes/fp4` | Chutes | 0% | 0% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k2.7-code` | `moonshotai` | Moonshot AI | n/a | n/a |
-| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | n/a | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 27% | 20% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 27% | 0% |
-| `openai/gpt-oss-120b:tee` | `chutes/mxfp4` | Chutes | 46% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 47% | 0% |
+| `moonshotai/kimi-k2.7-code` | `moonshotai` | Moonshot AI | 0% | n/a |
+| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | 0% | 0% |
+| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 58% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 7% | 20% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 10% | 20% |
+| `openai/gpt-oss-120b:tee` | `chutes/mxfp4` | Chutes | 57% | n/a |
+| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 33% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 13% | 0% |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 38% | 33% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

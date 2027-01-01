@@ -85,22 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T04:32:06+00:00 UTC)
+## Current status (2027-01-01T04:46:22+00:00 UTC)
 
 489 models polled, 1537 inference endpoints:
-up 1074, degraded 15, down 7, idle 440.
+up 1067, degraded 17, down 8, idle 444.
 
-Currently down (7):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | n/a | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
+| `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
+| `google/gemma-3-4b-it` | `deepinfra/bf16/priority` | DeepInfra | 0% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 23% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 11% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 92% | 60% |
-| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 86% | 80% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 17% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 92% | 100% |
+| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 78% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

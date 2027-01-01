@@ -85,27 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T15:30:39+00:00 UTC)
+## Current status (2027-01-01T15:47:53+00:00 UTC)
 
-490 models polled, 1536 inference endpoints:
-up 1071, degraded 24, down 12, idle 428.
+490 models polled, 1537 inference endpoints:
+up 1076, degraded 23, down 8, idle 429.
 
-Currently down (12):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 55% | 100% |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `meta/muse-glimmer-1.5:tee` | `chutes/fp4` | Chutes | 20% | n/a |
-| `meta/muse-wonder` | `azure` | Azure | 0% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k2.7-code` | `moonshotai` | Moonshot AI | n/a | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 43% | 20% |
-| `qwen/qwen3.5-9b` | `together` | Together | 69% | 100% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 83% | 100% |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 33% | n/a |
-| `tencent/hy4.1-flash` | `siliconflow/fp8` | SiliconFlow | 88% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 20% | 20% |
+| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | 0% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 13% | 20% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 47% | 0% |
+| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 83% | 100% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 78% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 33% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

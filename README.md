@@ -85,24 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T16:01:43+00:00 UTC)
+## Current status (2027-01-01T16:16:25+00:00 UTC)
 
-490 models polled, 1538 inference endpoints:
-up 1097, degraded 20, down 9, idle 411.
+490 models polled, 1539 inference endpoints:
+up 1093, degraded 23, down 5, idle 417.
 
-Currently down (9):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1214` | `baidu` | Baidu | 33% | 20% |
-| `meta/muse-ember-1.1` | `azure` | Azure | 63% | 60% |
+| `deepseek/deepseek-v4.1-flash-1214` | `baidu` | Baidu | 33% | 100% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k2.7-code` | `moonshotai` | Moonshot AI | n/a | n/a |
-| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | 0% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 17% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 17% | 100% |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 33% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 13% | 40% |
+| `qwen/qwen3.5-9b` | `together` | Together | 30% | 40% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 10% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

@@ -85,29 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T22:18:13+00:00 UTC)
+## Current status (2027-01-01T22:31:02+00:00 UTC)
 
 490 models polled, 1530 inference endpoints:
-up 1072, degraded 34, down 14, idle 409.
+up 1067, degraded 26, down 13, idle 423.
 
-Currently down (14):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 90% | 100% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 33% | n/a |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 53% | 0% |
-| `meta/muse-spark-1.3` | `azure` | Azure | 0% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 27% | 60% |
 | `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 0% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 37% | 40% |
-| `qwen/qwen4-35b-a3b` | `doubleword/fp8` | Doubleword | 25% | 100% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 70% | 100% |
-| `qwen/qwen4-35b-a3b` | `doubleword/fp8/us` | Doubleword | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 52% | 100% |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 50% | 0% |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 57% | 75% |
+| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | 0% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 40% | 0% |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 25% | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 8% | 0% |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 50% | n/a |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 0% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 83% | 50% |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 45% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

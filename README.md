@@ -85,27 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T03:16:19+00:00 UTC)
+## Current status (2027-01-01T03:32:18+00:00 UTC)
 
 489 models polled, 1537 inference endpoints:
-up 1071, degraded 26, down 12, idle 427.
+up 1078, degraded 20, down 14, idle 424.
 
-Currently down (12):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 7% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 62% | 100% |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 47% | 80% |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 79% | n/a |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `deepinfra/fp4/flex` | DeepInfra | 72% | 50% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 3% | 20% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 60% | 60% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 96% | 100% |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 14% | 50% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 57% | 80% |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 55% | 100% |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `deepinfra/fp4/flex` | DeepInfra | 30% | n/a |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 70% | n/a |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 3% | 0% |
+| `qwen/qwen3-32b` | `deepinfra/fp8/flex` | DeepInfra | 69% | n/a |
+| `qwen/qwen3.8-max-0902` | `alibaba/us-east-1` | Alibaba | 69% | n/a |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 67% | 80% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 81% | 100% |
+| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 47% | 25% |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 43% | 100% |
+| `z-ai/glm-5.4` | `river` | River | 50% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

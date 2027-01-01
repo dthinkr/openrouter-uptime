@@ -85,30 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T18:47:29+00:00 UTC)
+## Current status (2027-01-01T19:00:43+00:00 UTC)
 
 490 models polled, 1528 inference endpoints:
-up 1049, degraded 29, down 15, idle 434.
+up 1059, degraded 24, down 17, idle 427.
 
-Currently down (15):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 86% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 75% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
 | `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `meta/muse-wonder` | `azure` | Azure | 50% | 33% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 47% | 0% |
+| `meta/muse-wonder` | `azure` | Azure | 67% | 100% |
+| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 75% | 100% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k3` | `kt/nvfp4` | KT | 0% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 40% | 40% |
 | `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 31% | 40% |
 | `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 73% | n/a |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 33% | 0% |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 50% | n/a |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 27% | 40% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 87% | n/a |
-| `z-ai/glm-5.4` | `river` | River | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 79% | 100% |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

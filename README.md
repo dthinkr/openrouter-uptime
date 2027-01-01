@@ -85,30 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T18:31:43+00:00 UTC)
+## Current status (2027-01-01T18:47:29+00:00 UTC)
 
 490 models polled, 1528 inference endpoints:
-up 1062, degraded 27, down 15, idle 423.
+up 1049, degraded 29, down 15, idle 434.
 
 Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 73% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `inclusionai/lingsante-3.1-air-vl` | `deepinfra/fp4` | DeepInfra | 25% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `meta/muse-wonder` | `azure` | Azure | 50% | 33% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k3` | `kt/nvfp4` | KT | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 43% | 0% |
-| `qwen/qwen3.5-9b` | `together` | Together | 43% | 20% |
-| `qwen/qwen4-35b-a3b` | `doubleword/fp8` | Doubleword | 33% | 50% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 67% | 100% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 59% | 100% |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 50% | 60% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 3% | 0% |
+| `moonshotai/kimi-k3` | `kt/nvfp4` | KT | 0% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 40% | 40% |
+| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen3.5-9b` | `together` | Together | 31% | 40% |
+| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 73% | n/a |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 33% | 0% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 50% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 87% | n/a |
+| `z-ai/glm-5.4` | `river` | River | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

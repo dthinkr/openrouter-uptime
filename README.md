@@ -85,31 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T03:46:06+00:00 UTC)
+## Current status (2027-01-01T04:03:02+00:00 UTC)
 
 489 models polled, 1537 inference endpoints:
-up 1064, degraded 17, down 16, idle 439.
+up 1082, degraded 14, down 9, idle 431.
 
-Currently down (16):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 20% | 20% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 57% | 100% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
-| `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 67% | 0% |
-| `google/gemma-3-4b-it` | `deepinfra/bf16/priority` | DeepInfra | 0% | 0% |
+| `anthropic/claude-fable-5` | `anthropic` | Anthropic | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 43% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 54% | 100% |
+| `google/gemma-3-4b-it` | `deepinfra/bf16/priority` | DeepInfra | 0% | n/a |
 | `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `meta/muse-spark-1.3` | `azure` | Azure | 0% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 3% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 20% | n/a |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 7% | 0% |
 | `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.8-max-0902` | `alibaba/us-east-1` | Alibaba | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 86% | 100% |
-| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 29% | n/a |
-| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

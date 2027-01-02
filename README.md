@@ -85,12 +85,12 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T14:47:58+00:00 UTC)
+## Current status (2027-01-02T15:00:50+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1087, degraded 24, down 15, idle 407.
+up 1085, degraded 18, down 14, idle 416.
 
-Currently down (15):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
@@ -99,16 +99,15 @@ Currently down (15):
 | `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `moonshotai/kimi-k2.7-code` | `moonshotai` | Moonshot AI | n/a | n/a |
+| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | 0% | 0% |
 | `morph/morph-v3-fast` | `morph/fp8` | Morph | n/a | n/a |
 | `morph/morph-v3-large` | `morph/fp8` | Morph | n/a | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 7% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 30% | 0% |
-| `openai/gpt-6-luna` | `azure` | Azure | 33% | 100% |
-| `openai/gpt-6-luna-pro` | `azure` | Azure | 33% | 100% |
-| `qwen/qwen3.5-9b` | `together` | Together | 53% | 60% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 10% | 0% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 60% | 40% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 7% | 0% |
+| `qwen/qwen3.5-9b` | `together` | Together | 47% | 60% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 7% | 0% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 37% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

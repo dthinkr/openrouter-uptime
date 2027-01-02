@@ -85,24 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T08:17:15+00:00 UTC)
+## Current status (2027-01-02T08:32:31+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1080, degraded 12, down 9, idle 431.
+up 1083, degraded 16, down 11, idle 422.
 
-Currently down (9):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash` | `fireworks` | Fireworks | n/a | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 9% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 20% | 60% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 4% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 30% | 40% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
 | `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `mistralai/mistral-nemo` | `io-net/fp8` | Io Net | 91% | n/a |
+| `mistralai/mistral-nemo` | `io-net/fp8` | Io Net | 80% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 33% | 0% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 33% | 60% |
+| `morph/morph-v3-fast` | `morph/fp8` | Morph | n/a | n/a |
+| `morph/morph-v3-large` | `morph/fp8` | Morph | n/a | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 30% | 20% |
+| `z-ai/glm-5.3-flash` | `z-ai/fp8` | Z.AI | 30% | 0% |
+| `z-ai/glm-5.4` | `inworld/nvfp4` | Inworld | 91% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

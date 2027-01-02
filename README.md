@@ -85,28 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T00:18:05+00:00 UTC)
+## Current status (2027-01-02T00:33:18+00:00 UTC)
 
 490 models polled, 1531 inference endpoints:
-up 1072, degraded 34, down 13, idle 411.
+up 1065, degraded 35, down 9, idle 421.
 
-Currently down (13):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 80% | 100% |
 | `deepseek/deepseek-v4.1-flash-1214` | `sail-research/fp4/us` | Sail Research | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1214` | `sail-research/fp4` | Sail Research | 0% | n/a |
 | `meta/muse-ember-1.1` | `azure` | Azure | 0% | 0% |
-| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 25% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 20% | 0% |
-| `nvidia/nemotron-3.5-lightning` | `fireworks/spot` | Fireworks | 67% | n/a |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 38% | 0% |
-| `qwen/qwen4-35b-a3b` | `doubleword/fp8` | Doubleword | 67% | n/a |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 83% | 100% |
-| `qwen/qwen4-35b-a3b` | `doubleword/fp8/us` | Doubleword | 67% | n/a |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 83% | 100% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 7% | 0% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 27% | 20% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 33% | 100% |
+| `qwen/qwen4-35b-a3b` | `doubleword/fp8` | Doubleword | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks` | Fireworks | 77% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

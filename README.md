@@ -85,25 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T00:47:59+00:00 UTC)
+## Current status (2027-01-02T01:01:14+00:00 UTC)
 
 490 models polled, 1531 inference endpoints:
-up 1071, degraded 23, down 10, idle 426.
+up 1067, degraded 29, down 13, idle 421.
 
-Currently down (10):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `meta/muse-ember-1.1` | `azure` | Azure | 17% | 80% |
-| `mistralai/mistral-nemo` | `io-net/fp8` | Io Net | 87% | 20% |
-| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 36% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `sail-research/fp4` | Sail Research | n/a | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 61% | 50% |
+| `mistralai/mistral-nemo` | `io-net/fp8` | Io Net | 65% | n/a |
+| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 27% | 100% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 10% | 0% |
-| `qwen/qwen3.5-9b` | `together` | Together | 57% | 50% |
-| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 29% | n/a |
-| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 23% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks` | Fireworks | 29% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 7% | 20% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 13% | 20% |
+| `qwen/qwen3.5-9b` | `together` | Together | 40% | 60% |
+| `qwen/qwen4-35b-a3b` | `doubleword/fp8` | Doubleword | 0% | 0% |
+| `qwen/qwen4-35b-a3b` | `modal/fp8` | Modal | 80% | 80% |
+| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

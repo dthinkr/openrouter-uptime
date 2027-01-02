@@ -85,27 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T18:32:07+00:00 UTC)
+## Current status (2027-01-02T18:47:06+00:00 UTC)
 
-491 models polled, 1534 inference endpoints:
-up 1083, degraded 27, down 12, idle 411.
+490 models polled, 1534 inference endpoints:
+up 1092, degraded 20, down 13, idle 408.
 
-Currently down (12):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 57% | n/a |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `amazon/ergo-1.0:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 62% | 100% |
 | `meta/muse-glimmer-1.5:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `meta/muse-spark-1.3` | `azure` | Azure | 0% | 0% |
+| `meta/muse-spark-1.3` | `azure` | Azure | 50% | 100% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `relace/prime` | Relace | 100% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `relace/prime` | Relace | 0% | n/a |
 | `morph/morph-v3-fast` | `morph/fp8` | Morph | 0% | n/a |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 30% | 0% |
-| `qwen/qwen4-35b-a3b` | `doubleword/fp8` | Doubleword | 64% | n/a |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 10% | 60% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 43% | 80% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | n/a |
+| `morph/morph-v3-large` | `morph/fp8` | Morph | n/a | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 47% | 20% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 30% | 60% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 17% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

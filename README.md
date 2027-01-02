@@ -85,29 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T18:02:30+00:00 UTC)
+## Current status (2027-01-02T18:18:19+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1096, degraded 23, down 14, idle 400.
+up 1082, degraded 27, down 13, idle 410.
 
-Currently down (14):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 80% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 50% | 100% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `meta/muse-spark-1.3` | `azure` | Azure | 33% | n/a |
+| `meta/muse-wonder` | `azure` | Azure | 33% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `morph/morph-v3-fast` | `morph/fp8` | Morph | n/a | n/a |
-| `morph/morph-v3-large` | `morph/fp8` | Morph | n/a | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 33% | 60% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 30% | 20% |
-| `openai/gpt-6-luna` | `azure` | Azure | 40% | 60% |
-| `openai/gpt-6-luna-pro` | `azure` | Azure | 38% | 60% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 67% | n/a |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 7% | 0% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 50% | 80% |
+| `openai/gpt-6-luna` | `azure` | Azure | 60% | 100% |
+| `openai/gpt-6-luna-pro` | `azure` | Azure | 66% | 100% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 57% | n/a |
+| `qwen/qwen4-35b-a3b` | `doubleword/fp8` | Doubleword | 83% | n/a |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 58% | 67% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 3% | 0% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 53% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

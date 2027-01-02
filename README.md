@@ -85,31 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T12:02:30+00:00 UTC)
+## Current status (2027-01-02T12:16:42+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1073, degraded 21, down 17, idle 421.
+up 1089, degraded 23, down 12, idle 408.
 
-Currently down (17):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 8% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 10% | 33% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
 | `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `minimax/minimax-m3.1-flash` | `inference-net/fp4` | InferenceNet | 0% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | 0% | n/a |
 | `morph/morph-v3-fast` | `morph/fp8` | Morph | n/a | n/a |
-| `morph/morph-v3-large` | `morph/fp8` | Morph | n/a | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 13% | 20% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 57% | 60% |
-| `openai/gpt-6-luna` | `azure` | Azure | 30% | 0% |
-| `openai/gpt-6-luna-pro` | `azure` | Azure | 50% | 50% |
-| `qwen/qwen3.5-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 62% | 100% |
-| `qwen/qwen3.5-9b` | `together` | Together | 23% | 60% |
-| `qwen/qwen3.6-27b` | `deepinfra/fp8/flex` | DeepInfra | 33% | 0% |
-| plus 2 more | | | | |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 13% | 0% |
+| `openai/gpt-6-luna` | `azure` | Azure | 0% | 0% |
+| `openai/gpt-6-luna-pro` | `azure` | Azure | 22% | 0% |
+| `qwen/qwen3.6-27b` | `deepinfra/fp8/flex` | DeepInfra | 40% | n/a |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 63% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

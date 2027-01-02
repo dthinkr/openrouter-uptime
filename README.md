@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T16:32:23+00:00 UTC)
+## Current status (2027-01-02T16:46:40+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1078, degraded 23, down 19, idle 413.
+up 1079, degraded 23, down 22, idle 409.
 
-Currently down (19):
+Currently down (22):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
-| `google/gemma-4-26b-a4b-it` | `darkbloom/int4` | Darkbloom | 30% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `sail-research/us` | Sail Research | 41% | 60% |
+| `deepseek/deepseek-v4-flash-0731` | `sail-research/fp4` | Sail Research | 41% | 80% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
+| `google/gemma-4-26b-a4b-it` | `darkbloom/int4` | Darkbloom | 20% | 100% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k2.7-code` | `moonshotai` | Moonshot AI | 0% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 10% | 0% |
+| `morph/morph-v3-fast` | `morph/fp8` | Morph | n/a | n/a |
+| `morph/morph-v3-large` | `morph/fp8` | Morph | n/a | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
 | `nvidia/nemotron-3.5-lightning` | `darkbloom/int4` | Darkbloom | 0% | n/a |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 27% | 20% |
-| `openai/gpt-6-luna` | `azure` | Azure | 67% | 0% |
-| `openai/gpt-6-luna-pro` | `azure` | Azure | 58% | 0% |
-| `openai/gpt-oss-20b` | `darkbloom/fp4` | Darkbloom | 30% | 0% |
-| `prism-ml/ternary-bonsai-2-27b` | `darkbloom/int4` | Darkbloom | 33% | 0% |
-| `qwen/qwen3.5-35b-a3b` | `darkbloom/fp4` | Darkbloom | 50% | 0% |
-| `qwen/qwen3.5-9b` | `darkbloom/fp4` | Darkbloom | 33% | 0% |
-| `qwen/qwen3.5-9b` | `together` | Together | 57% | 80% |
-| plus 4 more | | | | |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 7% | 0% |
+| `openai/gpt-6-luna` | `azure` | Azure | 17% | 0% |
+| `openai/gpt-6-luna-pro` | `azure` | Azure | 10% | 0% |
+| `openai/gpt-oss-20b` | `darkbloom/fp4` | Darkbloom | 21% | 100% |
+| `prism-ml/ternary-bonsai-2-27b` | `darkbloom/int4` | Darkbloom | 14% | 100% |
+| `qwen/qwen3.5-35b-a3b` | `darkbloom/fp4` | Darkbloom | 0% | n/a |
+| plus 7 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

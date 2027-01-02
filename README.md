@@ -85,23 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T19:32:30+00:00 UTC)
+## Current status (2027-01-02T19:45:41+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1080, degraded 26, down 8, idle 419.
+up 1091, degraded 21, down 9, idle 412.
 
-Currently down (8):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
 | `morph/morph-v3-fast` | `morph/fp8` | Morph | n/a | n/a |
 | `morph/morph-v3-large` | `morph/fp8` | Morph | n/a | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 50% | 60% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 7% | 20% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 23% | 20% |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 42% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 37% | 80% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 7% | 0% |
+| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 27% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

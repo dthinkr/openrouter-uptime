@@ -85,27 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T07:30:49+00:00 UTC)
+## Current status (2027-01-02T07:46:46+00:00 UTC)
 
 491 models polled, 1532 inference endpoints:
-up 1089, degraded 13, down 12, idle 417.
+up 1082, degraded 11, down 11, idle 427.
 
-Currently down (12):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 30% | 20% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 70% | 100% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 25% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k2.7-code` | `moonshotai` | Moonshot AI | 0% | n/a |
-| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | 0% | 0% |
-| `morph/morph-v3-fast` | `morph/fp8` | Morph | 0% | n/a |
-| `morph/morph-v3-large` | `morph/fp8` | Morph | 0% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 23% | 20% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 40% | 20% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 47% | 60% |
+| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | 0% | n/a |
+| `morph/morph-v3-fast` | `morph/fp8` | Morph | n/a | n/a |
+| `morph/morph-v3-large` | `morph/fp8` | Morph | n/a | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 13% | 40% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 27% | 80% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 50% | 60% |
+| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 71% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

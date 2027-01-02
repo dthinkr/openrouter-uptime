@@ -85,28 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T01:01:14+00:00 UTC)
+## Current status (2027-01-02T01:17:37+00:00 UTC)
 
-490 models polled, 1531 inference endpoints:
-up 1067, degraded 29, down 13, idle 421.
+490 models polled, 1532 inference endpoints:
+up 1069, degraded 27, down 14, idle 421.
 
-Currently down (13):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4.1-flash-1214` | `baidu` | Baidu | 63% | 60% |
 | `deepseek/deepseek-v4.1-flash-1214` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
 | `deepseek/deepseek-v4.1-flash-1214` | `sail-research/fp4` | Sail Research | n/a | n/a |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 61% | 50% |
-| `mistralai/mistral-nemo` | `io-net/fp8` | Io Net | 65% | n/a |
-| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 27% | 100% |
+| `meta/muse-wonder` | `azure` | Azure | 50% | n/a |
+| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
+| `mistralai/mistral-nemo` | `io-net/fp8` | Io Net | 33% | n/a |
+| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 33% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 7% | 20% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 13% | 20% |
-| `qwen/qwen3.5-9b` | `together` | Together | 40% | 60% |
-| `qwen/qwen4-35b-a3b` | `doubleword/fp8` | Doubleword | 0% | 0% |
-| `qwen/qwen4-35b-a3b` | `modal/fp8` | Modal | 80% | 80% |
-| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 0% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 10% | 0% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 17% | 20% |
+| `qwen/qwen4-35b-a3b` | `doubleword/fp8` | Doubleword | 0% | n/a |
+| `qwen/qwen4-35b-a3b` | `modal/fp8` | Modal | 80% | 100% |
+| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 20% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

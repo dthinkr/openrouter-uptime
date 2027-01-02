@@ -85,29 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T01:17:37+00:00 UTC)
+## Current status (2027-01-02T01:32:46+00:00 UTC)
 
 490 models polled, 1532 inference endpoints:
-up 1069, degraded 27, down 14, idle 421.
+up 1080, degraded 26, down 9, idle 416.
 
-Currently down (14):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1214` | `baidu` | Baidu | 63% | 60% |
-| `deepseek/deepseek-v4.1-flash-1214` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
-| `deepseek/deepseek-v4.1-flash-1214` | `sail-research/fp4` | Sail Research | n/a | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `meta/muse-wonder` | `azure` | Azure | 50% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
+| `meta/muse-wonder` | `azure` | Azure | 0% | n/a |
 | `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
-| `mistralai/mistral-nemo` | `io-net/fp8` | Io Net | 33% | n/a |
-| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 33% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 10% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 17% | 20% |
-| `qwen/qwen4-35b-a3b` | `doubleword/fp8` | Doubleword | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `modal/fp8` | Modal | 80% | 100% |
-| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 20% | 60% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 30% | 0% |
+| `qwen/qwen3.5-9b` | `together` | Together | 60% | 40% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 50% | 0% |
+| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 63% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

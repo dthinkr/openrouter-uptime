@@ -85,29 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T16:00:59+00:00 UTC)
+## Current status (2027-01-02T16:16:58+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1095, degraded 18, down 14, idle 406.
+up 1081, degraded 22, down 14, idle 416.
 
 Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | 0% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k2.7-code` | `moonshotai` | Moonshot AI | 0% | 0% |
+| `moonshotai/kimi-k2.7-code` | `moonshotai` | Moonshot AI | 0% | n/a |
 | `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | n/a | n/a |
-| `morph/morph-v3-fast` | `morph/fp8` | Morph | n/a | n/a |
-| `morph/morph-v3-large` | `morph/fp8` | Morph | n/a | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 23% | 60% |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 20% | 20% |
-| `qwen/qwen4-35b-a3b` | `nextbit/fp4` | NextBit | 62% | 0% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 17% | 60% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | 33% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 13% | 0% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 37% | 20% |
+| `prism-ml/ternary-bonsai-2-27b` | `darkbloom/int4` | Darkbloom | 83% | 0% |
+| `qwen/qwen3.5-9b` | `darkbloom/fp4` | Darkbloom | 81% | 0% |
+| `qwen/qwen3.5-9b` | `together` | Together | 47% | 100% |
+| `qwen/qwen4-35b-a3b` | `nextbit/fp4` | NextBit | 0% | n/a |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 50% | 60% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

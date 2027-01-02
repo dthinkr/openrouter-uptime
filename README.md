@@ -85,30 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T00:03:07+00:00 UTC)
+## Current status (2027-01-02T00:18:05+00:00 UTC)
 
-490 models polled, 1532 inference endpoints:
-up 1070, degraded 28, down 15, idle 418.
+490 models polled, 1531 inference endpoints:
+up 1072, degraded 34, down 13, idle 411.
 
-Currently down (15):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 80% | 100% |
+| `deepseek/deepseek-v4.1-flash-1214` | `sail-research/fp4/us` | Sail Research | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `sail-research/fp4` | Sail Research | 0% | n/a |
 | `meta/muse-ember-1.1` | `azure` | Azure | 0% | 0% |
-| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 38% | 0% |
+| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 25% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `tenstorrent/fp8` | Tenstorrent | 0% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 37% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 50% | n/a |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 57% | n/a |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 35% | 100% |
-| `qwen/qwen3.5-9b` | `together` | Together | 46% | 100% |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `doubleword/fp8` | Doubleword | 81% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 83% | 60% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 83% | 40% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 20% | 0% |
+| `nvidia/nemotron-3.5-lightning` | `fireworks/spot` | Fireworks | 67% | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 38% | 0% |
+| `qwen/qwen4-35b-a3b` | `doubleword/fp8` | Doubleword | 67% | n/a |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 83% | 100% |
+| `qwen/qwen4-35b-a3b` | `doubleword/fp8/us` | Doubleword | 67% | n/a |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 83% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

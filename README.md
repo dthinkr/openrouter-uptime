@@ -85,31 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T17:03:20+00:00 UTC)
+## Current status (2027-01-02T17:17:16+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1097, degraded 24, down 16, idle 396.
+up 1110, degraded 25, down 11, idle 387.
 
-Currently down (16):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `sail-research/us` | Sail Research | 17% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `sail-research/fp4` | Sail Research | 23% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `sail-research/us` | Sail Research | 32% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `sail-research/fp4` | Sail Research | 36% | 100% |
 | `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
 | `morph/morph-v3-fast` | `morph/fp8` | Morph | n/a | n/a |
-| `morph/morph-v3-large` | `morph/fp8` | Morph | n/a | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 7% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 13% | 20% |
 | `openai/gpt-6-luna` | `azure` | Azure | 0% | 0% |
 | `openai/gpt-6-luna-pro` | `azure` | Azure | 0% | 0% |
-| `prism-ml/ternary-bonsai-2-27b` | `darkbloom/int4` | Darkbloom | 57% | 100% |
-| `qwen/qwen3.5-9b` | `darkbloom/fp4` | Darkbloom | 86% | 100% |
-| `qwen/qwen3.6-35b-a3b` | `darkbloom/fp4` | Darkbloom | 70% | 100% |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 27% | 20% |
-| plus 1 more | | | | |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 28% | 25% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

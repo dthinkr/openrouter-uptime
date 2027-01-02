@@ -85,31 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T17:46:40+00:00 UTC)
+## Current status (2027-01-02T18:02:30+00:00 UTC)
 
-490 models polled, 1533 inference endpoints:
-up 1109, degraded 16, down 16, idle 391.
+491 models polled, 1534 inference endpoints:
+up 1096, degraded 23, down 14, idle 400.
 
-Currently down (16):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 88% | n/a |
-| `meta/muse-spark-1.3` | `azure` | Azure | 43% | 33% |
-| `mistralai/mistral-nemo` | `io-net/fp8` | Io Net | 69% | 100% |
+| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 80% | n/a |
+| `meta/muse-spark-1.3` | `azure` | Azure | 33% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/spot` | Fireworks | 69% | n/a |
 | `morph/morph-v3-fast` | `morph/fp8` | Morph | n/a | n/a |
 | `morph/morph-v3-large` | `morph/fp8` | Morph | n/a | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 10% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 7% | 20% |
-| `openai/gpt-5.4-mini` | `openai` | OpenAI | 30% | 20% |
-| `openai/gpt-6-luna` | `azure` | Azure | 47% | 0% |
-| `openai/gpt-6-luna-pro` | `azure` | Azure | 42% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 33% | 60% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 30% | 20% |
+| `openai/gpt-6-luna` | `azure` | Azure | 40% | 60% |
+| `openai/gpt-6-luna-pro` | `azure` | Azure | 38% | 60% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 67% | n/a |
 | `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| plus 1 more | | | | |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 7% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

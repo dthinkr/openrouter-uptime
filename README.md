@@ -85,28 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T18:18:19+00:00 UTC)
+## Current status (2027-01-02T18:32:07+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1082, degraded 27, down 13, idle 410.
+up 1083, degraded 27, down 12, idle 411.
 
-Currently down (13):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 50% | 100% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 57% | n/a |
 | `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `meta/muse-spark-1.3` | `azure` | Azure | 33% | n/a |
-| `meta/muse-wonder` | `azure` | Azure | 33% | n/a |
+| `meta/muse-glimmer-1.5:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `meta/muse-spark-1.3` | `azure` | Azure | 0% | 0% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 50% | 80% |
-| `openai/gpt-6-luna` | `azure` | Azure | 60% | 100% |
-| `openai/gpt-6-luna-pro` | `azure` | Azure | 66% | 100% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 57% | n/a |
-| `qwen/qwen4-35b-a3b` | `doubleword/fp8` | Doubleword | 83% | n/a |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 58% | 67% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 3% | 0% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 53% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `relace/prime` | Relace | 100% | n/a |
+| `morph/morph-v3-fast` | `morph/fp8` | Morph | 0% | n/a |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 30% | 0% |
+| `qwen/qwen4-35b-a3b` | `doubleword/fp8` | Doubleword | 64% | n/a |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 10% | 60% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 43% | 80% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 

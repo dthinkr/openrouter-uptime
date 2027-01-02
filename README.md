@@ -85,30 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T13:17:14+00:00 UTC)
+## Current status (2027-01-02T13:33:19+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1084, degraded 20, down 15, idle 413.
+up 1087, degraded 25, down 14, idle 406.
 
-Currently down (15):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 37% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 43% | 0% |
 | `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 25% | n/a |
-| `meta/muse-spark-1.2` | `meta` | Meta | 0% | n/a |
-| `mistralai/mistral-nemo` | `io-net/fp8` | Io Net | 54% | 0% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `mistralai/mistral-nemo` | `io-net/fp8` | Io Net | 14% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
+| `moonshotai/kimi-k3` | `fireworks/spot` | Fireworks | 0% | n/a |
 | `morph/morph-v3-fast` | `morph/fp8` | Morph | n/a | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 13% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 43% | 20% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 10% | 0% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 30% | 20% |
 | `openai/gpt-6-luna` | `azure` | Azure | 0% | 0% |
 | `openai/gpt-6-luna-pro` | `azure` | Azure | 0% | 0% |
-| `qwen/qwen3-32b` | `deepinfra/fp8/flex` | DeepInfra | 65% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 37% | 60% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 53% | 60% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 43% | 40% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 33% | n/a |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 33% | 33% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
